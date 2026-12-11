@@ -1,4 +1,4 @@
-# Music Consumption, Genre Diversity & The Catalog Shift
+# Music Consumption Trends: Spotify & Billboard 200 Visualizations
 
 This is an empirical data-visualization project using publicly accessible data exploring modern music consumption and modern listening behaviour:
 
