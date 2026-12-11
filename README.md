@@ -2,7 +2,7 @@
 
 This is an empirical data-visualization project using publicly accessible data exploring modern music consumption and modern listening behaviour:
 
-1. **Cross-National Artist Supply & Genre Diversity (Plots 1–2):** The first two plots examine the listening audience of artists across countries using global Spotify artist metadata.
+1. **Cross-National Artist Supply & Genre Diversity (Plots 1–2):** The first two plots examine the listening audience of artists across countries using global Spotify artist metadata. The data used here was last updated in July of 2025.
 2. **Historical Chart Physics & The Catalog Shift (Plots 3–5):** The next three plots track 60+ years of weekly **Billboard 200** data (1963–present) that might reveal some interesting information on modern listening behaviour.
 
 > **Live Interactive Plots (GitHub Pages):**  
