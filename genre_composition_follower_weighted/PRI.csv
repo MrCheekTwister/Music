@@ -1,0 +1,71 @@
+rank,genre,follower_count,artist_count,percentage
+1,reggaeton,588570272,179,83.0114
+2,trap latino,398661950,83,56.2269
+3,urbano latino,361516840,36,50.988
+4,latin,320900817,14,45.2595
+5,trap,59593255,13,8.405
+6,dembow,43232769,8,6.0975
+7,salsa,36453366,75,5.1413
+8,salsa romantica,32139536,58,4.5329
+9,merengue,25287876,29,3.5666
+10,latin pop,24320823,10,3.4302
+11,latin hip hop,19879712,19,2.8038
+12,christian,6816795,13,0.9614
+13,latin alternative,5567926,7,0.7853
+14,son cubano,5447646,14,0.7683
+15,christian hip hop,4046912,5,0.5708
+16,christian pop,3432847,2,0.4842
+17,argentine trap,3284812,1,0.4633
+18,worship,2643430,7,0.3728
+19,spanish-language reggae,1979329,4,0.2792
+20,timba,1961859,10,0.2767
+21,bolero,1958170,8,0.2762
+22,reggae,1904105,4,0.2686
+23,roots reggae,1884703,2,0.2658
+24,latin jazz,1854521,9,0.2616
+25,latin dance,1218724,2,0.1719
+26,neoperreo,1203686,3,0.1698
+27,reggaeton chileno,1161090,5,0.1638
+28,chilean mambo,1038188,5,0.1464
+29,rkt,878194,1,0.1239
+30,musicals,751384,2,0.106
+31,cha cha cha,648871,2,0.0915
+32,mambo,581205,5,0.082
+33,chilean trap,563311,4,0.0794
+34,trova,391215,1,0.0552
+35,pentecostal,369002,1,0.052
+36,popular colombian music,364200,1,0.0514
+37,ranchera,364200,1,0.0514
+38,reggaeton mexa,357499,4,0.0504
+39,tropical music,344393,3,0.0486
+40,latin r&b,301546,3,0.0425
+41,latin afrobeat,287338,2,0.0405
+42,rock en español,178613,3,0.0252
+43,latin indie,151977,2,0.0214
+44,latin folk,136661,1,0.0193
+45,bachata,134216,5,0.0189
+46,colombian pop,84833,1,0.012
+47,latin rock,84632,2,0.0119
+48,latin house,43604,1,0.0061
+49,chicago house,37405,1,0.0053
+50,freestyle,37405,1,0.0053
+51,funk melody,37405,1,0.0053
+52,hi-nrg,37405,1,0.0053
+53,miami bass,37405,1,0.0053
+54,bachata pop,29734,2,0.0042
+55,mexican ska,22766,1,0.0032
+56,rocksteady,22766,1,0.0032
+57,ska,22766,1,0.0032
+58,ska punk,22766,1,0.0032
+59,children's music,19777,1,0.0028
+60,lullaby,19777,1,0.0028
+61,nueva trova,15316,1,0.0022
+62,cold wave,14112,1,0.002
+63,darkwave,14112,1,0.002
+64,deathrock,14112,1,0.002
+65,post-punk,14112,1,0.002
+66,bassline,13230,1,0.0019
+67,calypso,13230,1,0.0019
+68,soca,13230,1,0.0019
+69,reggae rock,9609,1,0.0014
+70,kizomba,4504,1,0.0006

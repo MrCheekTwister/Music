@@ -1,0 +1,21 @@
+rank,genre,artist_count,percentage
+1,desi,55,47.4138
+2,qawwali,53,45.6897
+3,sufi,52,44.8276
+4,indian indie,39,33.6207
+5,ghazal,33,28.4483
+6,hindi indie,32,27.5862
+7,bollywood,18,15.5172
+8,desi hip hop,18,15.5172
+9,hindi hip hop,17,14.6552
+10,desi pop,15,12.931
+11,hindi pop,12,10.3448
+12,punjabi hip hop,7,6.0345
+13,bhangra,7,6.0345
+14,punjabi pop,3,2.5862
+15,telugu pop,1,0.8621
+16,tollywood,1,0.8621
+17,exotica,1,0.8621
+18,soundtrack,1,0.8621
+19,hardcore hip hop,1,0.8621
+20,devotional,1,0.8621

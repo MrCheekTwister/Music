@@ -1,0 +1,64 @@
+rank,genre,follower_count,artist_count,percentage
+1,huayno,17935079,87,56.2613
+2,chicha,16813223,62,52.7421
+3,cumbia,15760065,51,49.4384
+4,cumbia norteña,12011446,14,37.6792
+5,salsa,4471659,36,14.0273
+6,rock en español,4449950,14,13.9592
+7,timba,4278931,33,13.4228
+8,salsa romantica,2886832,12,9.0558
+9,latin rock,2506506,4,7.8628
+10,bolero,1523557,14,4.7793
+11,latin pop,1415314,2,4.4398
+12,trova,1326088,5,4.1599
+13,colombian pop,1244428,1,3.9037
+14,latin folk,1073708,14,3.3682
+15,grupera,737124,1,2.3123
+16,latin hip hop,659745,8,2.0696
+17,cumbia sonidera,400402,7,1.256
+18,reggaeton mexa,339568,1,1.0652
+19,christian,261751,3,0.8211
+20,worship,261751,3,0.8211
+21,spanish-language reggae,208988,2,0.6556
+22,latin indie,193649,10,0.6075
+23,reggae,123762,1,0.3882
+24,roots reggae,123762,1,0.3882
+25,latin r&b,115883,2,0.3635
+26,bachata,99148,2,0.311
+27,nueva trova,89946,3,0.2822
+28,mambo,88097,2,0.2764
+29,garage rock,78883,1,0.2475
+30,proto-punk,78883,1,0.2475
+31,exotica,73742,1,0.2313
+32,lounge,73742,1,0.2313
+33,tropical music,60726,1,0.1905
+34,opera,57290,1,0.1797
+35,mexican ska,53104,1,0.1666
+36,son cubano,49581,1,0.1555
+37,latin alternative,41715,1,0.1309
+38,moombahton,41567,1,0.1304
+39,guaracha,32823,2,0.103
+40,bass house,30308,1,0.0951
+41,big room,30308,1,0.0951
+42,anime,30293,1,0.095
+43,african gospel,28469,1,0.0893
+44,christian hip hop,28469,1,0.0893
+45,organic house,24614,1,0.0772
+46,electronica,19352,1,0.0607
+47,black metal,18873,1,0.0592
+48,death metal,18873,1,0.0592
+49,grindcore,18873,1,0.0592
+50,bachata pop,18608,1,0.0584
+51,ska,17192,1,0.0539
+52,cha cha cha,14355,1,0.045
+53,latin jazz,14355,1,0.045
+54,emocore,13095,1,0.0411
+55,math rock,13095,1,0.0411
+56,midwest emo,13095,1,0.0411
+57,screamo,13095,1,0.0411
+58,sea shanties,6735,1,0.0211
+59,jazz beats,3398,2,0.0107
+60,lo-fi,3398,2,0.0107
+61,lo-fi beats,2208,1,0.0069
+62,drift phonk,1675,1,0.0053
+63,phonk,1675,1,0.0053

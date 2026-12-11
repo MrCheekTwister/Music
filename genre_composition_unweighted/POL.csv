@@ -1,0 +1,150 @@
+rank,genre,artist_count,percentage
+1,disco polo,117,34.3109
+2,disco,19,5.5718
+3,classical,17,4.9853
+4,horrorcore,15,4.3988
+5,classical piano,14,4.1056
+6,witch house,13,3.8123
+7,black metal,12,3.5191
+8,cold wave,9,2.6393
+9,punk,9,2.6393
+10,hyperpop,8,2.346
+11,progressive metal,8,2.346
+12,phonk,7,2.0528
+13,medieval,7,2.0528
+14,synthwave,7,2.0528
+15,space rock,6,1.7595
+16,djent,6,1.7595
+17,doom metal,6,1.7595
+18,sludge metal,6,1.7595
+19,death metal,5,1.4663
+20,big beat,5,1.4663
+21,jazz,5,1.4663
+22,progressive rock,4,1.173
+23,hypertechno,4,1.173
+24,reggae,4,1.173
+25,stoner rock,4,1.173
+26,sea shanties,4,1.173
+27,post-rock,4,1.173
+28,future house,4,1.173
+29,nu jazz,4,1.173
+30,drift phonk,4,1.173
+31,post-punk,4,1.173
+32,ambient,4,1.173
+33,dark trap,4,1.173
+34,dark ambient,4,1.173
+35,metal,3,0.8798
+36,brazilian phonk,3,0.8798
+37,neoclassical,3,0.8798
+38,speed metal,3,0.8798
+39,symphonic metal,3,0.8798
+40,bass house,3,0.8798
+41,requiem,3,0.8798
+42,folk metal,3,0.8798
+43,dark cabaret,3,0.8798
+44,progressive house,3,0.8798
+45,frenchcore,3,0.8798
+46,hardcore,3,0.8798
+47,hardstyle,3,0.8798
+48,breakcore,3,0.8798
+49,darkwave,3,0.8798
+50,ragga,3,0.8798
+51,jungle,3,0.8798
+52,folk,3,0.8798
+53,big room,3,0.8798
+54,space music,3,0.8798
+55,jazz beats,3,0.8798
+56,nu disco,3,0.8798
+57,emo rap,3,0.8798
+58,chillwave,3,0.8798
+59,vaporwave,3,0.8798
+60,grindcore,2,0.5865
+61,art rock,2,0.5865
+62,thrash metal,2,0.5865
+63,symphonic rock,2,0.5865
+64,anime,2,0.5865
+65,neofolk,2,0.5865
+66,tropical house,2,0.5865
+67,ska punk,2,0.5865
+68,hardcore punk,2,0.5865
+69,opera,2,0.5865
+70,downtempo,2,0.5865
+71,trip hop,2,0.5865
+72,psychedelic rock,2,0.5865
+73,jazz fusion,2,0.5865
+74,free jazz,2,0.5865
+75,progressive trance,2,0.5865
+76,trance,2,0.5865
+77,lo-fi beats,2,0.5865
+78,drone,2,0.5865
+79,chamber music,2,0.5865
+80,deep house,2,0.5865
+81,electroclash,2,0.5865
+82,eurodance,2,0.5865
+83,nightcore,1,0.2933
+84,deathcore,1,0.2933
+85,groove metal,1,0.2933
+86,rap metal,1,0.2933
+87,soundtrack,1,0.2933
+88,dubstep,1,0.2933
+89,gothic country,1,0.2933
+90,roots rock,1,0.2933
+91,house,1,0.2933
+92,tech house,1,0.2933
+93,acid jazz,1,0.2933
+94,math rock,1,0.2933
+95,avant-garde,1,0.2933
+96,minimalism,1,0.2933
+97,christmas,1,0.2933
+98,edm,1,0.2933
+99,jazz rap,1,0.2933
+100,jazz funk,1,0.2933
+101,minimal techno,1,0.2933
+102,deathrock,1,0.2933
+103,gothic metal,1,0.2933
+104,melodic metal,1,0.2933
+105,dub,1,0.2933
+106,melodic techno,1,0.2933
+107,celtic,1,0.2933
+108,turkish hip hop,1,0.2933
+109,heavy metal,1,0.2933
+110,power metal,1,0.2933
+111,hip house,1,0.2933
+112,g-house,1,0.2933
+113,vinahouse,1,0.2933
+114,german pop,1,0.2933
+115,vocal jazz,1,0.2933
+116,vocaloid,1,0.2933
+117,gabber,1,0.2933
+118,drum and bass,1,0.2933
+119,liquid funk,1,0.2933
+120,folk pop,1,0.2933
+121,uk garage,1,0.2933
+122,slap house,1,0.2933
+123,italian trap,1,0.2933
+124,grime,1,0.2933
+125,europop,1,0.2933
+126,jazz house,1,0.2933
+127,melbourne bounce,1,0.2933
+128,children's music,1,0.2933
+129,hard techno,1,0.2933
+130,techno,1,0.2933
+131,experimental hip hop,1,0.2933
+132,cloud rap,1,0.2933
+133,polka,1,0.2933
+134,hardcore hip hop,1,0.2933
+135,baroque pop,1,0.2933
+136,orchestra,1,0.2933
+137,disco house,1,0.2933
+138,funky house,1,0.2933
+139,lo-fi,1,0.2933
+140,latin house,1,0.2933
+141,hard house,1,0.2933
+142,dancehall,1,0.2933
+143,musicals,1,0.2933
+144,tango,1,0.2933
+145,swedish ballads,1,0.2933
+146,j-r&b,1,0.2933
+147,j-rap,1,0.2933
+148,canzone napoletana,1,0.2933
+149,neomelodico,1,0.2933

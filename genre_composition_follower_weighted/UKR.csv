@@ -1,0 +1,90 @@
+rank,genre,follower_count,artist_count,percentage
+1,phonk,1987756,22,27.8456
+2,drift phonk,1719396,18,24.0862
+3,progressive house,1049183,8,14.6975
+4,melodic house,1048570,10,14.6889
+5,melodic techno,1026642,7,14.3818
+6,techno,912199,6,12.7786
+7,metalcore,806895,3,11.3034
+8,progressive metal,760497,2,10.6535
+9,djent,748122,1,10.4801
+10,groove metal,748122,1,10.4801
+11,metal,748122,1,10.4801
+12,brazilian phonk,627514,7,8.7906
+13,post-punk,605641,10,8.4841
+14,german hip hop,451256,1,6.3214
+15,black metal,413621,6,5.7942
+16,speedcore,408162,2,5.7178
+17,hyperpop,274361,2,3.8434
+18,breakcore,259880,1,3.6405
+19,jungle,259880,1,3.6405
+20,doom metal,259538,3,3.6357
+21,space rock,251801,4,3.5274
+22,soundtrack,229359,2,3.213
+23,folk metal,217547,3,3.0475
+24,trance,201572,10,2.8237
+25,psychedelic rock,194803,2,2.7289
+26,sludge metal,194803,2,2.7289
+27,stoner rock,194803,2,2.7289
+28,frenchcore,177981,2,2.4933
+29,hardstyle,177981,2,2.4933
+30,hardcore techno,157421,2,2.2052
+31,gabber,148282,1,2.0772
+32,hardcore,148282,1,2.0772
+33,progressive trance,117574,9,1.647
+34,acid techno,115027,4,1.6114
+35,psytrance,83998,1,1.1767
+36,minimal techno,78623,2,1.1014
+37,cold wave,66410,3,0.9303
+38,death metal,64735,1,0.9068
+39,post-rock,60620,2,0.8492
+40,gothic metal,56601,1,0.7929
+41,melodic metal,56601,1,0.7929
+42,symphonic metal,56601,1,0.7929
+43,gothic country,51936,1,0.7275
+44,avant-garde,51491,1,0.7213
+45,post-hardcore,42447,1,0.5946
+46,screamo,42447,1,0.5946
+47,lo-fi beats,39873,5,0.5586
+48,g-house,39818,1,0.5578
+49,tekno,38838,2,0.5441
+50,hard techno,36404,2,0.51
+51,classical,34665,7,0.4856
+52,dark cabaret,32765,1,0.459
+53,downtempo,30477,3,0.4269
+54,future house,26393,1,0.3697
+55,soca,26316,1,0.3686
+56,trip hop,25764,1,0.3609
+57,lo-fi,25381,4,0.3556
+58,classical piano,24722,2,0.3463
+59,darkwave,23981,1,0.3359
+60,turkish hip hop,23676,1,0.3317
+61,dub techno,23505,1,0.3293
+62,synthwave,21452,3,0.3005
+63,memphis rap,16870,2,0.2363
+64,horrorcore,16447,2,0.2304
+65,drum and bass,15491,1,0.217
+66,drumstep,15491,1,0.217
+67,ambient,14309,2,0.2004
+68,drone,14309,2,0.2004
+69,organic house,13580,2,0.1902
+70,slowcore,13251,1,0.1856
+71,stutter house,12696,1,0.1779
+72,art rock,12375,1,0.1734
+73,progressive rock,12375,1,0.1734
+74,symphonic rock,12375,1,0.1734
+75,chillwave,10091,2,0.1414
+76,vaporwave,10091,2,0.1414
+77,neoclassical,9614,2,0.1347
+78,dark trap,9166,1,0.1284
+79,experimental hip hop,9166,1,0.1284
+80,jazz beats,8707,2,0.122
+81,orchestra,8454,2,0.1184
+82,space music,8141,1,0.114
+83,indie dance,6695,1,0.0938
+84,tribal house,6695,1,0.0938
+85,disco polo,6090,1,0.0853
+86,folk pop,4272,1,0.0598
+87,chamber music,2831,1,0.0397
+88,rally house,1045,1,0.0146
+89,smooth jazz,590,1,0.0083

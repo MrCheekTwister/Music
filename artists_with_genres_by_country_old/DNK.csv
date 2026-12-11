@@ -1,0 +1,537 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,0L5fC7Ogm2YwgqVCRcF1bT,Volbeat,72,2648724,7,hard rock | heavy metal | groove metal | metal | rock and roll | rockabilly | heavy metal music
+2,25u4wHJWxCA9vO0CzxAbK7,Lukas Graham,71,2608378,7,pop | pop soul | soul | blue-eyed soul | funk | pop music | pop rock
+3,7zMVPOJPs5jgU8NorRxqJe,Michael Learns To Rock,66,1599409,3,alternative rock | pop rock | soft rock
+4,0bdfiayQAKewqEvaU6rXCv,MØ,72,1466772,5,dance-pop | electropop | indie pop | synth-pop | electronic music
+5,4ehtJnVumNf6xzSCDk8aLB,Martin Jensen,62,1270961,5,dance | edm | electronic | house | tropical house
+6,1rKrEdI6GKirxWHxIUPYms,Agnes Obel,60,901153,18,folk | pop | singer-songwriter | ambient pop | art pop | chamber pop | neoclassicism | acoustic | alternative | alternative singer/songwriter | chill | classical music | female vocalist | multiple ipi | neo-classical | piano | pop classical | traditional folk music
+7,7sTKZr30LqC928DZ5P9mNQ,Heilung,55,738983,5,pagan folk | dark folk | neofolk | neo-pagan folk | nordic folk music
+8,2xW3pBjCngD69hC1wIUgjA,Axel Johansson,47,738766,0,
+9,6kBjAFKyd0he7LiA5GQ3Gz,Aqua,66,715769,11,europop | bubblegum dance | eurodance | dance-pop | pop | electropop | 2008 universal fire victim | denmark | norway | pop music | bubblegum music
+10,5i0ph60TnwTlIGrOZAmcZa,King Diamond,45,512221,5,heavy metal | metal | black metal | progressive metal | heavy metal music
+11,0yqCOSZ1i0c49UUbE8AzbQ,Rasmus Seebach,58,497222,1,pop music
+12,2ZQifdPOptKHxTaYTLh0BC,Kim Larsen,57,462435,6,rock | danish | rock music | visa | pop music | folk music
+13,3zDRCqOhJXJfS2YWOEwGMC,Christopher,62,461258,2,pop | pop music
+14,2Q9c6ETFOkDDTy53U7DIgr,Maximillian,51,458699,1,pop
+15,4O71i7ke5iIBX6RNSFoZbS,trentemøller,49,400418,4,electronic | alternative rock | ambient | electronic music
+16,7jPVuaaHLs4QVSuN561jZt,Jessica,34,374019,1,k-pop
+17,0W8edGiwAsv6HXF0Kyc2V9,Mercyful Fate,43,357640,3,heavy metal | metal | heavy metal music
+18,0lLY20XpZ9yDobkbHI7u1y,Pegboard Nerds,51,352411,12,electronic | dubstep | drumstep | electro house | edm | brostep | glitch hop | hands up | hardstyle | house | trap | electronica
+19,1J1DiyVfll4d0cos64VSZb,Danheim,56,347211,1,neofolk
+20,2KbikmQKGiUPR2ARs1h0sq,Gilli,66,305130,2,hip-hop | rap
+21,1SwmXTElW9TlkK2Rydgb4D,PlayaPhonk,52,292662,2,drift phonk | phonk
+22,3RbyaF3Pq6iDUKNp04AIcU,New Politics,43,283255,7,alt rock | alternative rock | dance-rock | emo pop | pop rock | pop-punk | rap rock
+23,50Lr1puweM1hFsF1LpIZLM,WhoMadeWho,59,272108,0,
+24,7avo0PmlW8O1YLEt9DnWQT,Studio Killers,56,271417,1,electronic music
+25,2D9Oe8R9UhbMvFAsMJpXj0,Kölsch,54,249302,5,edm | house | reggae fusion | techno | house music
+26,7c7ZeiPKWHf2E1rsf1P4VF,Medina,57,242494,7,dance | electropop | pop | dansk pop | pop music | contemporary r&b | electronic dance music
+27,0VUVvNFIyMeIWguwhhImIc,L.O.C.,51,216554,4,hip hop | danish | rap | hip-hop
+28,3544ImlskUwZqWJTmqWUsa,Myrkur,45,213372,40,atmospheric black metal | black metal | neofolk | dark folk | folk | metal | blackgaze | contemporary folk | doomgaze | folk rock | heavy metal | pop | rock | symphonic black metal | nordic folk | atmospheric | atmospheric metal | clean vocals | cold | danish | denmark | english | ethereal | female vocals | folklore | funereal | harsh vocals | mysterious | nature | new york | norwegian | pagan | pastoral | scandinavian metal | somber | swedish | traditional folk | traditional folk music | united states | usa
+29,2d7AMvzFwh5wUTuqQl3BAE,KESI,64,201884,0,
+30,71k6SmcYKiIPq8M2RxK2Jr,Nik & Jay,56,198078,4,pop | pop rap | rap | rapping
+31,1bLQBuSop3ekE5Qustj5nP,Bombay Rockers,37,185498,0,
+32,2UOx6w3eHpPKc3RBnNV3Rl,Safri Duo,62,170890,2,electronic | percussionist
+33,0XuMowqsbFr0TmhOHfmWuc,Joey Moe,49,170407,0,
+34,3LTXHU3DhiYzGIgF2PP8Q8,The Raveonettes,43,158578,5,indie rock | noise pop | garage rock | post-punk revival | shoegazing
+35,0tOrKkXIn3VYyVHFEPG6Xd,Galimatias,53,155872,5,alternative r&b | downtempo | alt-pop | rapping | electronic music
+36,46CuxapoPjUfIOiXdNq7qM,Oh Land,39,155502,7,alternative dance | electronic | experimental | indie pop | pop | synth-pop | pop music
+37,0lHoDF96DNKSIcIpcOfMnq,Whigfield,57,151709,15,euro house | eurodance | europop | bubblegum dance | bubblegum pop | edm | electro | electronic | italo dance | italo house | pop | synth-pop | denmark | italy | pop music
+38,1FWybrAwiSa0zKibdLfZZr,Blue Foundation,54,148253,2,electronic | trip hop
+39,6kDMoHTcBICPILP2aclPWZ,Mew,42,145022,7,indie rock | alternative rock | crossover prog | dream pop | shoegaze | nu-gaze | rock and indie
+40,6GTwMrB4u3hwcUyc9sU1UL,The Minds Of 99,56,144797,0,
+41,028xhPwqtWva4J0MkFHY2x,Mads Langer,47,138690,2,pop | rock
+42,1w2fVGZN37TieWhlqS8UwB,Tobias Rahim,58,135977,7,dansktop | pop | r&b | reggaeton | dansk pop | dansk rap | pop music
+43,4BaLB5aiExO29BEGVUisru,Be Svendsen,48,135822,0,
+44,4Pgbnc1zRPquMFR4iPH3MN,Phaxe,52,131992,4,progressive trance | psytrance | electronic | psychedelic
+45,74HomvqoUecDcUPRespyqg,Suspekt,55,129410,10,hip hop | boom bap | chillwave | downtempo | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop | danish | rapping
+46,19HFRWmRCl27kTk6LeqAO8,MORTEN,65,127930,4,edm | future rave | electro house | electronic dance music
+47,5BS8KSKJPeLeXfABQx0bXl,Mina Okabe,51,127058,0,
+48,68g1s6VqLLLBI3tXR0Bb7C,The Asteroids Galaxy Tour,37,126915,6,indie pop | acid jazz | grunge | pop music | independent music | psychedelic music
+49,3m6alJyeKYSCZ8078ttfaH,Jesper Kyd,58,124310,11,orchestral | vgm | video game music | _clean | danish | game | score | soundtrack | trailer | video game | electronic music
+50,0e7UgnX6ObqqX5EcMeuA0E,Gasolin',46,122821,3,rock | danish | rock music
+51,1YSv5pS7iY49Ech2SfHryX,Trio Mio,35,120628,4,contemporary folk | folk | danish | danish folk
+52,2I6gQ8HicF6er2NgjfkwGd,D-A-D,49,119223,9,hard rock | blues | blues rock | rock | bastard-blues | daisy's dead | epic | melodic | store-bjørn
+53,14nVYgOiwVBJIEATXIDYC8,Burhan G,51,118602,1,pop music
+54,0BYEp3eyHK9Wsp4t2Ad1R8,Toy-Box,51,117234,10,bubblegum dance | eurodance | europop | bubblegum pop | edm | euro house | synth-pop | danish | denmark | pop music
+55,1HQjBwlj8FSHMhVaNQ4tEI,VOLA,50,116922,8,djent | progressive metal | progressive | progressive rock | rock | alternative metal | heavy metal | math metal
+56,4nXezpatStChCEWVvYLjd5,TopGunn,53,116772,1,rapping
+57,3RYYha3CC7js2PHbcBHewt,ICEKIID,55,111003,0,
+58,2ZbyyCS8KLKsuoNlxc76Ev,Ude Af Kontrol,52,110139,0,
+59,1udruffum7CorOphFUMB9A,Kato,47,108502,5,house | danish | dj | hip-hop | house music
+60,6a3WaWgxrVmNIvaiTCI0Kk,Artigeardit,61,107474,0,
+61,1g0jeVx0irpIIjoOEflsHj,Shaka Loveless,43,104225,5,r&b | reggae | rap | hip-hop | contemporary r&b
+62,1d5Y2zrhRQ6R0plv652L67,Ukendt Kunstner,57,104002,1,hip-hop
+63,3pJK3CUpbnyX7ogDfAwa9J,Tessa,53,103177,1,hip-hop
+64,6Y99TxJKt19wJFbmpoRzLp,Shu-Bi-Dua,48,101556,6,pop rock | rock | danish | ærmelunden | rock music | pop music
+65,7wrulS1dfanckBnoxxEuS6,Scarlet Pleasure,48,98752,2,scarlet pleasure | rhythm and blues
+66,03hlOXqRyyXO3ectp3eEbU,Iceage,33,96164,7,noise rock | post-hardcore | post-punk | punk rock | art punk | punk blues | post-punk 2k
+67,2ZuweXv0TkfsidZOLZZoM2,HEDEGAARD,56,93624,7,dance-pop | edm | future bass | g-house | house | tropical house | trance
+68,5tqMW5dSAlvh0GvgD3XfDy,Outlandish,50,93492,11,hip hop | denmark | desi | dk | english | hip-hop | hiphop | panjabi | rap | spanish | urdu
+69,6jvJrJNRIBqin5CYaT2cup,TV-2,52,92955,1,pop rock
+70,2ytaRjGwyS3veZwsmr0SPj,Thomas Helmig,48,92943,1,danish
+71,6BpaTDEjadTL9Plx4VUKvo,Sleep Party People,33,92734,0,
+72,7MvgOAoxA9ZgOxtRBYxLWJ,Horrorpops,34,91513,1,psychobilly
+73,3DL71JYSG6VREkmLSzfWhU,Efterklang,37,90799,13,alternative rock | post-rock | rock | danemark | danish | danois | denmark | rock and indie | scandinave | scandinavia | scandinavian | scandinavie | rock music
+74,4OGo8f0tdKloP3IZwvnLqt,Pretty Maids,40,90784,6,heavy metal | hard rock | dinamarca | traditional heavy metal | speed metal | power metal
+75,0OTY72l7CC7ynKzp6N2o5b,Daniel Deluxe,46,89616,3,darksynth | synthwave | electronic
+76,1nIJEqPyIj5qutlgWNmQB0,Erika de Casier,45,87607,4,r&b | soul | pop music | rhythm and blues
+77,6N62Sla6F2uuEzNALo6720,Artillery,32,87058,6,thrash metal | metal | technical thrash metal | danish metal | dinamarca | thrash-metal
+78,5SUSe6NpDjc6BNKX8Dx0hj,Aura Dione,52,85821,1,pop
+79,1YwMnnHvnG64fJxYSVwmN6,Branco,58,85378,1,dance-pop
+80,6aHaYKL09sA8L260zXNlVR,andreas odbjerg,55,83668,1,pop
+81,3KPGTmc7LTodUo6mG4KvzQ,Nekromantix,35,83155,5,psychobilly | horror punk | punk | punk rock | rockabilly
+82,5BBBDm18Y0TCRXZggaOnZG,Fabian Mazur,44,83051,2,electronic | trap edm
+83,49loZrPArxoDvk5XKyugw0,Morten Granau,45,81701,3,electronic | psychedelic | psytrance
+84,4ZwOlDVAGXQo66ykbLQ8dP,Lamin,65,79921,0,
+85,7xNPROyVfkH4mcIxxCxySm,Junior Senior,53,79730,4,queer | rock and indie | disco | indie pop
+86,2eBqkaIfoNsOPCQCQEy5fD,Benny Jamz,63,79413,0,
+87,0XYZ6lwrxbtI9Ggh7GePbT,LEGO Friends,43,77006,4,audio drama | series title as artist | _consistency | fictional
+88,7JoViNQIqOIaxcBswboN5d,Ankerstjerne,51,76207,2,pop rap | urban contemporary
+89,5FwWkrkqRy9Qmny3vqxYUe,Tina Dickow,45,76186,2,pop | pop music
+90,4xFadP7L1YVwVSjDDfjKjM,Snavs,43,76144,1,dubstep
+91,6odCyuVrAMHyn0qrhinu9h,Puls,34,74368,1,pop music
+92,0iOe7zpme8Z6oTs4ffvJjX,Swing Republic,38,74051,4,electro swing | swing | freshly squeezed | vintage
+93,76JqkTKxRVKBFabbPiB8g6,DJ Aligator,47,72159,15,persian pop | euro house | eurodance | dance | disco | electro house | electro-disco | electronic | electronica | euro-disco | euro-trance | house | techno | dj | electronic dance music
+94,2lHSlOOSjpb0qKUkrpXT6J,Bremer/McCoy,52,71652,1,jazz
+95,2OLmN3LLWtLF7zerL4VdaX,Laid Back,55,70844,5,pop | electro-disco | pop reggae | synthpop | electro
+96,7wy9Plp8SD5l3LDuJubTcv,Jimilian,52,70168,2,hip hop | pop music
+97,71fY009eJ8QSpSNGDSkSuK,Dizzy Mizz Lizzy,41,69603,1,dizzy mizz lizzy
+98,3W7YeaPmcpi1UFutTF49kx,Sivas,52,67275,1,rapping
+99,7xSP5ABX7IOegINeUtUVay,Phlake,46,67191,0,
+100,0Hx4gv3eoiodtu6XYHF1X0,Siamese,48,66954,3,alternative rock | post-hardcore | progressive rock
+101,7HY8HFHBM9zrY5R9rlY3Id,Saturnus,33,66262,8,doom metal | death-doom metal | metal | death doom metal | gothic metal | death-doom | melodic death metal | death metal
+102,0pxhu7zSqPjBTUWMl6piHF,Molina,49,65922,4,dream pop | rock | shoegaze | alternative
+103,6eKJWEzLZq8jZix8hdYsv4,Cartoons,49,62357,14,eurodance | bubblegum pop | europop | bubblegum dance | dance | dance-pop | edm | electro | euro house | pop | synth-pop | denmark | pop music | glam rock
+104,6AWEo7TFXeaDNDMMFuE2YY,Anne Linnet,44,59962,3,pop | danish | pop music
+105,1twDsBPbUYeljharVfF6Lf,Gulddreng,39,59086,3,pop | hip-hop | pop music
+106,2tNnhfyBpjjEQEZywjlsCb,Sanne Salomonsen,43,59035,4,pop rock | rock | danish | rock music
+107,3vzyZYhXq78QlMV7VghI0e,Guttural Slug,33,58796,3,brutal death metal | slamming brutal death metal | slam death metal
+108,73O5T44Ui5WqxtW6S5JENA,Natasja,55,57687,4,dancehall | reggae | danish | reggae fusion
+109,3kdU3J8t1HUPZqFyScP8SF,Alex Vargas,41,57519,2,guitarist | singer
+110,7EJcUkbBsR4kN822bEa0ZS,Jamaika,52,57115,0,
+111,7Defmv25Kj9knpobhHIghm,Alphabeat,42,56157,3,pop | pop and chart | pop rock
+112,3Om2xQbLD6af0jmrMryO1w,Saybia,43,56007,4,rock | danish | seen live | rock music
+113,1f8PlfSHEW6fHnILSzm8dI,Smerz,40,54765,1,electronic
+114,6v8pFbihIDnlV6freVYMmZ,Carpark North,39,54661,2,electronic rock | danish
+115,7MEVbaqovx5IbZKeWv2aAk,Muri & Mario,29,53602,1,pop music
+116,227XsEXGsqypprsCKbrG6u,Poul Krebs,41,53373,2,rock | danish
+117,1TAcaMoUlvLpTUzh18TzDY,Causa Sui,31,53348,7,psychedelic rock | stoner rock | instrumental | jam band | space rock | stoner metal | heavy rock
+118,3UaEtP4pJGDhyEzy47AMzl,Malte Ebert,51,51569,2,hip-hop | pop music
+119,6idjJt47PjFydVRrAlNw4C,Hans Philip,53,51524,0,
+120,2BBIIe7eBYThLcIrZGZb3I,Athletic Progression,42,51366,1,lo-fi hip hop
+121,36Na2YYP8im6qQJBZu2fsa,Specktors,41,51272,0,
+122,6QAXPFWafsrhltnhogrQ1P,Jesper Ryom,43,51199,3,electronic | lo-fi house | indie soul
+123,4HPbe1kKBultculBbxH66X,june,39,50980,3,electropop | indie pop | inner struggles
+124,0WeWsgv7wWrgSHKBCInMv0,Bliss,43,49610,4,ambient | downtempo | electronica | lounge
+125,2uSVRVjYZ0PlJPdFHnBETu,creamy,60,49339,9,bubblegum dance | edm | electro | euro house | eurodance | europop | pop | synth-pop | teen pop
+126,3kI2qtr3zCuB4YbDl5yvkh,Djämes Braun,43,49153,0,
+127,4aXPrNXYJLziXeH7Obkea7,Choir Of Young Believers,34,48964,4,chamber pop | indie folk | avant pop | orchestral pop
+128,7Ap8xCd7d0xon5XnkLvn4i,KIDD,45,48828,0,
+129,5LnNAR8Bhv2vJCJzBnCw9P,Alex Skrindo,46,48722,0,
+130,4UuWBD7VIbkAGTdRlMEjCH,Magtens Korridorer,41,47758,1,magtens korridorer
+131,5G6LaA5I0P51M49dzJV5k3,Barbara Moleko,41,46785,1,pop music
+132,2dfY7zXIP61MKHtD175hFp,Noah Carter,56,46011,0,
+133,39jkKwgPU7ySrp4Pttvzl9,Bamses Venner,42,45728,6,dansktop | pop | rock | rock music | pop music | vispop
+134,10AROE3jG5grMdhlNyZiWo,MØL,36,44954,4,atmospheric black metal | post-metal | blackgaze | shoegaze
+135,6GebWeCCtey5pbQepRYD6c,Adrenalize,48,44950,1,hardstyle
+136,03WNJB1zKyqW8DimkHP4Bg,NODE,46,44193,0,
+137,3NsSv8HchEwfa7bGkjb4ZC,ML Buch,45,44041,0,
+138,3LQkEyryB8qsN20SutisqG,Eredaze,46,43440,0,
+139,21h3ZMAgqVovSFIqUoP3jv,Forever Still,37,43374,4,alternative rock | female fronted | modern rock | alternative metal
+140,0SkwL0prvhD2CWyqj0vlF6,Dynatron,35,42993,7,synthwave | electronic | darksynth | dreamwave | new wave | spacesynth | synth-pop
+141,6aAQxKW3u9K01sGfdMm5DD,MellemFingaMuzik,49,42862,0,
+142,3L1jDbMK9J4Rd6XVv0KDjS,ATYPISK,48,42719,1,rapping
+143,0E7PsXA3qAN3NCycrWDFaf,When Saints Go Machine,33,42604,1,electropop
+144,7I4cvfefaKzYwdihC3n2y1,Mercenary,30,42356,5,melodic death metal | power metal | death metal | metal | thrash metal
+145,2bfK6ltXa60B2egnErJvlO,CABAL,43,42233,5,deathcore | metalcore | ambient | djent | thall
+146,3csOC04onTexmX4IHflqID,Molo,43,42175,0,
+147,6jPriOYMyUL9kNonBI1CNd,Faustix,51,41911,2,edm | house
+148,460C51GopZ9kmWvz3Z0649,Gnags,41,41836,3,progressive rock | rock | danish
+149,4XXfhoWXcfQol6IXKIXclH,Lis Sørensen,42,41740,2,danish | pop music
+150,3OAc90xwVPVTPAbJcMVxxV,Mnemic,32,41349,5,groove metal | industrial metal | melodic death metal | metal | progressive metal
+151,77tySlfNCOSAhpjqD8Q8IL,Tøsedrengene,41,40918,1,reggae-pop
+152,3GGuPP6lGhVCYBFsqQfIom,USO,39,40661,7,hip hop | danish | aarhus | rap | rapper | hip-hop | chopper
+153,2rR0cafJvL0JVTC8E2qIqt,Saveus,47,40479,0,
+154,5WvYsVV3jtztF1kx86Y0yS,Malk De Koijn,35,40256,1,hip hop
+155,67pwWZtcg7U2P2keoeC9jW,Benjamin Hav,57,40124,0,
+156,2QoSPr8Jx3mLTCqgfpAwKb,Marie Key,43,39786,1,pop music
+157,1GKN1Js8fa19K23eIhOMhg,Annika,62,39465,1,pop
+158,5eJJoSS6weFQeI9AtNFLee,Denis Horvat,34,39271,0,
+159,04Sif7zzcEJZhYZy5BW3gZ,Dafuniks,48,39259,0,
+160,6M4RgHnN6u48xM8rbTintP,Clemens,40,38924,6,hip hop | danish | danish rap | rap | hip-hop | pop music
+161,4Bu9ocyPQWQRyk3kXDSNlv,Carmon,47,38705,0,
+162,2aGCFk3Mvhs9Am7JHwoyRr,Svaneborg Kardyb,46,38149,3,electronic | jazz | electronic music
+163,09rD2V564B6VYi5yAnvVVg,Kwamie Liv,30,37789,0,
+164,4xcn3zUUGf03kOIJueXHVp,Kasper Bjørke,38,37596,1,electronica
+165,5SwsSD9zyWaWeVyK9qIW9l,Lord Siva,46,37256,1,pop
+166,2GmsPqiejcB4bPdxJpkCh6,Citybois,44,36850,0,
+167,23jSIm8VfKV2HaQJtfR3PK,Pyramaze,33,36702,8,power metal | progressive metal | rock | fantasy | feelings | legends | life | myths
+168,14bt7qAPOSPw76Fc1WFGM6,Tim Christensen,38,36301,2,rock | rock music
+169,15BYnFahZPTexrVSiqxbK7,Sort Sol,34,35850,6,punk | punk rock | rock | 4ad | danish | european
+170,25yCmYx78hTeQu2RD7ZAvz,Svartsot,28,35668,1,folk metal
+171,0thQkzSyTo4l3zbpibZznQ,Hjalmer,45,35434,0,
+172,2nnBn2iyqkuOBj85nhGp1k,Infernal,47,34759,2,dance | electronic
+173,0OG1DoaGFeeXGYBGbbCjka,Ghost Iris,25,34679,1,progressive metalcore
+174,67QjO1hSxmYnra5p51qjig,Croatian Amor,38,34644,3,ambient | electronic | experimental
+175,3zH5giTwRVntj4cnZWkF6A,John Mogensen,42,34553,0,
+176,0BecZI4vqLoN178y3f16XJ,RH,43,34469,0,
+177,7HAfa0zXzOgIEUdyxE08AO,Shooter Gang,45,34440,4,drill | gangsta rap | hip hop | trap
+178,65jgj6SqhyQN9TEh5g0Unu,Cryoshell,43,34152,5,rock | alternative rock | rock music | heavy metal music | hard rock
+179,3pVeFlyhwHatDeau2SQyPH,ADHD,40,33925,4,dance | electronic | electropop | hands up
+180,0Rx7qgEFYklSZgXkFgwLZL,Niki Istrefi,40,33763,1,nuno
+181,0xdoa2u0W7fR3GUqkZIUxD,Heldom,48,33674,0,
+182,4e2tVpGd0doErQ4dzVyxu6,Fallulah,30,33531,3,art rock | folk | indie pop
+183,6vxJe361JSKmxXcI8uJpyM,Johnny Madsen,44,33319,1,rock
+184,6gBmiKOt38JSrowmeMqawZ,Pattesutter,40,33264,0,
+185,3DUcyOjqFfZ67aEULlZ0CE,Sys Bjerre,36,33097,0,
+186,6kClxEibflIbA231B95OYX,Danish National Symphony Orchestra,48,32965,4,classical | danish orchestra | orchestra | symphony orchestra
+187,4uvOZHqwKYuWz1ywTBN5En,ZK,40,32789,0,
+188,4UtjZRQc6qXhAd1kqyLvqp,BAEST,27,32449,1,death metal
+189,1IWMpdsWQeTckTQSGVNj8N,Fouli,41,32423,0,
+190,30ut8L4gmEz4vNr1zNhpbh,Ida Corr,57,32023,11,dance | dance-pop | electro | electro house | europop | funk | house | pop | dance music | pop music | rhythm and blues
+191,3Y5DrePVX41yXqnaA1JDIo,Niarn,40,31976,2,danish | rapping
+192,18x7cMASHAS2NJ4kcLJa1u,Lust For Youth,38,31951,5,electronic | experimental | pop | electro pop | minimal
+193,6bdOuFTmkGliFvCkdpH49Z,:Of The Wand And The Moon:,31,31949,3,neofolk | dark folk | danish
+194,4c5YsU2iQX3LvAKdPa0A8P,Søren Huss,40,31672,0,
+195,7IVgVM49Z4ztdmOqOIxhvP,Toby Green,37,31323,0,
+196,3wQcURnqzPGHE0gzY5nE6G,Emmelie de Forest,38,30822,4,pop | traditional folk music | pop music | folk music
+197,6EYEbuEhF2WMVU47iUJNBS,Gio,46,30695,0,
+198,4FD9joiv6N5yWEnxxbyC59,Me & My,49,30448,13,bubblegum pop | eurodance | europop | bubblegum dance | dance | dance-pop | edm | electro | euro house | pop | synth-pop | techno | denmark
+199,3elCsuJ1JjDeAd8mjlRRX5,Blæst,50,30444,1,pop
+200,7c1rIwBQdZMoJD4VE9luoS,Saint clara,47,30113,0,
+201,3oM2douHxNqMYMbRNkT1tr,Jonah Blacksmith,50,30104,0,
+202,0klcoRwPQF1GMv8FrA7F8V,Leæther Strip,30,29792,4,ebm | electro-industrial | industrial | dark electro
+203,21gbsnlPT5hyxKDKHsBtQj,Stepz,47,29618,0,
+204,1B7QysZd61axZ8HxJgAVRV,Illdisposed,33,29372,3,death metal | groove metal | melodic death metal
+205,2pobDPwk9fuzujz5YKKAVB,Jada,43,29316,0,
+206,2wUYahgemhGsBv9a51NfTn,Iron Fire,23,29052,2,power metal | heavy/power-metal
+207,323gjVOWgnKGW3VuT8VKTx,Skinz,48,29041,0,
+208,5IpqfN8Pqjy89nj1IfuOXC,Baloosh,52,28835,0,
+209,7qiyPneI60DzZmxVxC7689,Astrid Sonne,45,28665,1,electronic
+210,62ytrJr6FZ6W1boNI1Y0O3,Rocazino,44,28626,1,pop rock
+211,5TRVLzyHn2sEJsu1fwbv5S,Søs Fenger,47,28351,2,pop | danish
+212,7fOvQFIRL7o1WGXujMXQ46,Raske Penge,35,28020,1,dancehall
+213,2HTE5rhkzmNb4IiGrop13q,Sleiman,45,27934,0,
+214,4OzJnEy8ZSFGgTfJRlszdL,Lars H.U.G.,38,27909,2,new wave | pop rock
+215,1djxnRn6jJcQtVGJ4lTDvP,Afsky,27,27895,2,atmospheric black metal | black metal
+216,4v5M2g2hKOoaUceEgJbr80,Turboweekend,37,27641,3,alternative rock | electronic rock | synthpop
+217,2rHW9XpYMGsHj7BmAOSmr9,Noir,46,27526,2,house | tech house
+218,3bphZJ7NojBKcoCeBOSJ5Z,Schacke,29,27522,0,
+219,5269oiQ5yjMDcgXoJr6zkw,Guldimund,45,27495,2,indie pop | pop
+220,1xjy1n1rvPz3ud7iXNgveF,Annika Aakjær,40,27401,0,
+221,5EXeUuYgGRA1RnXHqALLDL,Peter Sommer,47,26956,0,
+222,6Id4InLJZT9Gzsl6KrAqAN,De Danske Hyrder,37,26928,1,hip hop
+223,0EyQK4yQkyCubak3DZydiV,Daze,40,26816,9,bubblegum pop | eurodance | europop | bubblegum dance | dance-pop | edm | euro house | synth-pop | danish
+224,2toxhc2iSbFHWgy3VMnqR7,Emil Stabil,37,26554,0,
+225,7ywx4levGzk6v90WXQToXe,Anders Matthesen,42,26410,0,
+226,4CtKkvQ9cQLDkJMJDS3XAD,AMAL,45,26199,0,
+227,1fFtjgqU6Z2vKBmk5Z8z3o,Undergang,25,25967,2,death metal | denmark
+228,2CzAMm46coQpauDZj4a4ic,Royal Hunt,26,25710,6,progressive metal | heavy metal | hard rock | neoclassical metal | power metal | metal
+229,3vSX14E4YqHrx8nyXeOVen,Pil,50,25690,0,
+230,2P6G4CYRAhpRKMXy097RSL,Jung,42,25318,0,
+231,71bX2v2nDPLqlMmFzV5CjP,Karl William,39,25129,0,
+232,1p2z4hiBCkxfWZ6OvyGBSA,Benal,38,25097,0,
+233,46mTDHjdFjTREan8wen9Gg,Danser med Drenge,37,24627,4,reggae-pop | soul | pop music | reggae
+234,3pVuaUisHmRfVy53qWwmql,Daniel Schulz,49,24616,1,pop
+235,4cc6PmIfhsUCGJUU9QsxEy,Coco O.,49,24575,0,
+236,7nTJiFjyiKrXA9ZfWmyl5o,Ray Dee Ohh,40,24562,1,pop rock
+237,27eEve8Mu7Zv8DGDIz4peE,Hugo Helmig,37,24554,2,pop | singer-songwriter
+238,03IbEiokQjTDfvdyIYV5D4,Ida Laurberg,48,24456,0,
+239,1eRYyElVUGEF92i35eVLsb,Daniel Kandi,33,24369,2,electronic | trance
+240,1GVgZYVXollElCpn7FCHaV,CHINAH,27,24338,0,
+241,0GLSraWh95uXS5s8nIuJ8Q,Konvent,23,24255,6,doom metal | death metal | death-doom metal | metal | doom death | doom death metal
+242,6rmNdcuNwzokE2TQaI0ubr,Girls in Airports,30,24234,1,jazz
+243,77gYgkCUtHer0Azs2WKCnB,Jesu Brødre,31,23926,0,
+244,0LDCMz2as9KQgSlX3KJNYx,Asinhell,24,23865,1,death metal
+245,1LMt3kmbcvohxSqbRiSeFk,Lars Lilholt Band,42,23745,0,
+246,1PqkzV8bXUf9ZBPC6OJo7o,Kongsted,33,23711,0,
+247,3k785W4GFDnZfTortQlhMA,Nicklas Sahl,39,23653,2,pop | pop music
+248,2RMn57qMY0yhUiIYdtUXlh,Blaue Blume,47,23003,1,indie pop
+249,11lfQgLbVZRnR7tbtAnzhk,Barcode Brothers,47,22686,2,electronic | trance
+250,4IE8lT02HoEygu1flFQB7m,Raunchy,27,22678,7,alternative metal | groove metal | heavy metal | industrial metal | melodic death metal | metal | metalcore
+251,5WQuRVeLXX0qH2lVFZYhl5,Hatesphere,23,22500,4,melodic death metal | thrash metal | death metal | groove metal
+252,6slrkfC61k7yWM5Hl5USES,Jakob Bro,37,22025,3,jazz | contemporary jazz | john abercrombie
+253,2wdsck730u8ZhDA7eVHw7m,Barselona,43,22016,1,pop music
+254,3SyJZpVRYuncgXPtjAceOJ,Panamah,47,21729,8,dansktop | downtempo | electronic | electronica | pop | alternative/indie rock | dansk pop | indie electronic
+255,194t6dRuvsKUfqu6J21g5K,The Blue Van,30,21577,1,blues rock
+256,49relnvZqce65Sj3QiQAaI,Liss,31,21436,1,pop soul
+257,7dkujWxvEqOlFAo979V68D,Danish String Quartet,38,21288,1,string quartet
+258,0U8k7A7exNraVR7goI7X8G,Anubis Gate,19,21165,1,progressive metal
+259,05X5qdeeGgBQe115bTNlWu,Pede B,42,21164,11,hip hop | battle rapper | danish | danish rap | freestyle rapper | mc's fight night | mc's fight night 2005 | mc's fight night 2007 | mc's fight night 2009 | mc's fight night champion | rap
+260,1mbYtO5wyUaGVCFQFPPwme,Danseorkestret,44,21053,0,
+261,7HhY2BesKCaNSBRigohHXj,Page Four,38,20886,0,
+262,63Fx3pGfBPY8iKByqXEbIg,Hanne Boel,39,20873,6,pop | pop rock | pop soul | soul | pop music | jazz
+263,5PcCFmsEQz3wWeZ8q5amGF,Djuma Soundsystem,36,20631,1,electronic
+264,3Tg0bQKDqc4ONwmKywDq72,MAS,57,20338,0,
+265,4KQ5Y1mDvgEUSxKk5FT7pS,Katinka Band,36,19949,0,
+266,0YF2oUwHHPo0VTGuqgYG0X,Thor Farlov,50,19790,0,
+267,71le7jtjw9hq389Fnvi6XM,Soleima,35,19659,0,
+268,72fdBvuHxCR7PLvj0osbhR,Julius Dreisig,47,19348,0,
+269,3yJvUOZq6oH130RTa68hQz,IOTUNN,33,19249,5,melodic death metal | power metal | progressive metal | death metal | progressive death metal
+270,72Syhg4FIEracKDa3yumQY,Lauge,48,19112,4,ambient | dark ambient | drone | space music
+271,6xfKNngTw1zxViM96HSTCq,Mumle,57,18955,3,pop | indie pop | dansk pop
+272,0KsynJ8gT2Z3z78tdkCBJu,Dreamers' Circus,34,18897,1,folk
+273,0AQTNnuQ6OZRjzy5MWuqfg,Basim,37,18854,1,pop music
+274,1p2jAzBu31C2CoORbhZROz,Rangleklods,28,18801,4,electro | electronica | rock | indie dance
+275,3vWNt0v9SDrvJjyXfz1Tui,EaggerStunn,25,18763,0,
+276,09VsCALGBjeVE3pq9k085d,My Bubba,27,18661,7,country | acoustic | female | folk music | icelandic | scandinavian | world
+277,2ws8pkPraOgD2gzMM6hUsh,Larry,43,18646,0,
+278,1BQaZSq1KsLOZGzjG5QxRC,Enur,53,18613,2,fixme artist credits | soul and reggae
+279,2Vh8aP2vH9nBqIa6qWLvKI,Anna David,32,18611,1,soul
+280,6DCYYeX3Iqic6GnQTXM3n4,Vanir,26,18449,2,viking metal | melodic death metal
+281,2hyMuTjcOQsuC1QV0paUBA,Drew Sycamore,41,18216,2,pop | pop music
+282,1gA55xnafhPiBIM07ZlXHA,Hexis,22,18065,0,
+283,65j5Z2r4jx1WacwcJ91UCQ,Flowjob,23,18019,3,electronic | progressive trance | psytrance
+284,5Ppbc55kNdjvxP8Tw2P8S9,APHACA,57,18003,2,pop | pop music
+285,3pPHLLecNGUHm0dqmJ6BRD,Wice,34,17854,4,darksynth | electronic | synthwave | darkwave
+286,1gZsxNKQOP0Bu2Obdx1YNR,Kaka,32,17729,3,dancehall | reggae | danish
+287,5aubywQASFk4xdR0fVTxFR,Lydmor,43,17667,1,pop music
+288,721bfjbiX9Koqt2rO8PWOY,Lowly,30,17481,0,
+289,15aOr46F3YwJuuIut4pmBp,Sko/Torp,36,17408,0,
+290,4j8KP6LIyjhpM282XUhjoz,Tommy Seebach,43,17369,2,dansktop | pop music
+291,3sdeNhCYLAMuRVsJPMNYO6,Axian,40,17118,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+292,32ejcIBfk6cbs473H0LlBE,Rune RK,43,17108,2,breakbeat | electro house
+293,6M6LWvHKgBle8SUtSpq6SU,iamalex,49,17021,14,hip hop | lo-fi | lo-fi hip hop | boom bap | chillwave | disco | downtempo | electronic | french house | house | instrumental | instrumental hip hop | techno | lo-fi beats
+294,1qsxkBmYBbdMRaiqo0WvyY,KoxBox,18,16895,3,goa trance | psytrance | psychedelic trance
+295,2MaqdTB8EUuYLUPDJipWG2,HUGORM,45,16579,1,electropop
+296,3avPddG7jWQgYORvxr2Mm1,Dawn of Demise,21,16499,1,death metal
+297,7HWdmhoIhvXEHikALsGT4w,Junkyard Drive,35,16481,0,
+298,0b5O6qb6F6xblnTR07SqOk,De Eneste To,34,16480,0,
+299,47SGfUcUpNggbIN9pfjDPX,BaseBoys,35,16152,1,children's music
+300,4HEZdTnwi6G8nAotn7x6nz,Jacob Bellens,33,15980,0,
+301,6pB3VONh1Qw6G63r9WYFlI,The Savage Rose,31,15979,6,psychedelic rock | gospel | progressive pop | progressive rock | danish | rock music
+302,6kEyGr2dFnzcKGxpHmnJnn,Sofie Birch,34,15920,5,ambient | drone | free folk | progressive electronic | nature recordings
+303,673nUEedXxOIdNlPvxXLiM,Niels-Henning Ørsted Pedersen,30,15868,5,avant-garde jazz | hard bop | jazz | post-bop | third stream
+304,3FtuExHiGsLvTnreIt7i2x,Phronesis,17,15627,1,jazz
+305,1R9fj5Tiy9XMFp5ANzS7FA,Jhove,55,15502,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+306,3nvGdNkcrq1IYHgJBw28Nm,August Høyen,49,15461,0,
+307,5LcNaarbF34TMSkVLE7YQc,Merro8,49,15442,0,
+308,2EZtpQoE2woRpkaRhzmpj6,Søren Bødker Madsen,32,15442,0,
+309,2z8iTQwzBF1lbIN2oUkdIP,Stig Rossen,42,15373,0,
+310,0IfpyCP48pZ9kkFVSeHbC5,Birthe Kjær,37,15158,5,pop | dansktop | eurovision song contest | singer | pop music
+311,1qBqsr5kuSRxPn13aE8fnY,Spleen United,27,15134,0,
+312,0cVit0XTp4KB738vqWkUZ3,Main Phase,39,15104,3,2-step | dub | uk garage
+313,5S2oc3f44h29wPBZzNycKF,Johnny Deluxe,40,15091,1,pop music
+314,0RjRKOa7U4I2rSj2FkJs4A,Beko,29,15036,0,
+315,0bvLGQcToNe2fbO2IIXpvN,Fuimadane,32,14965,1,folk
+316,6zZ8Lmr2Rd47Sa1CeACFEi,Sømændene,35,14928,0,
+317,09GJU4jF4zhNfN72mTyMCi,Nonsens,38,14842,0,
+318,5A490wDfownZLDcpIDOJiL,Laban,42,14831,4,euro-disco | europop | pop | synth-pop
+319,3hKKEBEqHescWFDhTRSRVg,Julias Moon,32,14811,1,pop music
+320,2GGL93jyTZ4X7uidHSJhIr,Kundo,53,14556,0,
+321,36EOFeq5ZtWgYULc9SbEbL,Kandis,41,14034,2,dansband | dansktop
+322,1dMKCVDiKj96gvK3Agana5,Mowgli,41,13935,0,
+323,2Ghddt4G7272vYt4xOyYWm,Moon Panda,33,13780,0,
+324,0fzvJQrOtf2nhtgNCRZ022,Naturalize,36,13734,4,psytrance | electronic | progressive trance | psy-trance
+325,36b2HS4EqRatnoeOwu1IeN,800pts,41,13675,6,new jazz | rage | trap | experimental hip-hop | hip-hop | rap
+326,7wwdO3koJONTrS5TtFJ8RN,eee gee,35,13590,0,
+327,3ehJII4G3bu26Ga4IurYBp,Lasse Skriver,35,13309,0,
+328,73I7vbj7hzsw8rW4LUoxtz,Carl Nielsen,34,13194,9,classical | romantic classical | composer | conductor | danish | danish composer | danish conductor | opera | symphony
+329,6HAdDbfnR8PXoiGqU5cJeD,Casper Esmann,49,13154,3,alternative folk | folk | pop
+330,7ypOZKaKGrCf3V6pOuaXiM,Alexander Oscar,35,12983,2,dance-pop | pop
+331,2ekValwbXG7P55xYXwWOZx,M.I.L.K.,36,12933,2,girl group | one release discography
+332,3URr4mVeKO454UyOuWJrF0,Flødeklinikken,32,12871,0,
+333,5Kf73Whb7MShPJMFlvv8k0,Nandu,44,12851,0,
+334,4pM3DAhLOqMQT5z4pl0Sri,Brødrene Olsen,36,12818,6,dansktop | pop | aln-sh | danish | eurovision | pop rock
+335,6vlW47l7HYnEr8kLoj8aMT,Guttural Disgorge,31,12782,2,brutal death metal | slamming brutal death metal
+336,3TnlUNMMrwW2IYrlBDTygL,dj g2g,46,12665,0,
+337,1NukGkOinsm6M2Evhb3Icf,UFO Yepha,33,12617,1,hip-hop
+338,5W3Q0PiFwL9CCPJ6YDDibK,Black Oak County,36,12533,3,alternative rock | alternative metal | hard rock
+339,1ZbCKyEsrRqlHVirYa6lXf,Oliver Jensen,33,12391,0,
+340,3V5yOjNuGf5OyDBXGFwCpG,Bellhound Choir,40,12142,0,
+341,4WnhWF0prnUJ7sHHi5Aoun,Emil Kruse,39,12115,3,uk garage | dansk pop | dansk rap
+342,7EuzcvdfScUqksgKfyN7J0,Fyr Og Flamme,31,12075,1,pop music
+343,2t2SajHgMvgw0Y0X1zHmDt,Hymns from Nineveh,33,11981,1,indie pop
+344,4KnCJu3hmsLrG3XTNs8Jw0,Sandra Hussein,35,11908,0,
+345,7waR4b5Jd0R39qLTFhOJWh,Søren Bebe,46,11893,0,
+346,1qs72LBhNBAQGwxFAnlo0x,Abandoned,39,11774,0,
+347,6sD1VWBxY4tmLlLm3nsgEC,Cisilia,34,11770,1,dancehall
+348,5tCPpDoXfTKy5yTongtDAT,TOOMANYLEFTHANDS,43,11736,0,
+349,2JfU9lZol5arnvYR11noIb,DJ Splash,34,11733,0,
+350,7yNRNJLaYfFD1EINyJiYap,Kasger,32,11687,0,
+351,4m8RWSTxfjqHFo2NlLnjix,De Nattergale,31,11562,2,comedy | dansktop
+352,38OuwRRstYfgqeP4EciiWU,Jacob Aksglæde,35,11384,0,
+353,16EmDsIYHYtxgSNfjEYPf8,Bjørnskov,40,11245,0,
+354,4To5l2s8aVmU7p8tD54CKf,Hvalfugl,40,11217,0,
+355,2wQCkBACRNTFCSLPfUikBx,Mekdes,44,11195,0,
+356,32sqNe2WFtog9WufAVd8EI,Søren Bebe Trio,42,10996,1,jazz
+357,5NYUb39ntjgN7cRtN4y25T,Anton Westerlin,56,10892,0,
+358,1jdUu8RsoIhTGLeJvzoACP,Henrik Lindstrand,38,10848,0,
+359,4MDM56W6RidntU2HH9mQUU,Kenneth Bager,33,10726,0,
+360,6PUFh0Oa8MkLlpkfovzKnC,Hr. Troels,50,10640,0,
+361,6K6MsblQYdl29dlOgCKul2,Malene Mortensen,41,10624,3,jazz | pop | vocal jazz
+362,0MyW1l0mSMSCicpUcxdr6C,Emma Sehested Høeg,47,10489,0,
+363,3gNjxcKLkMfZYKlLxn0O9F,Moo Latte,53,10379,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+364,36mHwYa65L0WZbAXY2iSGw,ELOQ,36,10300,3,hip-hop | electronic dance music | electronic music
+365,38322CAyy6I2qYaGqluMkV,KANT,40,10176,0,
+366,0c2kLTUTikqUpkRjJOerzf,Mashti,37,10144,0,
+367,2ClAWj3iKUlyddnvR6faUP,Jacob David,55,10129,0,
+368,5Eb9Tyd8uGdju7tI8FPQXr,Zuloo,53,10086,0,
+369,5Org3M2mFFEFd8A57h9Yv2,Zar Paulo,40,10002,3,rock music | pop music | alternative pop
+370,7nCIXUCqZmxntAGJMyls5c,Svea S,50,9950,0,
+371,0YFOK5sYNqbCJEgD0xOti9,Bless You,50,9860,3,dance | edm | melodic house
+372,1sMYEFib6APIW3JjkY8pYS,Elias Rønnenfelt,52,9801,0,
+373,18JlbX3l0yzlwdnQVJrLsp,Tripolism,48,9659,0,
+374,6XFVoO2x9F6P1FxZy1PG4H,Cæcilie Norby,32,9655,1,vocal jazz
+375,4sEkY4bx8a0KM6yfBUaSeG,Christian Brøns,32,9586,1,pop music
+376,4UxkyClhUPBeJjyGwHvgaV,Emil Lange,37,9577,0,
+377,1R5R9EyBe8MxRuD3BIXaV2,Funkstar De Luxe,48,9382,0,
+378,0n7N0GtNzbN6xgx7J14pWg,Emok,33,9297,0,
+379,6t9tbRO9Lv6Oq6xtVwfdrn,Theresa Rex,47,9295,0,
+380,05gAr4rfrOofxGPewzWnAF,Trine Therkelsen,47,9185,0,
+381,6P9001LmAdPIqvcdDhYduM,Ronnie Atkins,38,9162,4,aor | hard rock | metal | rock
+382,6sqESiip3bGRmC0DUu6640,Bogfinkevej,35,9081,0,
+383,0OhwwB6b7ugDTS41UT4YJS,Danser Med Piger,38,8988,0,
+384,6IH1y7lDZ4f5emA2chtADV,Blak,37,8925,0,
+385,1RJznM4DOSV69NWbkq3RA9,ozzy,53,8877,5,bossa nova | future bass | hip hop | house | r&b
+386,6EN9iGovybDcQZ2NtsqMFd,Sigurd Barrett,45,8737,0,
+387,77Y8znH6FsXmoGzwxbFlOz,Ella Augusta,51,8692,0,
+388,2Wqxw6V3d9ZzAf32jTjwW7,KALASET,45,8684,3,indie pop | pop | indie rock
+389,4yjIpvFyJJItB8Rh9o6Guw,Vakhtang,32,8654,0,
+390,1V1TVU82iVw065XEKFS6z4,I Am An Instrument,38,8644,0,
+391,1fFTIIHpCj2a0Xv5Xls50Q,Hess Is More,31,8370,0,
+392,222TzH91go6DByqjFQCOGl,Peder,35,8355,0,
+393,2pTv3pLM9Cw3tblbBHOAzN,More Plastic,36,8293,0,
+394,1WLr84Nec3Bb8xuxgQZGb9,Mille,54,8043,2,pop | dansk pop
+395,0QlmyIn6tbtm2hn8dpljom,Michael Hausted,42,7803,0,
+396,5NvOXHyejl7e4KQnuFed5O,S.A.M.,38,7697,0,
+397,5UECxOkeFG2n9ESNADgASX,BEN & TAN,38,7593,2,pop | pop music
+398,0Nj6EN5mur7EJHl0aZuGP7,Vera,40,7543,0,
+399,3zuy1LOMq0y8aHZn4Ogax0,Rune Rask,42,7395,0,
+400,5tF4j2R7iNOIFdmpmEsn3s,Mike Gudmann,43,7170,0,
+401,2z92TjllsDfZLyBjp0SDuq,Hoffy Beats,55,6952,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+402,3gNrXpoktWM1xFNdHNG4ZP,Casper Fox,44,6737,0,
+403,6yTeWbdwQqIVfU1jGk2aeH,Le Boeuf,40,6686,0,
+404,4kg2lRWVK6LDOwPfhQrhsn,DJ Disse,31,6584,0,
+405,1L4HGLMFRrJsAnug5M7slL,Ericka Jane,34,6575,0,
+406,38PAFXQi0atIV2ztzlIdAS,Mona Moroni,43,6429,0,
+407,1kGTLuWrXcKIc0ocyMAY7Y,Tina Stachowiak,39,6369,0,
+408,2356dfnXmbn9pH0xE2sYQ5,Fine,39,6235,1,hypnagogic pop
+409,54AYfjvNjvNRpRUos9PEf7,Otto Brandenburg,32,6194,3,dansktop | pop | dansk pop
+410,52LZWpBjyCiys55XTYLcGT,Rollo & King,33,6030,1,pop music
+411,1aCZzByicOHcS6WpNPwqXV,Astrid Engberg,31,5964,0,
+412,08Mi8yWtTfL2aWlZIG135P,AWADA,31,5915,0,
+413,61colh5ssNlVYwuzlQyB1u,Gitte Hænning,38,5903,14,dansktop | schlager | ballad | jazz | neue deutsche welle | pop | vocal jazz | central european traditions | dansk pop | german | international | schlagerparty | vocal | vocal pop
+414,7a5hqyXa3DANEicriQDURV,David Jay,43,5899,0,
+415,5XThsmRraC5gvRpetD2S1q,Tim Schou,32,5891,2,pop | singer-songwriter
+416,7l2gykN6ATgE2ImbhwoNO2,Notize,35,5833,6,deep house | electronica | house | tech house | techno | indie dance
+417,38a6pEFZXm2SDt7creXOGC,Sukkerchok,31,5811,0,
+418,1oSPTV9V3PDN07g72qq9tK,Cezar,31,5778,0,
+419,3Bk5RjwygQxOaU7xgFwj7O,Teddy Edelmann,34,5734,0,
+420,51GkQKgac6wqdicVA2DvPu,Stine Grove,35,5719,3,singer-songwriter | vocalist | electronic music
+421,40k85G0FYRLzZnHmfUc2mr,JOSVA,52,5694,0,
+422,1QRod4LR53Ouoq8XoGdF4Q,Kaj og Andrea,40,5653,2,children's music | pop
+423,0NShpiolVrABxF4nKiSL39,Ginne Marker,31,5651,0,
+424,3P5BX46nHeJprcr04amwkV,Martin Stig Andersen,33,5630,1,video game music
+425,0B6IiyD6eUa5YfYzGz0L5V,Theis EZ,35,5445,0,
+426,7qdfsnEchf1XUtIJBsBTTO,OLIVVER,41,5333,0,
+427,0cc3y7owJCbx8MuYJZI6As,Kind mod Kind,39,5333,2,pop music | electronic music
+428,0rhvpJA9qFkdTot8R8AdaQ,Santino Surfers,32,5277,2,psychedelic | surf rock
+429,1QgZiL5uQ3WN1sMkmbVaGM,Snorre Kirk,47,5230,1,jazz
+430,05H8WnuJP9pO3p7VSV0cZh,Isaac Kasule,37,5194,0,
+431,6cD6zHzod1pg68dRitjQDU,Hva Snakker Du Om?,36,5080,0,
+432,68Re4wugc13HVak1p8Zawl,Yestalgia,48,5063,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+433,5waIYqZSsMaTQqdL4QnqyR,Boye & Sigvardt,31,5062,0,
+434,4DZ5VR6bUEFtiXoi6IsfcD,Berg,46,5034,1,pop
+435,4xEK7RZaPr5EblYHsaeBWo,Chris Burton,34,4981,0,
+436,27rZm9ZBp2ygQFfa8IgkxK,Mendoza,32,4902,0,
+437,2X22Hm97hQA8mFjSrn2foA,B.O.C,47,4865,0,
+438,482tFoPyYAl3JDPXHKGAQr,Christian Nielsen,31,4848,7,deep house | house | melodic house | melodic techno | progressive house | tech house | techno
+439,3cqSnNd8C7qh2cUSh2NnrE,Kristine Blond,43,4795,0,
+440,7BmeO6vzKLEnURfmgd3VqL,THE DAY WE LEFT EARTH,40,4738,3,alternative metal | electronic | modern metal
+441,2aUJfUh0hj9rcQNrBnVn3y,Erann DD,31,4736,2,danish | singer
+442,5xmip7jwRD4w1n5z7J0m5Y,Frederik Valentin,34,4520,0,
+443,4mDyp9yRHugUnXvIBrt9xP,Cizzo,46,4495,0,
+444,6J9AFauvtJJ8brNaiWwWat,Sira Jovina,36,4418,0,
+445,6S1jiKjLSfiW4zcwLOoHUc,Les Apollo,31,4314,0,
+446,69NymgZLeHlWbV4Sh1CO36,Troels Abrahamsen,40,4312,0,
+447,2IwoU1JvxmNCdD1i69FmKr,Marcus.wav,39,4262,0,
+448,5Yw8a4EYuA31E9paXwA50w,CANCUN?,50,4167,0,
+449,6Ytnandp3KSDg0msjBZ7wC,Dooqu,34,3992,1,house
+450,4pGKT0bADpfN9VOZvGlSz0,LittGloss,35,3989,0,
+451,1Fa3S955ppoasuOIwXIau8,DR Big Band,33,3956,2,big band | jazz
+452,4KyULSYP9ZU6WBnUfvudjG,Frans Bak,33,3878,3,composer | danish | danish composer
+453,3Wq3JblaHx1jlVWTbdzGvC,Kid Massive,32,3845,0,
+454,2Po6PWRViaK7I9kvFiILxF,Daniel Glaven,38,3782,0,
+455,4CSBqdnCyXayFaZR10Pvda,Carsten Dahl,33,3759,3,hard bop | jazz | post-bop
+456,1adncZQpQ0JKUUCTJyPho4,Clara Sofie,36,3756,2,pop | danish
+457,1WD5Hdopwbbx8OdDR6jRZI,Jon,33,3743,1,pop music
+458,4yZL2ra98L6CezM2WkVbCE,Friedrich Kuhlau,31,3728,4,classical | composer | danish composer | opera
+459,1BanDVpS18UOTBMdv5VgEy,Palle Mikkelborg,32,3708,4,jazz | avant-garde jazz | classical | danish
+460,5TOIlVyy8otZ53kt3WxdrK,Eik Octobre,36,3646,0,
+461,1WEN8AaBD6MVGUEWKVpe3G,Saska,37,3574,0,
+462,0dMc2FDDeU7OzAn5EsYKuU,Østen,40,3440,0,
+463,3CARGGRdALf2e9oj7bzFti,Anthon Edwards,41,3376,1,pop
+464,2f7J0tvrmhyRViGRtMnTfi,FØNS,39,3351,0,
+465,5UBcT8h31eT62kHEsNaW3X,BeatBoy,43,3287,0,
+466,1n8Fd2279g0K5EPnxPc7J0,LAY,35,3251,0,
+467,2OQkm6IvTu9MeHkGQQ4cSK,Cut 'N' Move,32,3246,8,bubblegum dance | edm | euro house | eurodance | europop | hip hop | pop | synth-pop
+468,1mEjxHmV73X8Nr3HY47n17,Martin Brygmann,32,3228,0,
+469,1Vk8Xbn8TTDtYlCOEanuc8,Noahh,33,3191,0,
+470,1SdvVqfeIalD1XCYMO9HsF,Hans Ulrik,44,3149,1,jazz
+471,06Ge4JNLu5LA8ksHJvIabv,Machacha,31,3068,2,hip hop | danish
+472,70NnkGhZ3c3r4pzdS0NjKy,Peckerhead,31,3022,0,
+473,266oTSLOTKmaChZqMvx7QL,Radeckt,34,2973,4,house | melodic house | melodic techno | techno
+474,3wWZ2PJ8o62ANVwLVA18mV,Jakob Sveistrup,31,2961,1,pop music
+475,3vAZRzjco8xKk2NbT5BQ6A,Tomas Høffding,34,2959,0,
+476,3xdxQ8fboHLHVfL9R4MvZ8,BOILERS,45,2872,0,
+477,7tIjEKJyUJOgw2qZu8M1Ig,Claudia Campagnol,33,2807,7,contemporary r&b | crossover jazz | jazz fusion | pop soul | soul jazz | vocal jazz | jazz
+478,0VToPtDRTYvKFpUYh1IIOn,The Bird,32,2760,0,
+479,2emlnsOgKrMMwXqpgpBMLF,Baba Gnohm,32,2564,5,ambient | chillout | downtempo | psybient | psychill
+480,3EH8nM28K1AmsOmZX7YqwR,Børnemusik Dyrene,36,2557,0,
+481,3TL8WvpCIGLfv96l6AbJDk,Hennedub,36,2530,0,
+482,6JgNOXKB2X1JjGYReJIa9D,BJØRN,31,2486,0,
+483,79ky6ZBdwtfcMNf2LqRzvP,wicky,38,2401,0,
+484,5i09Vd9N18qRJl2RcXODOp,Cathrine Lassen,36,2323,0,
+485,5SyUnGMUPI7fYGjwEB3jU5,Niko Blonde,31,2259,0,
+486,1Y7jfSPXXcyy9H14XP3gA3,ANAS,32,2165,2,hip hop | political hip hop
+487,3iYvxketuV7AAPCJuWSDH2,Johan Olsen,51,2160,1,biologist
+488,3goYa2gnDqTLI7JESwEmHb,KRYD,32,2081,0,
+489,60V1cu478C4wll4ctBKkY5,Lars Ulrik Mortensen,32,2074,1,harpsichord
+490,7ErSwiH3ISJy905okfPJU5,Niclas Knudsen,37,2060,1,jazz
+491,3dz5vxw8WxPgcbD2HIVN5D,Claus Waidtløw,49,1967,2,jazz | post-bop
+492,3zlRoYmaLR1ogMVyJxfjag,Gelida,32,1956,0,
+493,1q5bqIr1FUGq2545aJSmlw,Nadia Gattas,33,1949,0,
+494,6IwaETvhJl8OxIMFwJeypn,Clara Rugaard,34,1936,0,
+495,77o0pvX2EnC66Zw0nqsJmA,Sly,35,1930,0,
+496,3j1aerNPNVeAjD4GgI3xJQ,Nikolaj Hess,42,1893,4,avant-garde jazz | jazz | jazz fusion | post-bop
+497,3jgKmvVmEnJCEBX1VtdLnr,Maria Lucia,37,1869,4,popstars | popstars showtime! | popstars showtime! 2003 | alternative rock
+498,6kHG4q4IIYCw3ijwWZs6Zx,9ICK,45,1767,9,lo-fi | boom bap | chillwave | downtempo | electronic | hip hop | instrumental | instrumental hip hop | lo-fi hip hop
+499,56kAP8Glt3AVDWrOwxX9aB,Sofie1998,31,1755,0,
+500,6MvVFJb6iebegaT6FLxEAF,Juice,32,1610,5,contemporary r&b | pop | r&b | girl group | rhythm and blues
+501,3hD5jCWM1Kzj6BqhnwICTa,snuggle,31,1529,5,dream pop | indie pop | indie rock | danish | popenhagen
+502,5LKzsRa8ZxAqjPH8QrJtvL,Heine Hansen,39,1528,1,jazz
+503,63pT7P8TZCJmvsEbCbE0sZ,Michael Blicher,41,1497,0,
+504,1rWaPwUXLx3KlTmOcO66L2,Jesper Bodilsen,35,1482,1,jazz
+505,55pTuQ8SbRVaZ2sFhPFX1x,Thoby,32,1443,8,dance | dubstep | edm | house | pop | psytrance | techno | hardcore
+506,0APd9ivr5smwCsrDArOSst,Morty Simmons,47,1419,0,
+507,08Fe5Fz2GOrRFzCI7tBkPd,Trauzers,32,1388,0,
+508,5atvjRh7t4OxQFkBYnHAiu,Twins of June,37,1277,17,alternative pop | contemporary folk | folk | folk pop | indie folk | indie pop | pop | singer-songwriter | acoustic | brothers | denmark | ed sheeran | family | indie | mumford & sons | passenger | twins
+509,1oldJmiOiDyqjCwKYtm16E,Ledetraad,44,1266,2,ambient | new age
+510,3Z14yVXusMPqrE7t4ceLwP,Kiholm,33,1265,0,
+511,2atvQaSxUn8GTHQq2fID3U,Stilhed,33,1250,1,ambient
+512,58jQ9ySMbgsPyB4VkDjGrQ,Camilia,33,1243,0,
+513,19dHBZ2g62ice0ZsxxzRWP,Sissal,46,1193,2,pop | eurovision 2025
+514,5cEU3AV44x8TnbyQjOlInP,Jonas Hoffmann,37,1173,0,
+515,6WPu073KUfyLXE41VEW9Ik,Anders Mogensen,46,1154,1,jazz
+516,5wV54RYtj1H3Jt5OVgjRHu,Henrik Gunde,33,1143,0,
+517,1LmqhFAYA6BVhVx3kFrsZd,Lille,31,1117,0,
+518,4CIgpJioANhknACYsDfcKG,Chanelbigs,31,1069,0,
+519,0OwTvInKzIsGDpf2WAKBkA,ORA,39,920,2,indie pop | r&b
+520,44ioweuAw5P80TwfcibcpP,Morten Lund,37,857,1,jazz
+521,35ywVZkfTlMs9NtxIf7Z5G,Nadia Malm,31,816,1,pop music
+522,3ljK3UprmcWotHs686486V,Jacob Christoffersen,45,745,0,
+523,0JCIIVMatHevg7wqdpuNxg,Michelle Collin,33,712,0,
+524,66dO8EHFd4ZfjxdQC4VdAS,Thomas Troelsen,33,696,0,
+525,21LcuBnhMZZraq4AB6mgwM,Anders Christensen,32,691,2,jazz | post-bop
+526,2Dd2EvgmTdtghdTS07FtcG,Bertram Kvist,45,680,1,jazz
+527,2Ox1gZeJEAkulfHLiVNeTH,Kristine Yde Eriksen,31,672,0,
+528,6I8zdnP4s22cjES4v7ZlUU,Mercedes the Virus,34,670,0,
+529,0MOrE3jGKPSVSOF2sUMXp4,Marc George,31,639,0,
+530,7MVtZkqiCMOWchZpXPEMXh,Gunnva,36,637,0,
+531,6naEi35vboshxh3Cx6UIZB,Bo Skovhus,45,608,0,
+532,49j9gaB0ig7vrCfymiyUhT,dreamy,39,602,0,
+533,7zeDWg1bvq7K5Ry8p0HVrI,DR Ultra,38,557,0,
+534,5n57oRR8VeYTcFnpz6svA4,Blossum,36,532,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+535,6QobLaYpPiR6Uw6BTd1xPb,Fjordscape,48,525,3,ambient | new age | organic ambient
+536,6Tg1uyto2LrwltY2TQHia2,Cutfather & Joe,42,519,0,

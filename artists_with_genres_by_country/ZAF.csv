@@ -1,0 +1,538 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,1bNjWBFWsAAzZSR59lRdpR,Kabza De Small,65,5657707,1,amapiano
+2,0mMqD2uqwvCjFvlzo6ayGi,DJ Maphorisa,69,2918960,6,afro house | afrobeats | amapiano | gqom | house | house music
+3,3SozjO3Lat463tQICI9LcE,Tyla,78,2783031,6,amapiano | pop | afrobeats | contemporary r&b | r&b | pop music
+4,2gzWmhOZhDN6gXL49JW9qj,Nasty C,61,2441469,2,hip hop | hip-hop
+5,4RfOLIFy2xEmlWzXEVmLJn,Sjava,62,2172168,0,
+6,6urkHDoIVO1WO8vNIwcJmM,Die Antwoord,60,1812217,7,hip hop | hip house | instrumental hip hop | pop rap | trap | alternative hip-hop | electronic dance music
+7,6jG7VTyXJjdrVP4jNjDX9W,Joyous Celebration,56,1782962,0,
+8,5MJ5f1XKD9yu7aWfG8OGjz,Mellow & Sleazy,61,1745523,0,
+9,6sNKQgLUy4LVNEX3r1kG1A,Big Zulu,58,1694350,0,
+10,2aIcnnHTA16VbmhNJGLrGs,Makhadzi,53,1544934,1,amapiano
+11,308gQ5eCBIiSAHmi9tqlJ6,Lucky Dube,61,1460923,2,reggae | roots reggae
+12,0oW137oXCLwA5b4uYRxvIn,Daliwonga,51,1369360,0,
+13,6wMr4zKPrrR0UVz08WtUWc,Black Coffee,66,1366861,9,house | blues | deep house | edm | funk | jazz | lounge | soul | house music
+14,2oIQCM7hRZI9tS5b9S8rj4,Tyler ICU,60,1339980,0,
+15,1w2P5nNsO5W7FYq2Oui0cM,De Mthuda,52,1284023,1,amapiano
+16,18CJ8k3h2Rggioow01dlwP,Cassper Nyovest,55,1224860,2,amapiano | hip hop
+17,2GJMSZ7M3D0KyyKRhYgWju,Focalistic,58,1222114,1,amapiano
+18,09CY8fzqhZHR7rQAULoreI,Mlindo The Vocalist,56,1185833,0,
+19,7hdf9DSpgCpqVh03Ql1LKe,Blaq Diamond,53,1171030,0,
+20,3CrKgAMSBXsnTugbUqpu6g,Lloyiso,56,1164366,0,
+21,4WN1JAeUnvBiLteTeFSwUa,Spirit Of Praise,56,1161765,0,
+22,2TcrjcSngRPpgZxmIlPdym,Busta 929,48,1154617,0,
+23,3Px6IenueysHsgCQf9xFVr,Kwesta,55,999169,4,hip hop | amapiano | gqom | hip-hop
+24,5TirRF3azWV5OpyufcDCFP,A-Reece,55,981070,0,
+25,68McnNC9twEtiynOAJRRgZ,Uncle Waffles,55,976304,1,amapiano
+26,3fdFRgy3GmfiWQqeKbmFS8,Mas Musiq,53,943860,0,
+27,1QIghPIrXQQ22G1yNtAKFX,AKA,53,930278,5,afrobeat | afrobeats | hip hop | hip hop soul | hip-hop
+28,4QkKUb73NVonTlAZaShsuY,Sir Trill,51,919406,1,amapiano
+29,5kwZB1xNLgB3lln1JGS2B9,MaWhoo,56,913351,0,
+30,5ZkuGe2wkDbeL8JmmhvMOx,Elaine,48,906172,0,
+31,0N3AcLTAS3vcx93PxN2Agb,Major League Djz,55,886326,0,
+32,6HwxMgE895sejjGFin9Gvm,Samthing Soweto,50,883074,1,amapiano
+33,2iN5MhOgkenO5FtkPtEVAF,Wanitwa Mos,51,882125,0,
+34,4pQcWzOMSmmz5DK6TqO2FL,Blxckie,56,871727,0,
+35,5kmceQl1Y7lveTVbcy5ycD,Dlala Thukzin,55,860052,3,amapiano | gqom | house
+36,0W8WpLB5WoXLgiA193LXk6,Sun-El Musician,52,855839,8,afrobeat | afro house | amapiano | club | deep house | electronic | gqom | house
+37,6brKi6i5SusNnoKcSlKAan,Nomfundo Moh,50,852744,0,
+38,3flcjKgRCeBVZTR8n8iShE,Ami Faku,55,802155,2,r&b | soul
+39,3S4T8XtipStwl34odXn1YS,Scotts Maphuma,67,784915,2,techno | house music
+40,414pDI8Y502owCbg7U6Skf,Musa Keys,55,764050,0,
+41,4H7q5OwAgX1uQuhwb7bg2C,Prince Kaybee,47,721143,0,
+42,6ucYQLJMMVyN1nO4GebaV2,Reece Madlisa,44,711646,0,
+43,1F42GOcKAImOu4yj1b04NB,Shekhinah,51,703070,0,
+44,6zfTCQmxqOy0kBpHrse3ro,Soa Mattrix,49,693181,0,
+45,6EG9v86LsCoq5HS4Jj1zCQ,Pabi Cooper,44,682780,0,
+46,4AnNB3lPD0Sv7ziKVHqI66,Nkosazana Daughter,57,664596,2,amapiano | gqom
+47,2mF7ygWz9oyJ3L6ZPWlZVH,Vigro Deep,54,649483,0,
+48,6rPG97md3RdzwNc1eJQQNX,Oscar Mbo,52,640512,0,
+49,788jOE9HMUy9heDK8EIkon,Kamo Mphela,45,626146,0,
+50,523y9KSneKh6APd1hKxLuF,Master KG,61,624233,1,pop
+51,61ZRdppZ5sCtl9m5gfhoGO,Riky Rick,49,614053,2,hip hop | trap
+52,3MjlXVCfmLdY9QQ2GCd7iA,Simmy,50,604668,0,
+53,1ELUrmWBlXkqVabjVincQ6,Bassie,49,590358,0,
+54,5SDXPZSEfwqvGPwqiQezOP,King Monada,49,580623,0,
+55,0EdZov8Gv5SHN4IVF3b4m8,Vusi Nova,45,579641,0,
+56,04Hrgux8cIaNJKUAX7WwJN,Mafikizolo,49,555086,1,kwaito
+57,2tqMDvoyXVbN7uF4ObOeJX,Mthandeni SK,55,542254,0,
+58,4cfKtwkefMW3aiXtxfw8w6,Nomcebo Zikode,58,510132,4,dance | house | gospel music | house music
+59,5jvlsVxfcbRVuHJ2Uv8WOh,Mduduzi Ncube,51,501036,0,
+60,4FC2wXrDWr5lLCZeAUgfVn,DJ Tira,49,497281,0,
+61,6oVuIgUWHJFOGb26gVuGsX,Mfr Souls,43,474460,0,
+62,4tyWwKFEbho8Vh4qczqbIo,Amanda Black,47,434286,1,soul
+63,5m5lgddffBHA2pv0m5E2Ro,Zee Nxumalo,56,431301,1,amapiano
+64,69q4xfNrz04VhJdTQHGUjd,Appel,52,427864,0,
+65,2Hj2zBCjnAnmLmNIyjuMGo,Gaba Cannal,47,417420,0,
+66,07Pw9XQo0hIwtKRrBwo0Rl,Brenda Fassie,48,413049,3,kwaito | township bubblegum | african popular music
+67,6Wqpl1YTjgy5TiTluzFzjx,Tman Xpress,53,410555,0,
+68,0xAI0encQKIoTvNQXPh1ts,Heavy-K,46,396181,0,
+69,4bslbAAfObKnJI0G6FNcTp,Shakes & Les,48,383664,0,
+70,1eBaQkCXWlq1vhCLMVFdqn,Zonke,47,364791,1,soul
+71,0juy2RagFC1qDPlMhEkepe,Russell Zuma,48,349490,0,
+72,0F0l2JFPA3u6cBpaqKCm6J,Snotkop,45,345519,0,
+73,0vevzNDJEuDySBGxIPWcHZ,Bok Van Blerk,48,321983,0,
+74,2qixIA7qPFts4yN1Av017D,Mthunzi,54,321102,0,
+75,5M9mFjVaPT2T1HFYFFSoCt,Dladla Mshunqisi,45,313786,0,
+76,5cAwYPpCI9QI5V7N0mxUKw,Senior Oat,43,312827,3,amapiano | deep house | gqom
+77,4FG57Vo1nipFsF1lRfYtE4,Theuns Jordaan,47,310939,1,singer-songwriter
+78,68J4TRaqXKr8VhSg71JVdV,Shane Eagle,40,305948,0,
+79,7Mhp3513Ydxqu2u1JMiQFg,Ricus Nel,44,303083,0,
+80,5Oj5jQ98vsoHeIGqCS9Dfq,Msaki,51,301311,3,afro house | amapiano | gqom
+81,2mIr9ReJuFyuWJvSQ2nWM9,25K,51,296124,0,
+82,3UhCf5Cu963oXz9DseciIU,The Soil,49,291384,0,
+83,2j4WQI5RTNgyEd7wbDTRe1,Ch'cco,42,288725,0,
+84,1UXX0jyiEJK15VdkmzYD9L,Maglera Doe Boy,52,288533,0,
+85,3CR7n4hexD7pE3BRnLEDUJ,Ringo Madlingozi,46,287034,0,
+86,3RThWxnHbyN5Hvkr66eYj7,Busiswa,50,283892,2,amapiano | gqom
+87,3hw14sG4z2GSidk66In1eW,Nandipha808,53,283233,0,
+88,3XYaWzAVTUeNetMigezvS5,Steve Hofmeyr,44,282561,0,
+89,5Sgtj9tFA2TAYXDeh1sJTc,Khanyisa,39,279811,0,
+90,1YS0HL7FXRhO4x9XaBuato,Nathi,47,277484,0,
+91,30WlMKuvwN6RrMeLARZeqk,Yanga Chief,51,274529,0,
+92,08V2vgJBY6VLoUPWlznRKo,Sho Madjozi,39,273251,5,hip-hop | gqom | amapiano | african popular music | electronic music
+93,4x6n41nYGT6O61pSfgW4z7,Black Motion,47,270328,0,
+94,6t41YgqHULlgOq9TK1kcrG,The Kiffness,54,265883,0,
+95,4bDFUYafgZILBp9Yv71mCS,Shebeshxt,54,263404,0,
+96,7dtmhKnycd3REPNNixXGHO,Juanita du Plessis,47,261851,1,pop music
+97,6nScSYRb9Qy2b6HJpDtm4w,Zoocci Coke Dope,44,254790,0,
+98,3i9UjIGeZT2cRyltQrr8nj,Cici,46,254766,0,
+99,4K2VQvyBnfU7La65rShI0v,Brendan Peyper,48,249077,0,
+100,04bckYvJEXGoKmBWW9leSz,Priddy Ugly,42,248801,0,
+101,1TTc432YhEO75fRcVKerPe,Zanda Zakuza,38,242694,0,
+102,0fs9otT9TtwXUOcFXZomZY,Caiiro,54,241724,11,afro house | amapiano | dance | deep house | edm | gqom | house | melodic house | melodic techno | pop | tribal house
+103,2cvAWNKeSNVAfSZqAQIIS3,Mzukulu,53,236291,0,
+104,645m90txZTycwJGdZTWscc,Playing For Change,49,235515,3,blues rock | rhythm and blues | jazz
+105,44MG6uiTa2VeYlcy6VKDXe,Distruction Boyz,36,233406,0,
+106,2RJteaG1GUmH9lQVczVkpp,Demi Lee Moore,49,232028,0,
+107,1eawNkjAXDg8ZbArWOKktY,Xavlegbmaofffassssitimiwoamndutroabcwapwaeiippohfffx,38,231233,7,goregrind | death metal | deathgrind | heavy metal | deathcore | metal | grindcore
+108,6qKg3BA1Zd7txd4k4U9EDr,DJ Sumbody,35,231069,0,
+109,7aijVRJ1wOqmLs6NucdtB7,Riaan Benadé,51,229871,0,
+110,3jfVtv9mWfW0c5b3Fx440e,Babes Wodumo,41,227402,1,gqom
+111,7ewc3ni3IAtqLygEnDi66K,Zuma,45,222438,0,
+112,5gVxephJtTx5uMF26ZVptW,Mobi Dixon,40,214423,0,
+113,3AKDIFynpUHJKEZfiSJNw7,Rebecca Malope,46,214383,0,
+114,18RkLKfeoUgZflWv9os25W,Miriam Makeba,48,204879,6,marabi | rock music | township music | world music | jazz | african popular music
+115,0uRdK8gy7fXJGRywrlmPM7,GoldFish,52,204299,5,downtempo | electro swing | electronica | nu jazz | trip hop
+116,05RbDB13aoIZwFzHqe8ehO,Robbie Wessels,43,203689,1,pop
+117,6DqJA9OuRcwPNk76q0cOEW,Tellaman,42,203170,1,r&b
+118,0Dct2Gu0qEbgGRjfaxew8g,Jeremy Loops,50,202573,4,pop | indie pop | power pop | folk-pop
+119,6dX1EJC9XFlM8Ql1wGHC55,ANATII,48,202466,0,
+120,53tX0k8tF3LaZYncnfpCtd,Zakwe,44,202111,0,
+121,3Gg20zbz8OVW3iahm8uoYo,Elandré,44,201505,0,
+122,0Zg9ZuI494uRe8eMGTbZLs,Jo Black,42,200533,0,
+123,3D168M3LLSF7IPPU7HUZGa,DJ Ganyani,40,198198,0,
+124,4J1EvxzABwLaJP4NmOqV8r,Nadia Nakai,39,198053,0,
+125,0WHbjg8hVel1R9kq5794HX,Shimza,53,197939,0,
+126,6WYEyvdqJYDfptrY1ePU7r,FLVME,40,194210,0,
+127,4wVM2SOjXuCEUuTi7lln9x,Frank Casino,36,193644,0,
+128,1iwTLEeVSDXJxCY9pg0UZz,Bmike,49,193471,2,hip hop | emo
+129,3fFoaTI85WuaVkSMUxeYRd,Kurt Darren,48,190875,2,pop | pop music
+130,6c7bGIcrxaMdYSn6htbHj0,Mi Casa,47,189619,0,
+131,0YeWW8LhLaoI9dM6YTFXKp,Big Nuz,44,187984,1,kwaito
+132,0OxQiJ0uuDuuQ3dqkIbjwR,Artwork Sounds,48,183177,0,
+133,7eNwLlauwL6tZwbFzJHWAN,DJ Kent,45,181003,0,
+134,4z9NtIRj7d5cohzOjprqxW,DJ Zinhle,37,179441,0,
+135,5rPklQ6cqWrAGWgHxjZS8Z,Solly Moholo,45,178962,0,
+136,4loUWAsdxGk2U4Du8mdiNH,Vuyo Mokoena,39,178769,0,
+137,6PL23hz7B60eFrQ9pxVO9R,OSKIDO,42,178247,4,afro house | afropiano | amapiano | gqom
+138,7tB6fzororeAvyt9RzKePs,Stogie T,42,175406,1,hip hop
+139,6kw5sT8a7bcS9u7uVckgJq,Zahara,48,173430,2,singer-songwriter | afro-soul
+140,2S9mgYENcr2X6A4rRU83cb,Zain Bhikha,47,171890,1,nasheed
+141,0EBplhirl0JcMSVLO9bF1k,Tsepo Tshola,39,170048,0,
+142,31sepCsNPc5s1b0WpcVenP,Liquideep,44,169300,3,house | afro house | gqom
+143,1b3F5FI7TX4IWTNA4P1kWp,Hugh Masekela,46,163628,5,jazz | soul jazz | afrobeat | cape jazz | music of africa
+144,25SUuR1e32ukcdYldmAyp5,Karlien Van Jaarsveld,41,163122,0,
+145,0FrkoXLOCHCWfMXw10Apxb,Die Heuwels Fantasties,47,162599,0,
+146,1q4Av58diNwZtD01vPUoH5,DJ Sliqe,42,162433,3,dance | electronic | hip hop
+147,0CaeXDVwH52TDLA0GLRo4f,Okmalumkoolkat,45,161682,7,gqom | hip hop | maskanda | new wave | techno | hip-hop | maskandi
+148,6Z6xrqezBTUUDnCinhPwCO,2Point1,45,161396,0,
+149,25j9xL1MTyuycuB2xy2Q9g,TxC,49,160282,1,amapiano
+150,6Skl2RueCJYKBBm1Yr6BBQ,Riana Nel,39,157339,0,
+151,5fds40CKwV1XZgn3IH89Gd,ShaunMusiq & Ftears,51,156108,0,
+152,14MDqT8L01RPVlJc0BqLLA,Mpura,46,154603,1,amapiano
+153,6ZerjgcGZc6DofpCTZu3xx,Bernice West,44,152518,0,
+154,2c2ibERmshNT2uvFBiRDWD,Bobby Van Jaarsveld,39,152366,0,
+155,6xs8YWLAW2FdCpmzEE0loe,NaakMusiQ,34,150379,0,
+156,0M8NOvT5MTp13jYZ0bZZQp,MÖRDA,49,147378,0,
+157,5sFc16mtmgH8IiVYtJ2rF2,Sipho Makhabane,37,146839,0,
+158,5R02jdPgCA1tFILr67znle,Mr Thela,45,142765,0,
+159,1eFYCrnsw8F26Wp5CTUxB3,FATMAN,42,141787,0,
+160,3QYKq7aMSiAu6gvfwNNFsv,YoungstaCPT,40,139571,1,hip hop
+161,6zInR2bva7iaRKxeB5AjqN,Naledi Aphiwe,53,137158,0,
+162,653Y1k21jYNqD7XY4lszrK,Mhaw Keys,44,136240,0,
+163,5HE0pmik1Vo6uww4nZKxli,Pro Kid,35,132353,0,
+164,53ZXQRpE0KfS0GRrgctR4R,Killer Kau,31,131830,1,amapiano
+165,4WCFeHvuICo53VeafPoRpz,Lusanda Spiritual Group,41,130853,0,
+166,3FdLhnmXynPvZkbILPpB6d,Ladysmith Black Mambazo,50,130640,4,afrobeats | folk | isicathamiya | mbube
+167,6o4TnAxiqaQfZMLl55NFdn,Spoegwolf,49,130347,2,indie rock | rock
+168,55FBDBLWXQ2sokFravrxop,Langa Mavuso,42,128094,0,
+169,6Ie5sDOdJ9iEUbtjUSaH2t,Gerhard Steyn,40,127950,0,
+170,5jCHpUIjSnOXUzVaxwBA2k,Prince Benza,44,127685,0,
+171,6aDX1jzNVAI9enlQzW0Pgw,Moonchild Sanelly,54,127608,0,
+172,391IHvSC8S9yNnt3VHZUYt,Chronical Deep,46,126476,4,afro house | gqom | amapiano | deep house
+173,4KsgkEyPqr3FCNsKSaNzxs,Jaziel Brothers,42,125987,2,pop music | rhythm and blues
+174,0okTBoelHkR40Mr69hmzkR,Eloff,48,125009,0,
+175,66MEUwWMZWL1PlTEHx8Grp,Robot Boii,28,124996,0,
+176,0PIYUjDZszDZSZGLhYvmyZ,Menzi,46,124818,0,
+177,6eUxX7dCHCaXNNMvYtBhxY,Ray Dylan,40,124714,0,
+178,7suaOI2AMM3ZqTa04oB8fG,Bucie,44,123319,0,
+179,6nQFuQO2dqH8JR9ZhN0IyH,Kaylow,43,122022,0,
+180,2SuwWqS2g4w2GSE4lxD1UM,Nobuhle,46,121636,0,
+181,5umZ6PgOsDmgJQFcYmAiNS,Loatinover Pounds,47,118438,0,
+182,7bia2GuWoBGpV5eV4gizJI,Nicholis Louw,39,118128,0,
+183,4f2hVqzqXvQdVaC35D8sAc,Khuli Chana,38,117935,0,
+184,5yACoSSz99q9C7n8bKNFxl,Refentse,39,117833,0,
+185,2FgJA67LUo0uQ6WXafNTKQ,Tee Jay,40,117822,0,
+186,5IaDEj02UeuU9YQSunGWgG,Costa Titch,45,116898,4,amapiano | trap | hip-hop | afrobeats
+187,7LJSAfWhO7jhjnewy6pKyZ,Kyle Watson,52,116583,18,bass house | bassline | dance | deep house | drum and bass | edm | electronica | funky house | future bass | house | jackin house | melodic house | melodic techno | pop | tech house | trap | uk garage | g-house
+188,5I5uSqffwEQVxqTbsmqxNQ,Berita,35,114955,0,
+189,4Rw9pvzG1NLs1RbB8cxBfW,Stef Bos,49,113701,0,
+190,1LfnIuggAY5qQdS4sP1K86,Matthew Mole,46,112722,2,pop | traditional folk music
+191,25DGxfawvVBrqZNBzWQj9y,DJ Cleo,33,112703,0,
+192,0R6GDPZ2Hrn2lF4svYJRkn,Thato Saul,45,112028,0,
+193,0dOZQGyxb6MGkTnRAxKmmi,TKZEE,38,110206,1,kwaito
+194,2ymJS3hSwX5yiNdYroipCW,Zola,42,108035,3,hip hop | kwaito | pop rap
+195,4VoAGmLlqW8ow5WC6mNwtU,Dewald Wasserfall,36,107805,0,
+196,3Gqp4F4hxnfH2txPKU5J2J,Vulvodynia,40,107397,3,brutal death metal | deathcore | death metal
+197,7bSO8mze1FilCh2kZimKLD,HLE,39,105228,0,
+198,1HGyQR41EokAZE5Dl4PtYc,Blaq Major,46,104485,2,amapiano | gqom
+199,1ChWj9EwLoK9J0hnHMgKHj,Lira,37,102944,2,afrobeat | r&b
+200,019aO32117cuwV2f2sSmfD,Amadodana Ase Wesile,44,102564,0,
+201,27JX5L90Wv4SBk4FJZVQcH,Yvonne Chaka Chaka,37,101924,1,township bubblegum
+202,6mMaqfhEcPjrR2FEKWVpOl,Soweto Gospel Choir,47,100919,1,folk
+203,780OO1ezARFhKFOM4TKOjI,Caiphus Semenya,37,99241,1,jazz
+204,0bklXcSWnh72t6Uo1RPeGA,ThackzinDJ,37,98420,0,
+205,1UTxQ0jbtZoJPXD9cUC3iD,Soul Brothers,46,98250,0,
+206,7bbG2jEwQ56ay7Ve4QW3Bf,Kid X,41,97889,0,
+207,5lnxhnW7SIbxkkFVmVYEhU,Lowsheen,44,97851,0,
+208,3xnCBQeZDec3FFo8vUSt4N,Will Linley,49,96905,1,pop
+209,3d1I45VCwwwQ6Qi53vKAHt,Professor,47,96813,0,
+210,7wCWfhgnNqwe78oCh3n02p,Reinhardt Buhr,38,96097,3,classical | electronic | folk
+211,0oQeiwynBX5yOvysGJBYSq,DJ Sbu,35,95794,0,
+212,4eNzQCNP9F9UKbglvPkDdH,Mandoza,37,95574,0,
+213,7JL8PgOQe05PjPZtwBfR8x,Fokofpolisiekar,41,94298,1,rock
+214,04m3oUGzjO3EJTQidFzTgM,Nora Van Elken,58,94174,2,deep house | progressive house
+215,37Qsf5KCKljH7mL134xp4k,Saudi,50,94169,0,
+216,2eIjpwW853WkGtvIMukeRZ,Bongo Maffin,36,93590,1,kwaito
+217,2941g2EP7e8x7Kv3EukgmD,M'Du,40,92661,0,
+218,4xrsK22CWDEPYIrreVE018,Trompies,39,92289,0,
+219,4NR8j34QrjVEIAqUP43SwL,The Big Hash,34,90330,0,
+220,7pJtnZQLPJmqzVfdIz7eFF,Francois van Coke,46,90215,1,alternative rock
+221,2xYE0LYxFRGK9CQxLlkE7H,Nontokozo Mkhize,54,89947,0,
+222,2zzOTg1SHx5vuqgcexJRxA,Jack Parow,46,89188,0,
+223,1Ml1ICUucZgJMx8Y4t9aJo,Lebo Mathosa,36,89139,1,kwaito
+224,1yMAtMXGMzshFmyog2PY6W,Stimela,36,86415,0,
+225,0nzV2U3TuoZhNqZFW564NI,Chymamusique,37,86312,0,
+226,7idPv1alc0mcEhEsKlMV2O,Johnny Clegg,44,85257,4,mbaqanga | worldbeat | pop music | reggae
+227,1nuPAZ36vprvyuAAGBC9UD,Robbie Malinga,37,85097,0,
+228,6i4aN0I3l7uldsLTjbZOF8,Civil Twilight,37,84550,2,alternative rock | indie rock
+229,3hch3HvwEm28HCzxPgaCXg,DJ Clock,39,84355,0,
+230,45c90J0Hvj1PMIFtm0b1ML,2woBunnies,45,84306,0,
+231,6zfdfAQ735KFzpBLkEJxhr,Mr Brown,40,83829,0,
+232,6CzVcrDqwjvTDr3uxyNgWG,Early B,42,83254,0,
+233,3a3txnliYhHHrdcw1k6gyq,Udumakahle,40,82715,0,
+234,7IoFnVmSBtCK528aCfFQdJ,Mpumi,37,82199,5,afro house | deep house | gqom | house | pop
+235,5ekzQ0Zq1wSg7dDZHYKFLt,TiMO ODV,37,81427,0,
+236,5upKpIk1pv0hh0u2gwblwy,Bongeziwe Mabandla,43,81138,2,folk pop | pop
+237,7AcV1lk8Zrgo1691PDWEle,Freshlyground,62,79436,7,jazz | afro fusion | indie rock | traditional folk music | pop music | folk music | blues
+238,2ZVouz4dTMifmRDJLVfySB,Prime Circle,38,78502,2,rock | hard rock
+239,1PwYXOqnII5oWshOTTClma,Irene-Louise Van Wyk,40,77966,0,
+240,7Hb7ZlUE4ByWsV1Rkc4Uo2,Sizwe Alakine,45,75718,0,
+241,69vFBZxQu4TQ4ZDOI9L6KR,Culoe De Song,35,75156,2,afro house | house
+242,1x6N4tQft8TwRuhOfRUgWC,Karen Zoid,35,74894,2,rock | rock music
+243,19qLtUQKu1KK3UrQtIoVXF,Blaqnick & MasterBlaq,41,73893,0,
+244,4INPDZ7XS2f8jsp7CMM6WW,Jan Blohm,42,73182,0,
+245,3VSHFjwG94ubNcoST9hfxX,Hugo,50,72343,0,
+246,7HpriU9gAJThxAfPfXpZ6N,Chley,54,71945,0,
+247,2zq3Zm57y4TxZRbMZ05CGp,Khalil Harrison,56,70877,0,
+248,46hYfC7ROSU1sxGMK0pKXf,Dozi,35,69289,0,
+249,7cb8ThGZh7FX75XcX64MKi,LaSauce,40,69199,0,
+250,0vFuRv3NvGd3RFx6gwSziQ,Deborah Fraser,42,68527,0,
+251,2jAzx88tHo3KNYauXANisl,Yellow House,51,68418,0,
+252,3JqfmUV2PM8u6ifw2TWPJ9,Imithente,36,67595,2,maskanda | maskandi
+253,4nMTRK9u7Zt9lKCPnF06zB,Umgqumeni,40,64878,0,
+254,4sOLJi96MhdlMv5Iz9YZT9,Sean Koch,46,64541,0,
+255,2ZEdovXqBmTgVztwWHtPgD,Moneoa,38,63783,0,
+256,5l39d1wBRlqBC1qhXmYCuu,Simphiwe Dana,31,62911,1,jazz
+257,39mb0I6tdTcCXkeigvzxOJ,Abdullah Ibrahim,42,62689,7,jazz | cape jazz | bebop | post-bop | folk | folk music | afro-jazz
+258,0xg74fIMwGk17TIvf422xZ,Brickz,30,60942,0,
+259,1CViKOoXPg99pi9aeyvdC1,Mbongeni Ngema,35,60826,0,
+260,0ziQukaJM4x6Wgus61oFrS,Die Piesangskille,45,60530,0,
+261,0AVwVUxhRdEKiuLNGAxmtu,Christia Visser,33,58729,0,
+262,5gGn0EkjlWgn2iVhUccOVC,Ma-E,24,58364,0,
+263,3S9sb8w9r1iojdrAL1soiU,Beatenberg,46,58355,2,afrobeat | indie pop
+264,4Tqhn8v9Cws9SRsViQe61U,Roan Ash,37,55892,0,
+265,3Y71njDHDmIEaMBtFRSr4I,Biggy,39,55403,0,
+266,3E6Tbv49KoKnCoGqHJHQGx,Felix Laband,40,54028,1,electronic
+267,42MoeGwwUSE0x4u9PHvSif,Pieter Koen,25,53884,0,
+268,14pAu5JI8kVOY4XQq8riuB,Jabu Khanyile,34,53869,0,
+269,256RIQ6zTG7LTrRlAxB5xw,Van Coke Kartel,29,53482,1,rock
+270,2olZnrkMJFY0BnGZM7vWMV,Bhekumuzi Luthuli,41,52873,0,
+271,70qTlM4lQsyQKSX6ZG56mn,Sipho Gumede,39,52560,2,contemporary jazz | jazz
+272,6omm7OGZMQZ2XODf4JVKnQ,Manana,45,52478,0,
+273,6ffbZWFEp3uVx8w46WlNvD,Teargas,39,52395,0,
+274,2SRkMY6LxkfTMqktaFn32r,Brotherkupa,43,52354,0,
+275,5ktaq0WEJHPcb5xo7uq105,Darque,41,52019,1,afro house
+276,011KRXCsnsSuCGsY0Enq5r,Adam Tas,38,51733,0,
+277,4VqCBSJ9fvJ1XDQUd7K2Ft,EeQue,50,51640,0,
+278,4UhNEvY4mAznOBZJkbXX8E,Judith Sephuma,35,51454,1,jazz
+279,4GugIMfUFCc3IJM7jD2C5d,KMAT,40,50779,0,
+280,4UtdBQIDy2ZhxnD1zD5UnO,Mizo Phyll,45,50114,0,
+281,6vjSe2s28Kipl73F9tWhWh,Jimmy Dludlu,30,50021,1,jazz
+282,44LUiqh2zLIWA4UPdPmvWU,Abel Selaocoe,41,49930,0,
+283,2J9OgoroujUr9FiiT40sqc,Tycoon,44,48973,0,
+284,389tNFyrtFfDUOStmWjwOl,Loufi,41,48744,0,
+285,7iwwcDXXToUdUoDYP70EA0,Letta Mbulu,41,48732,7,jazz | soul | soul jazz | township bubblegum | vocal jazz | music of africa | pop music
+286,1wPZgHAIMRbPLCj2mgBRUY,Shaun 101,38,48218,0,
+287,1g1AK4xNX5bIhp6fXLtHbA,Ivan Roux,39,48217,0,
+288,78BYwFUCGOHFIC54M4Rnic,Jan Bloukaas,42,47435,1,pop
+289,5RC5jsZCSBUIdjT6mJlZU4,Bayete,32,47327,1,jazz
+290,1svX5cMlY22N60RxwzeJNO,DJ Lag,47,47096,2,gqom | house
+291,2eSj64hhMVJPYbjpli6k4p,Karyendasoul,40,45960,0,
+292,5EVpgXduYKQyggrs93bPby,Msongi,43,45770,0,
+293,64tzIMKX4Npx37YLcNZZNC,THEMBA,53,43114,0,
+294,4wrJJ3dHLcfdaMdIc5eF6B,Zuluboy,21,42934,0,
+295,4QlgeNz8Uf8xF0f0LNjCbf,Busi Mhlongo,32,42780,1,mbaqanga
+296,37kQjANSQM1tmkTwvB5M96,Protoculture,42,42297,5,electronic | psychedelic | psytrance | trance | progressive trance
+297,5IqRgFYiImSVQrScLaFyEE,Thakzin,48,42261,0,
+298,75ffkjzl2yQm2wRvP5QL4s,BabyDaiz,39,41735,0,
+299,5928hF4c1MriHfAgpFf8ya,Trevor Jones,54,40914,1,electronic
+300,2eVTKG3Z5bbKk2OWMIe3iL,Internet Girl,45,40594,1,indie pop
+301,3b4mCDrnWMXLKALxX60jYn,Mzambiya,22,40583,0,
+302,6tj3rGjkpJ3Zw2tDOMnzGZ,Koos Kombuis,25,40519,0,
+303,1GG3lCU6RzggGm6w5GRQBi,Jullian Gomes,38,40298,0,
+304,2FmxaUJ8rqQaLvvjFkhuWe,Tarryn Lamb,31,40150,0,
+305,0I3Acccg46Me47afcARZYX,Gabbana,35,38223,0,
+306,6SGJkyMFu3E4RnOpPsMF0R,Qwellers,41,37730,0,
+307,476nQP0sBf3aN7Q9vFmDMX,Caitlin De Ville,32,36809,0,
+308,16RKP7aw26uSkNpadpEgaF,S.N.E,55,36772,0,
+309,7exwnL9NFBRuwqUEvX8kGP,Phuzekhemisi,30,36596,0,
+310,4ikALYd62or9IJXnjYwcXa,Dodo Nyoka,43,35975,0,
+311,2Ox9fpFAMtnOHXcieMxmQe,General C'mamane,35,35897,0,
+312,60ZIrIA1iT9NStXmdAuhjR,Dwson,35,35853,0,
+313,0aNCy4QYgTmEt8dos9toPF,Seemah,47,35621,0,
+314,4dGwtd1FYag1VY1vaR1U8y,Petite Noir,30,35320,0,
+315,4TT5ne6u5XRUIhTUKhZyOo,Yallunder,51,35097,0,
+316,3hQT9IdoNFmrH6R3dk7W1N,DJ Fisherman,30,34329,0,
+317,6sPahgGNaNy7ZR6cGsdMez,Tebza De DJ,37,34218,0,
+318,2jDw8yQFISqLWdK63ITATu,Jazzuelle,35,34187,0,
+319,6tooLez7Cq2bgY60m3TJMq,Fka Mash,38,33745,2,gqom | techno
+320,5KPid3HkjjnBN4PeUqllHC,Enoo Napa,36,33398,0,
+321,23ukNzhMiRiYgORi3n3RJq,Trevor Rabin,45,33387,6,progressive rock | rock | jazz fusion | rock music | pop music | hard rock
+322,43u6aZHgPYfR36lpHCrkdb,Ggoldie,35,33123,0,
+323,0mWmaYz3c8Y6aidiFPu3kN,Van Pletzen,37,33056,0,
+324,0zp9qNDSeYi3QEodhcKAAA,Lebo M.,61,33027,0,
+325,0R9J43uwcbEaNfTb9y3FAS,Una Rams,38,33001,0,
+326,0pEJe38UHfdkFEEaPgwH0P,Rowlene,42,32982,0,
+327,6hPLYDljt7lCTao1bx1Dcp,Kid Fonque,30,32965,0,
+328,5HZFQNs0MnrxxtU7dvi4Te,Bouwer Bosch,29,32519,0,
+329,2ojIzHD29wqOM2bVoSWbI7,DJ Vetkuk,29,32140,0,
+330,3hz6VscKnCkBeeeiy66Qzh,Springbok Nude Girls,28,31747,2,rock | alternative rock
+331,36P4zQxOGCSabr44bXS8kW,Droomsindroom,37,31725,0,
+332,2NJ4G5sIHIfma9PF2MO0yi,Khathapillar,46,31589,2,amapiano | gqom
+333,4VE8VoX8eVfwfVSuikRyxE,Arno Carstens,30,31552,1,rock
+334,0k8qF9yLQtIcgozNjrIk7f,Chicco,37,31540,1,township bubblegum
+335,6S4m4nLUKn7OuavvVKQWv8,Yorxe,16,31520,0,
+336,7MQd47a18sOn39fBU2xGn4,Stefan Benz,16,31293,0,
+337,2w5KXwbkeiYOaxT3Wq9iwj,Danny Smoke,41,30779,0,
+338,1nKBsRsdQ7uG99wRtNDMPd,Vibekulture Sa,39,30536,0,
+339,6vfxDPW9Lc9tAMVy0oeqiB,Zoë Modiga,33,30040,0,
+340,2hvddonG8JzzHuYRbmI72J,Mango Groove,32,29980,2,pop | pop music
+341,0TX0T9VkzOTEjsdzi1a4nT,Rooksein,36,29970,0,
+342,5Wj12iPc23dZqX3K67PwE6,Ndlovu Youth Choir,33,29698,0,
+343,06Q8GDhLVAoLAQwwFCPiAp,Penny Penny,36,29002,1,tsonga disco
+344,3fv7gh6JODBTpz7uS0aTnS,Rouge,26,28949,0,
+345,0Weus9dOTFjSa7Kv230UsI,Sibongile Khumalo,25,28796,3,opera | traditional folk music | jazz
+346,4ipkannhwnGj4uU4q5UUS5,C-Blak,38,28559,0,
+347,76Xz6GsYrxBnuKkSphL7FH,Zingah,32,28169,0,
+348,2IUmEbKT6wvT8Jv7AEaMIA,Mahotella Queens,34,28082,0,
+349,53j4It5K8cVfNn3WMuOGwk,Worst Behaviour,32,28077,0,
+350,7tUdxVCUWjTPf3Ic90eWDJ,Vusi Mahlasela,27,27785,3,folk | música popular brasileira | song
+351,3MqTW7hSRkZaL5sMCSHFO9,Fifi Cooper,32,27630,3,hip-hop | rhythm and blues | motswako
+352,70z6UXgbt77l7nnKqMJYEE,Die Melktert Kommissie,23,27446,0,
+353,0m75hupsCHphMuGJlDkQby,The Joy,46,27353,0,
+354,5pmXkV6A8yQdoa64xzvZ0S,Psalm Trees,49,27346,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+355,6ggpJvm1xRA1ff9YzbFZ7f,Romanz,24,26944,1,adult contemporary music
+356,6xcF2N2Z4NFVEkLCZluCLC,Bontle Smith,44,26858,0,
+357,2cyyvr4iYAvKSBqaZx2rXv,Martin Pk,31,26718,0,
+358,40e2rgvxJ4SGOT2nRasTbC,Laurika Rauch,40,26244,1,pop
+359,6OwN3S1Mx86QkRQIaTBiZm,Ma E,38,26230,0,
+360,5L2aXzIstvqMsXHQVXptbX,Megadrumz,35,25976,0,
+361,15Nx2Vsu6WjYBUPcBptftM,Mordecai,36,25937,0,
+362,2CAhCmQMPnEBUsDPkuyCA8,Stellenbosch University Choir,39,25904,0,
+363,21KhXtANqXDgtgCNdcZXhz,Lowbass Djy,34,25751,0,
+364,1G4Rnei7H9xEN8jG4CwsgX,Mdoovar,31,25531,1,amapiano
+365,4TvEx3QxTDbOBf5XgfNPiU,Moozlie,28,25446,0,
+366,4fd3n8zcAmsG2up1QWDNj5,Muzi,38,25425,1,afro house
+367,1sm5dkYgmAby2vtl4Syc0q,Chris Steyn,43,24930,0,
+368,0sm5h6GieSMumfzCc2ZONn,CHARLIZE BERG,27,24497,0,
+369,2hNgJf2Snr9Zzc0ZU7hkmE,Monique Steyn,31,24475,0,
+370,6a7yFEdaUPfs8WpUQI4zfK,Anneli Van Rooyen,35,24291,0,
+371,6EvFcDtvFuVugEtZNslkft,Nduduzo Makhathini,29,24285,1,jazz
+372,7DgDz3iVJsV7idqWIYHY8I,Tumza D'Kota,36,24200,0,
+373,5CGnQOjeOoZW4a4FoPhUxW,BCUC,27,24007,0,
+374,6hn5vKBApX93lsqDF5z0f1,Paul Ndlovu,27,23705,1,township bubblegum
+375,24gaqkuhDtbiSipIIJdRH7,Cuebur,28,23617,0,
+376,2JN2Yx7wsJaGHbtzoAE4k7,Nthabi Sings,38,23540,0,
+377,5dvgzU4ArZjcvtVUugwuMt,Zain SA,40,23230,0,
+378,7gcmWMTc3hgtN4xtZ0PPmE,LebtoniQ,28,22873,0,
+379,69kCTJwpVKPousSTrBY78R,Steve Kekana,34,22844,1,soul
+380,3dG8agWw8q1yaBis5HRT5K,Locnville,34,22807,1,electronic
+381,0DDzEXacqh3F5GGIwji59b,Da Africa Deep,30,22628,0,
+382,2OMjeKZFgRSOJzJnM1umNu,Gangs of Ballet,20,22555,0,
+383,2xHKChcXy1Wkosd2wX3gPR,Maggz,38,21956,0,
+384,0DdgjYMzRw7t9TVwFuBI0V,Roiii,35,21680,0,
+385,0RfGDCR6iUaAP2h3BxNHjP,Chris Else,36,21598,0,
+386,058c0IeszwOx7Qsk5g8gSy,Tyson Sybateli,28,21590,0,
+387,2Fe88RexUZSpwGxgpaR5uz,Desmond and the Tutus,27,21530,0,
+388,5cUFIkBWAwJOJZDEiACH6m,DEMOLA,38,21418,0,
+389,05mQBIB3X6Mxtw2qelSiB9,Dustinho,29,21219,0,
+390,2TUFDVa7aZJ4O9U0qjrSJH,Yoav,34,20866,1,electronic music
+391,6hYAMcoLpV4o9xxjXrPfsr,Yanga,38,20843,0,
+392,7l20uhlKo17O2ZrBUrIxsw,Coolkiid,27,20798,0,
+393,7KAvy18LeTZXBZhYxfqN3l,PDOT O,32,20504,0,
+394,2nrShcJFP8D5bQT8RgdBhH,Nakhane,38,20328,0,
+395,5OjwToGCaI7xwzN5l27VIN,PHFAT,30,20153,0,
+396,4wl9UDbyFoBgCNG34ugdge,Afrikan Roots,30,19844,1,afro house
+397,3405LTbL2jP8J0gVQK3087,Gigi Lamayne,32,19841,1,hip-hop
+398,7BeJbenrKbpNEUIsbvrl3d,Peta Teanet,31,19802,0,
+399,3BJmyFO1PAwy3kW5YzdvQL,Kingdmusic,40,19788,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+400,4qdVIjJlcWfH8Y1l9Rbcpc,Zim Ngqawana,26,19722,1,jazz
+401,3f9z8pU96fneXqFTsD9FjD,Loki.,29,19168,0,
+402,0ijOhiIUwe56EdrfG7dKuM,SUPTA,39,19094,0,
+403,5OA423b54JM5I1n84eSblU,Black Math,41,18884,0,
+404,0VSXm0RbmbovOLT6ADgovM,Janie Bay,33,18659,0,
+405,3kv1Edgn5HlEWCuEKr1Y9x,Yugen Blakrok,39,18349,3,abstract hip hop | conscious hip hop | hip hop
+406,3w6f762ECxkOr6byVbNS0X,Sizwe Mdlalose,35,18345,0,
+407,1JvTUHnkJ8yiTQfOKDdArt,Majozi,32,18330,1,pop
+408,4ak8w8LmNVLnT4sULNEimt,Mahoota,39,18329,0,
+409,0wRKymJElTHOM1zCZuGspN,Tasché,36,18292,0,
+410,1OsqAzBh0YCmsISYLgIOqa,Haezer,32,18020,0,
+411,0NP68X3OIbbv98djUruUKU,ZuluMecca,35,17924,0,
+412,3F8IEuHCZhhYDmTU9VSGka,TuksinSA,23,17658,0,
+413,6O8YH1s38BFvHKMg6vZjOB,KVRVBO,20,17585,0,
+414,2zMD4U9OQAR3xuq6cjer8p,Calvin Fallo,17,17448,0,
+415,4XP5XIvC4XEKL6jNjnyvEE,ZuluMafia,24,17017,0,
+416,2QRB0fbCA9ZCwe67h96PNs,Kashcpt,31,17006,0,
+417,4VpEaIwPzwAlxKCN4RwAhs,Romeo Makota,38,16947,0,
+418,3l3OXBVFtuPwDpQTGtXNjj,Al Bairre,28,16742,0,
+419,14II2rDdYF0IcCqSXAicFc,The Awakening,31,16698,3,gothic rock | dark wave | industrial rock
+420,4l5yM8Xgy138mX8enj6mud,Counterstrike,25,16641,1,drum and bass
+421,47e6jtFUUl53YpTpvzOOMN,Dope Saint Jude,32,16583,0,
+422,6SgXRhAHCIFsnfnkET5QTH,GentleBeatz,31,16454,0,
+423,5ttBnysifryX99bjzeFPGr,Jon Casey,39,16436,0,
+424,7MUhpMHsLOpEj7figPjCBx,Sipho 'Hotstix' Mabuse,32,16427,2,jazz | township bubblegum
+425,0ExRrjysl0fUW92lmXyucw,Winston Mankunku Ngozi,15,16036,1,jazz
+426,3PGhsvfwxsjXsQw2swnopZ,Brenda & The Big Dudes,33,15980,1,township bubblegum
+427,212CRvd7gujQnCCLbRhylL,Nokwazi,44,15927,0,
+428,0NDTJJ0OGbMO8cGYqkbwa8,Dorothy Masuka,21,15900,0,
+429,2yxRzYUynwWwvAOzeKngNk,Mcdeez Fboy,27,15590,0,
+430,1Gj6W2RfGpl6ebJGle93VG,Drega,36,15421,3,afro house | amapiano | gqom
+431,6Pwy6Wat9hp8g83y6gih5g,Damage,38,15347,1,contemporary r&b
+432,1g7pneoNO9Thq5oYQyR5Dy,Thandi Ntuli,23,15311,1,jazz
+433,1reef06goIFAhuhQsLUHf5,Jayms,36,15230,0,
+434,6TZbLCcOCv1DJvN28x3FBa,DESIREE,38,14766,0,
+435,2dRlORRtjS7XHuCdEbHrE3,Loki Rothman,32,14016,0,
+436,3bVRDtwde3d7VBUM2rwEoV,Beat Soul,35,13918,0,
+437,6V0AnQuqPD8zkTZKbO1pbk,Ranger,45,13840,0,
+438,5VjxZ6Ik0cmnVlXZ3in6nw,Floyd Lavine,33,12804,1,afro house
+439,6t3c6bpXVLzQGiKf00urM1,Uncool MC,52,12610,0,
+440,133w581YYo0NNLrK5pHAuZ,beatsbyhand,38,12536,0,
+441,68H3nOS0Jt2mK3wB6OzeF9,Mzizi,46,12496,0,
+442,1VF81Q4Usmpf2fgjEV3HPJ,Zaxx,36,12291,0,
+443,47krblknOhmovlOAbneemK,Boontle RSA,34,12047,0,
+444,4mXcRr0lognLc6xSb1vUTX,Diamond Thug,35,11940,0,
+445,6n6eA9x4MjOENHu6NgumKu,Jaydon Lewis,41,11895,0,
+446,3IMFYyZbvXrXDCRdrajyT2,Ez Maestro,44,11760,0,
+447,2GyTwPnCWi2COPYXy6ZA5D,Cuba Beats,36,11566,0,
+448,0DT7OuytIwr9CjLYdvLHq7,Ftears,35,11475,0,
+449,2FBF09zT8s6znO4niUkXfZ,Mono T,33,11423,0,
+450,4l8MDydHy2RGwcGscG0uCB,Mpho.Wav,34,11029,0,
+451,1Ccf9QPY9mcDSSwnlvofIT,LaCabra,43,10653,0,
+452,4Sh3sUk5Pq69gqPHT89aCc,Lazarusman,43,10616,16,afro house | dance | deep house | downtempo | edm | electro | electronica | house | melodic house | melodic techno | organic house | pop | progressive house | tech house | techno | tribal house
+453,0hHKCtRNUUbczIb3csIz7j,M00tion,40,10453,0,
+454,6G2TipihRm2uODVF7RXQIn,Fiji Mageba,34,10141,0,
+455,2s7dm9RxxQaLtAXbWjQeco,Pretty Yende,34,10097,0,
+456,4YOZVLM9eFGOM88mtTLfze,Tracy,52,10052,0,
+457,1QsjWZGFjaIYKyvxaQUJuR,Zaan Sonnekus,36,9962,0,
+458,1J33KW1wp9oQvxHKEC2OGJ,Obeey Amor,31,9896,0,
+459,3WcXJ1FwSFJU88zc7vV9rz,Lusanda,40,9749,0,
+460,3M9CqiLGObWndTeSA2W73n,Donald,35,9663,0,
+461,5X9T1si7pOUmy2IayH147S,EASY FREAK,45,9579,3,funk | r&b | soul
+462,6b2HMbnP4SmYcpOL19fFmr,Campmasters,42,9546,0,
+463,6D6WUGWRD3tNnmGmtrr1Xn,Lowfeye,43,9327,0,
+464,14wyuvNyaxnhEWqN4ltuzC,Splash,39,9114,1,jungle
+465,5tOlDzzo2n5dhYJDG6GFbe,Basetsana,37,9097,0,
+466,2Uh2YSht6hyKGPmIHn2Kt6,Baby S.O.N,47,8532,0,
+467,4X3O9f5Bs7lKcOyUFoV75y,RIVALZ,37,7938,0,
+468,3UJzA9qzl9gaEf41cT0ETi,Kenza,36,7679,1,afro house
+469,3Muhm9HEowEpdC0i6NuW3P,Sadhu Sensi,32,7399,0,
+470,4UCQCvz4wTboXTeYxfyvhR,Marno van der Merwe,32,7319,0,
+471,4IZr8UpEiuTNDf9a5atoco,OHP Sage,47,6851,0,
+472,3idyOn3lhSxgV2qdDQNfhz,Jazzworx,49,6658,0,
+473,69FMBSIEqfCYBg5xqWdDQV,Optimist Music ZA,47,6603,0,
+474,20OBylFJKe5WtQzqO32Xxq,Dr Feel,39,6129,1,afro house
+475,7sLv4bED064cYa2XhF85og,Tasha Baxter,38,6128,1,drum and bass
+476,6qQ80mn21S92SYfqtceUin,015 MusiQ & Van City MusiQ,32,6045,0,
+477,4szs3im3aqSWr8MbdoW1W2,Thando Zide,35,5875,0,
+478,1B4FnAkti1c4KGQDv78pYq,Nana Atta,39,5813,0,
+479,7BwrJs4E8L2r4FiavhNFa1,Skye Wanda,35,5775,0,
+480,5WcYssoPuSiy3PpQFq43dt,T.M.A_Rsa,32,5438,0,
+481,5SoKicMU7Us6iFcqSQq7aG,Radioraps,33,5320,0,
+482,0MekCsZ593nZDsPIts2wkd,Max Hurrell,34,5213,0,
+483,3FCL7AQnXR5pCWrceDPFhH,Thabza De Soul,53,5182,0,
+484,3mBVublR1nZUbjtVTMqeJ1,Miza,31,5090,1,deep house
+485,6OtlecLaA62XUdzRZDSeBz,Shenge wasehlalankosi,45,4995,0,
+486,4DFFwNev2bjj7QGVTxzuwM,Umthakathi Kush,45,4980,0,
+487,5rnKcmn5XTpbD9OPEsrV1s,Novatron,43,4963,0,
+488,4v7teU7vW1QTe4GPPCSLD3,Benzoo,36,4953,0,
+489,1a0Wc4pzPAFe5ZFiL1glrr,JR,38,4747,0,
+490,75utB6JJ6vqbp5IINqKHFh,DHEM SCOTT,37,4299,0,
+491,7AF04fxdnfv9qKODrd0poh,That Girl,38,4187,0,
+492,6hMmznEAGabh8UiGkQIuvP,Kali Mija,42,3926,0,
+493,3pHdLWNBGYLGZLMB8cuFOV,Bukeka,40,3906,0,
+494,7IYCnKAJvGLnnZvHuLbSf4,Dr Thulz,47,3868,0,
+495,2wNRj72waNbqPsa3RvJ6yQ,Sibot,32,3837,0,
+496,1PSOEqcIZLUk8nkWH2rr9x,Mama Aiuto,43,3824,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+497,1EIXiWMt5qcqkvurMsNyI0,Gubziin,41,3485,0,
+498,4PIv3Lyk3erxjcwBZFVNgi,Dominic Neill,47,3464,0,
+499,1XQiB7Gp309l4aHhzgGIlY,Kooldrink,39,3410,1,amapiano
+500,3Y4R3beJgTc14iwsKbAV7r,DJ Buckz,38,3056,3,afro house | afrobeats | amapiano
+501,63k6MOZctLy9IFJqdYgKDv,Loony Q,33,3050,0,
+502,1dllQgzSDUNbXbtk5INbhj,Zeh McGeba,50,3019,1,amapiano
+503,6vmfqTLy0CzNoEi2QrPfgS,Londeka Shangase,40,3015,0,
+504,3UDSQSzFctmDSlmY75BWV7,Savuka,42,2989,1,world music
+505,1Up6S5SJQ2OTJhwA8Ga4xu,Teebay RSA,31,2969,0,
+506,0bdSJtV8PfjTCfHjcb5tqG,DJ Latimmy,34,2862,0,
+507,7cEqpdw3pDFWfl8jScOSNe,Veyane,32,2657,0,
+508,7qgIC4hEF2z301fXmyY8UD,Mvzzle,45,2602,0,
+509,0Na64T53YX2qe1XG97JyCO,Arabic Piano,50,2535,0,
+510,15vQbVx84dPqYBWX2XK8kw,We Are All Fossils,35,2516,0,
+511,7DivyX8KXF3bq2iAplKTC3,Iam6teen,32,2466,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+512,2iP1QinOm5gjOhAms6mugg,Velile,40,2416,0,
+513,4yNx0crmKm3VRGTjWR1L3n,Thukuthela,48,2224,0,
+514,1BZJ5jukVCeMUEqpkHRW2i,Moscow,38,2188,0,
+515,25HwdWPhsQyAgTcOy4IW71,Mckay,40,2124,0,
+516,5UdXFntMgexPCDirjGKuDZ,Fakelove,33,2088,0,
+517,4ZlfxI1JT94psDrMWKiyxl,JAIVA ZIMNIKE,45,1993,1,maskanda
+518,7BZeoHymLQ7WC1Vl7gkS5g,BelloM,42,1926,0,
+519,37O5tzWTGqsppdwaIskInL,De Rose,36,1758,0,
+520,3SvH5xQsfneCQ1rPf2DwPm,Marlode & Owams,32,1723,0,
+521,0fMnpjfqmm7KCtlB0izVOg,Mo-T,39,1649,0,
+522,788f3u39ABDYpjpz0HPXjD,Mark Khoza,43,1524,0,
+523,6JDlk9tWyI6Kyp5bIaBWnr,DJ Raybel,31,1348,0,
+524,5UiMFmA2fx0VAvD9wqfLP0,Nandi Mngoma,34,1299,0,
+525,289ZzHonEANcXbHiyHV0sn,Cass,34,1250,0,
+526,4NTqJgsY7RZoXW8kh894j8,Boyoyo Boys,32,1228,1,mbaqanga
+527,5USLHyCuiBT2He3fZvRGwg,Kelo,53,1203,0,
+528,1jCxLCuwQF1FUGbaLCn5pz,Omhle Diya,33,1178,0,
+529,0ColCSarofycdrbbPfmx5u,Nobuhle,35,1152,0,
+530,1nSSnTwbEFiMKbb7skR4go,Makhosi,33,1050,0,
+531,63iNYBnrXorH2RsjM1KOfv,Stefan Sands,37,1041,1,funk
+532,1HYT018xvnsRBu6QvZmlcS,Shenge wasehlalankosi,43,925,0,
+533,6DtlUeAwcib4uc0CfcgYBz,EGGSTA,33,881,0,
+534,3ZYSp6bvSuOkZSJ1rpQ3WF,Tshego AMG,38,772,0,
+535,5WSTu9ubgsoC6SbYoRVzYd,Simon Swerwer,32,712,3,folk | instrumental | acoustic blues
+536,48oyFLkOdjRGiVDSf6q5MS,Paul Timitch,38,645,0,
+537,6a4F8FONY3tD2Jidnm4bIG,Silas Africa,40,593,0,

@@ -1,0 +1,102 @@
+rank,genre,artist_count,percentage
+1,k-pop,526,47.0904
+2,k-rap,245,21.9338
+3,k-ballad,241,21.5756
+4,k-rock,100,8.9526
+5,soundtrack,64,5.7296
+6,city pop,14,1.2534
+7,lo-fi,12,1.0743
+8,c-pop,11,0.9848
+9,shibuya-kei,9,0.8057
+10,classical,9,0.8057
+11,lo-fi beats,8,0.7162
+12,bubblegum pop,7,0.6267
+13,j-pop,6,0.5372
+14,j-dance,6,0.5372
+15,future bass,6,0.5372
+16,jazz beats,5,0.4476
+17,anime,4,0.3581
+18,japanese indie,4,0.3581
+19,dream pop,4,0.3581
+20,classical piano,4,0.3581
+21,uk garage,4,0.3581
+22,speedcore,4,0.3581
+23,j-r&b,3,0.2686
+24,children's music,3,0.2686
+25,p-pop,3,0.2686
+26,j-rap,3,0.2686
+27,math rock,2,0.1791
+28,noise rock,2,0.1791
+29,shoegaze,2,0.1791
+30,slowcore,2,0.1791
+31,visual kei,2,0.1791
+32,j-rock,2,0.1791
+33,t-pop,2,0.1791
+34,jersey club,2,0.1791
+35,bass house,2,0.1791
+36,future house,2,0.1791
+37,phonk,2,0.1791
+38,tropical house,2,0.1791
+39,vocaloid,2,0.1791
+40,lounge,2,0.1791
+41,opera,2,0.1791
+42,neoclassical,1,0.0895
+43,lullaby,1,0.0895
+44,vaporwave,1,0.0895
+45,cantopop,1,0.0895
+46,taiwanese pop,1,0.0895
+47,marathi pop,1,0.0895
+48,chinese r&b,1,0.0895
+49,psychedelic pop,1,0.0895
+50,cedm,1,0.0895
+51,christian,1,0.0895
+52,christian pop,1,0.0895
+53,pop worship,1,0.0895
+54,worship,1,0.0895
+55,v-pop,1,0.0895
+56,budots,1,0.0895
+57,jazz,1,0.0895
+58,vocal jazz,1,0.0895
+59,jazz rap,1,0.0895
+60,jangle pop,1,0.0895
+61,french house,1,0.0895
+62,indie dance,1,0.0895
+63,nu disco,1,0.0895
+64,chinese indie,1,0.0895
+65,indonesian pop,1,0.0895
+66,malay pop,1,0.0895
+67,baltimore club,1,0.0895
+68,ccm,1,0.0895
+69,breakcore,1,0.0895
+70,jungle,1,0.0895
+71,freestyle,1,0.0895
+72,ambient,1,0.0895
+73,acid jazz,1,0.0895
+74,popular colombian music,1,0.0895
+75,ranchera,1,0.0895
+76,drumstep,1,0.0895
+77,mandopop,1,0.0895
+78,miami bass,1,0.0895
+79,hardcore,1,0.0895
+80,hardcore punk,1,0.0895
+81,punk,1,0.0895
+82,traditional music,1,0.0895
+83,melbourne bounce,1,0.0895
+84,avant-garde,1,0.0895
+85,experimental,1,0.0895
+86,minimalism,1,0.0895
+87,drill,1,0.0895
+88,edm trap,1,0.0895
+89,melodic bass,1,0.0895
+90,mexican hip hop,1,0.0895
+91,acid house,1,0.0895
+92,eurodance,1,0.0895
+93,drift phonk,1,0.0895
+94,hyperpop,1,0.0895
+95,amapiano,1,0.0895
+96,gqom,1,0.0895
+97,private school piano,1,0.0895
+98,grime,1,0.0895
+99,nu jazz,1,0.0895
+100,chamber music,1,0.0895
+101,big room,1,0.0895

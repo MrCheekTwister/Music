@@ -1,0 +1,170 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,1wGIhYkKWSq4yACtTkCkSX,Canserbero,76,14660184,2,hip hop | rap rock
+2,2wkoKEfS6dXwThbyTnZWFU,Mau y Ricky,70,6779060,3,latin | latin pop | pop
+3,4uoz4FUMvpeyGClFTTDBsD,Ricardo Montaner,70,6685229,4,ballad | latin ballad | latin pop | pop
+4,4NEYQeEYBUjfaXgDQGvFvu,Franco De Vita,69,5924576,7,latin | latin pop | pop | ballad | latin ballad | singer-songwriter | pop music
+5,2ayNSoKPCRAfjp6hQ76hRu,Nacho,64,5494980,4,reggaeton | latin | latin pop | latin urban
+6,5NS0854TqZQVoRmJKSWtFZ,Chino & Nacho,67,3008660,7,latin | merengue | reggaeton | latin pop | latin urban | pop music | reggae
+7,1aWJsBQa67l72j1VT3D6Ow,Micro TDH,70,2527364,8,hip hop | r&b | reggaeton | soul | trap | latin hip-hop | latin trap | latin pop
+8,3smfreCkyJt7bShaTYpG77,Carlos Baute,65,2000203,3,latin | latin pop | pop
+9,1c84wItoiAe1pEbpJMqUmQ,Oscar D'León,64,1838647,4,latin | salsa | bolero | jazz
+10,6i3DxIlAqnDkwELLw4aVrx,Lele Pons,58,1717342,3,reggaeton | pop music | latin pop
+11,1VrWc8r4AjrR8YfT0vlsc7,Chyno Miranda,44,1626514,3,latin | reggaeton | latin urban
+12,5wUO3A6DT4tO5UDz21kE2Y,Neutro Shorty,64,1561805,3,reggaeton | latin hip-hop | latin trap
+13,70nxnxEqDQIEWneRjg2Q4O,Adolescent's Orquesta,72,1416600,2,latin | salsa
+14,2nrSPPSfNesng85eRV4W4m,Los Terricolas,64,1298818,0,
+15,15YnmlNukYCFvwaFnoDwwV,José Luis Rodríguez,60,1214996,6,latin | canción melódica | latin ballad | latin pop | ballad | pop
+16,2TQ4CGgxxCWHqa9yYIGDoU,Big Soto,63,1136967,0,
+17,3SCOuAxngTC1yGjKMcIPEd,Lasso,70,984795,1,pop rock
+18,52qzWdNUp6ebjcNsvgZSiC,Evaluna Montaner,68,957861,2,latin | latin pop
+19,2AbQwU2cuEGfD465wCXlg2,Rawayana,73,936100,0,
+20,6fMZytDgX1Q9OV6ndSugym,Akapellah,64,823023,1,venezuelan hip-hop
+21,71UQaXNOhfg5hlYglhzVCJ,Montesanto,60,543092,1,contemporary christian music
+22,1LU7BxbUvvuA4eNDdEO22D,3AM,65,532531,0,
+23,34OLInsXImlQpjzmQw9Wd3,Caramelos De Cianuro,56,477657,1,rock music
+24,5x3mrCTZmkoTXURN7pWdGN,Los Amigos Invisibles,60,467254,5,acid jazz | latin | latin rock | funk | disco
+25,0qHbO3z6lgLE6ZYCkQBo1K,Lil Supa,56,423116,2,venezuelan hip-hop | latin r&b
+26,2BYegEOEQj3G3x6ltkFkZM,La Divaza,27,410653,0,
+27,7f02bxFbZIOVdSbYRNYvLT,Jerry Di,55,392538,0,
+28,2pvyE8W9RWESQxkyAWZqgY,Apache,63,359066,0,
+29,5v3TYN6Mmi5vxV2uSOfXot,Guaco,52,342564,14,salsa | gaita zuliana | latin | latin pop | aguado | banda | de | gaita | guaco | gustavo | maracibo | super | venezuela | zulia
+30,6ZtLRqHEkAXPWVw0eRbDac,Jeeiph,49,304879,5,hip hop | latin | trap | hip-hop | latin music
+31,5F8vogyroqA36mExBfM52B,Sandy & Papo,50,290429,3,hip hop | latin | merengue
+32,7mXfsy3lF4kU0f2KTNKSr8,Corina Smith,58,265677,7,latin | reggaeton | dance-pop | latin trap | latin pop | latin ballad | teen pop
+33,0OluGbRuQQEcYyttGww517,Los Mesoneros,53,249921,1,indie rock
+34,10qDQKbmh8qV5LDCFtHLIw,Voz Veis,47,246734,2,latin | latin pop
+35,2sU7vdIXtvChlnXIcUliVe,Servando & Florentino,52,240447,2,latin | salsa
+36,6KZqNo012bWnbPCSvBqKN2,Victor Muñoz,49,204412,0,
+37,3ErvPRFbV1erbK7bSqXQvc,Guillermo Davila,55,202330,0,
+38,3ef240gIQOpOu1OaPNYF2b,Briella,41,201954,0,
+39,4f9PE0QPtTbplq7CUj0Ots,Reynaldo Armas,50,193189,3,joropo | latin | música llanera
+40,5zXl6z1tUnm1UJtgGY8COu,Free Cover Venezuela,49,187245,2,latin | merengue
+41,3DeOmVSmpv7WknXoo1OS8p,Alleh,79,183667,0,
+42,1itKPdyPUzkxqK58bw1Q8M,Calle Ciega,43,169612,4,latin | merengue | reggaeton | latin urban
+43,3B53VdSraW2MeEeLYAvEs1,Luis Silva,48,168127,0,
+44,3LzBrsUL9GilMqdTaKaKL7,Jorge Guerrero,53,160122,0,
+45,1OaJc4r2SBZ7Iokg2Gkwde,Pastor Lopez Y Su Combo,43,157929,3,cumbia | latin | tropical
+46,38zyliF0xdJKS7k1BIEuL6,Billo's Caracas Boys,47,155446,3,cumbia | latin | tropical
+47,2jc6xa4fD1dcYzuzGadGic,Hildemaro,54,153321,1,salsa
+48,0kyQwKHCZnKE7kTXkxXjrB,Desorden Público,40,152542,1,ska
+49,29GjVRVQSln078FWYOX4r4,Simón Díaz,44,150443,0,
+50,4LdArZAC1QPQdyz8JNOYVW,Los Melódicos,49,142015,3,cumbia | latin | merengue
+51,1dTtCb4nYTZLKpTnJ1f5uU,Gabylonia,47,140697,0,
+52,3b2zi4PtiILG4Iyswyk4LW,Sanluis,50,137703,2,latin | latin pop
+53,207wrLMuGP7znQqdIaMCaJ,Yordano,45,133962,2,latin pop | latin rock
+54,3yrN2y3XifdxgoTVMiTpDB,Gona,41,133265,2,genre:rap | rapping
+55,5SRwYMyavJCNT2AdVMpPgi,Nelson Y Sus Estrellas,40,131816,2,latin | salsa
+56,2MmmFlTRNXxmrat4kdglT4,Gustavo Elis,40,125984,2,reggaeton | latin urban
+57,41fGnoX6m27IaN3vAW2knx,Diveana,43,122318,0,
+58,1c8m6rFeA6QIhImbIaZ7k2,Ronald Borjas,47,122214,2,latin | salsa
+59,33cH4iz0KsL1AoAVCdaap2,CARLOS MATA,44,115904,0,
+60,4FNbNj9mlDLitaic9vXlwZ,Tecupae,38,114164,1,latin pop
+61,1BCfXYvYcVKfcNNV7h3TKJ,Oscarcito,45,113905,2,latin | merengue
+62,0L3PoFZZQ0WyS7HgnOdd1o,"Rafael ""Pollo"" Brito",41,110648,2,latin | latin pop
+63,0fAxJ75WJT3STJb3xWtpbc,Jonathan Moly,45,109930,3,latin | latin pop | salsa
+64,2IdDxiUkjLI0WfypRO1Rh3,Zhamira Zambrano,59,109490,0,
+65,6PbZObu8NuIhiU6L0OzkZN,Felipe Pirela,40,109100,0,
+66,2ixSzFmACsZSsx40fXTNYk,Dimension Latina,61,109006,2,latin | salsa
+67,7q50Y9VvDql0iRcB84P5Ly,Scrop,36,107365,2,hip-hop | rapping
+68,4bCJFFuTF8fuditJEIS1GX,Karina,53,105468,0,
+69,5gs7iemsrjIJbz0ryFcy79,La Vida Bohème,48,105032,0,
+70,2dYSrA999b3VYp5V4J12T7,Sixto Rein,44,103608,3,latin | merengue | reggaeton
+71,6ik9bjjFeSdO1cue8p2V7G,Jorge Luis Chacin,47,102931,0,
+72,6jEjSPxnwsibG6vPOjkeER,suei,51,97593,0,
+73,5hLPLpgj8orEpTrNyPvkn8,Ilan Chester,38,93163,0,
+74,4DO3YOE8E3NS1chgm6ZKxf,Horus,49,90447,0,
+75,1OuxoQIMrPUQOoshgkopYx,Roberto Antonio,44,86844,0,
+76,2IW1E4rZStaUEm8xlpuqUe,Argenis Carruyo,35,85116,5,bolero | cumbia | guaracha | latin | salsa
+77,597Qn1wBw1ZwHNIzeRxOm8,Miguel Moly,44,83885,2,latin | merengue
+78,2zwh4WnVBGZcfnllC7DUxt,Viniloversus,40,81895,0,
+79,44clbgZfF4GkBAyduMPE2W,Los Cadillac's,45,81342,2,reggaeton | latin urban
+80,7BqEidErPMNiUXCRE0dV2n,Zardonic,45,78853,5,drum and bass | metal | electronic metal | silicon | drum and bass electronic rock
+81,0cxXnDhpgxcMMkKddhORHY,Gustavo Dudamel,54,76992,7,classical | conductor | gramophone award | south american | venezuelan | venezuelan conductor | classical music
+82,1JHgX0v8Dx86wpfQkZuJFg,NOREH,58,75700,0,
+83,4xrEN4FSoIGzynaT06oB6L,Amilcar Boscan,47,72825,2,latin | salsa
+84,3z3dviTNMzuW5GNEfcZQdP,Bacanos,42,72296,0,
+85,1iDIWeJHxy6KidPCpipUfO,Natusha,47,70308,2,latin | merengue
+86,6ybUCb9uQ4fd6gtIptuaYO,Comida Para Llevar,52,67837,0,
+87,6MBZlIvBB3e5IktjxqpdL7,Omar Enrique,35,67258,3,bachata | latin | merengue
+88,1QWZE0CuKISG4P68ykP56E,Jeremías,44,61087,1,rock
+89,5MgAfWCS0vzouE9lVzwjJy,Omar K11,39,58889,0,
+90,4mYAMMqLM30tw9Vdc5xVv3,Leycang El Grandioso,15,57368,4,reggaeton | merengue | trap music | pop music
+91,0mWEEdgUmHziltREUUbcAt,Alex Marquez Oficial,47,55518,0,
+92,11cGwnkH4qdFi0E7Mn7Hw2,Omar Acedo,36,54617,2,latin | merengue
+93,6vVKjeD0dvsg5EVMEUxI1l,Carmen DeLeon,51,54407,1,latin
+94,6nxwdNlg4g7FrLZZB43n5v,Arawato,44,53913,0,
+95,2C52ulJiwKVMxcRrbDqMBa,Gualberto Ibarreto,36,53749,0,
+96,3ioziSz4mXRv5xJ5pENJH4,Reke,40,50213,2,latin rap | rap & hip-hop
+97,2J6w7AO0a1hghIqa6cO7pg,Aran One,24,49869,1,latin
+98,6dTMVeRubUzINO6gmQhWat,Un Solo Pueblo,31,49079,0,
+99,211IyiagoxqgH54E2f953K,Caibo,31,45886,0,
+100,39iUw6py1oGdVZ8TMWepc6,Dani Barranco,31,42000,0,
+101,71cjWNRukkIF8Ulh006x3b,Georgina,46,41720,0,
+102,3A6DZgoAIfPjcZJvX5iE6i,Erick Franchesky,47,39418,2,latin | salsa
+103,1QMbA3ArY9T5j7YXqFAhWt,Charliepapa,29,37512,0,
+104,5PugOkdCop48kyooj6VMc0,Los Blanco,32,37471,2,cumbia | latin
+105,56plP53XqguNv08lDJUeTt,Liana Malva,48,36911,0,
+106,5kqNgKpYXqRwvZJF2rpKvj,Fernando Tovar,37,36283,1,joropo
+107,6hgiVWraSMs9mbUrhPq8Oh,Nella,37,34530,1,latin pop
+108,2SYIF2tMAgLcjtTTeCfjg3,Porfi Baloa,41,34341,2,latin | salsa
+109,33Cme6gMFRML19GrfipNMH,Roberto Luti,47,32752,2,bolero | latin ballad
+110,2jZIvxOfIP6hhzthCqRmqI,Cuarto Poder,27,31596,1,hip hop
+111,5bWgYN36790PoxfGOaohxV,Los Pelaos,27,30749,3,latin | latin pop | vallenato
+112,5wJ6ampK4rbYM4QjhIbsGa,John Theis,33,30610,0,
+113,1m2sKm6i2WIAvWxRrqunWt,Nina,46,30553,0,
+114,2TPLqqQ9arRHA6Xt7gvZTZ,Candy66,27,28969,0,
+115,4nIsOtdwz5360ZrYFbZBLU,Huascar Barradas,23,27000,1,latin
+116,5eZtiz4bZtYxuzlMWuTHX9,Cristóbal Jiménez,32,26973,0,
+117,18XmUXIdn2LGQSk4nSuBbC,Luis Fernando Borjas,35,26951,1,latin
+118,1RKHdhpHFttjX7CS5Eud4f,Mariana Vega,26,25663,4,traditional folk music | pop rock | latin pop | balada
+119,3qqO8BNDCDevpb5OUlUAHJ,Juan Miguel,37,25318,2,latin | merengue
+120,4dUTDxayFeWfiZzxJNQfDS,Servando,41,24769,0,
+121,1K2Ti5gTHnn2w1MFUWAKK4,Yarge,35,23781,0,
+122,4FkBhfL2GQLkwBwV6qNhOQ,LOS MENOR3S,37,19808,0,
+123,4YeITwoqeIks45gELm488B,NOIXES,44,19383,0,
+124,5qURuhcV6ZjUfe1iYsC2Py,Tony Guerra,29,19377,0,
+125,6syYSX0eLH4srCtXhUEMXD,Zeta,21,19141,3,experimental | post-rock | post hardcore
+126,4RjuvJDxYh4T6tmv44HTkT,Gigi Mendez,26,18969,0,
+127,42MtvWbpLboJmThRItMWSZ,Cecilia Todd,29,18620,0,
+128,0c3pqws6HYDBgZmZnhKzcc,YUNGLiAN MEDiOCRE BROKE BOi,37,17219,0,
+129,5bRPdkLc8yyAsdgUmdCMwK,Ray Perez,35,17141,0,
+130,3x4z9nL3L9kKyY2j3Zg1ve,Benzina,29,16685,0,
+131,0BTMGGY9QXMgSmxsTykeor,Kent Y Tony,31,16658,2,latin | reggaeton
+132,3MWmXactZSRdJ9vvjMIiVc,Los Mendoza,41,16584,0,
+133,3QggtBYoRVDqpIibHKnMgu,Hugo Blanco,38,16529,1,latin
+134,3wguwjQfKIni7Ih0FIHTq6,Reggi El Autentico,38,16360,0,
+135,1hFDDJCrbjhSUOPP5EiJoK,Luis Felipe Gonzalez,32,15952,3,cumbia | latin | salsa
+136,2e4zJq3F0jFTLJZ3buzGIb,Cristian y sus infieles,28,15584,2,latin | vallenato
+137,1p5iqC2dqoGMJwxlwQQ6Q0,Los Infieles Del Vallenato,37,15425,2,latin | vallenato
+138,4FGcIXWQF5RBWugYuxcpxQ,Aldemaro Romero,24,15251,1,composer
+139,4ubYoogp83UPNqtjAzyohM,Eneas Perdomo,27,15208,0,
+140,6guLg5yfcFlYyRp4DzrEO2,El Otro Polo,43,15089,0,
+141,2dhQXddmJjn7jYi1XFXhRJ,Mirla Castellanos,34,13831,1,latin pop
+142,2ob3mlhTI7y5BZXVmjIL18,Zcar JPG,46,13809,0,
+143,5Nk0ZytxbTmln7pHwEEVYG,Marcelo Rubio,46,13592,0,
+144,6Mmw70zSqPeCzN7K9Br57q,Alberto Dimeo,32,13465,0,
+145,0zn66Km3MeK24VuWUZydgr,Gabriela Montero,45,12235,1,classical
+146,68OOyVnaUOq7m4cxQmZslI,Band&dos,40,10687,0,
+147,1eH7UtzRrsL1H68csqFOxo,Cheo Hernandez Prisco,33,10048,1,música llanera
+148,2VAqLzkNHs0cre3T6i1PHD,Dj Babatr,31,7272,0,
+149,6P4uOSrdyHqsyLDVcBYUry,El Potro Alvarez,45,7174,5,latin | merengue | reggaeton | tropical music | latin pop
+150,5k3a0yxlDiTiaGIeh0gJx4,Orquesta Bronko,31,5642,1,salsa
+151,15Phddkrtt00KTVrq1WkR4,Emir Boscán y los Tomasinos,37,5352,0,
+152,4c52ieTjtWXVaW4RCtXCHY,Voyager,36,4760,0,
+153,1X33bufSxrzgJhGjrv9jSt,Los Hermanos Química,40,4447,0,
+154,0yYKXWJ4TLMKfx4UugL8dJ,Mr. Pauer,31,4127,0,
+155,2GAntPIbrC47uOoCNVnDPG,Oliver Kid,37,3954,0,
+156,6A9Wae4gsxzvSagPHfaoo7,Ciscoh,40,3865,0,
+157,061kEmfoGaZAVZITlkWQuM,Blanquito Man,40,3071,0,
+158,7m9c0vFbhREKXYpe4Vtrw0,Davis Bravo,33,2647,1,salsa
+159,4P4fkES6PmMG5VPC9qN5eV,Gabriel Nieves,32,2551,0,
+160,7svoDpV7jHqFXOKNMhL4Ip,Grupo Cariaco,33,2527,1,salsa
+161,5yjh35rXozitS6KLyjicLj,Motiff,40,2440,3,latin | reggaeton | salsa
+162,6Ho9pT1qKhmmNGjFnXD5a7,Blure,33,2281,0,
+163,4Im8qw4rnpneVQCakajDfG,Yasmil Marrufo,31,1501,0,
+164,5U9DkPMcXVr9AAQ46xxThb,Ibzen,43,1098,0,
+165,6qmJhBPj3ROsuH7bLDODMf,Lester Paredes,32,1087,0,
+166,7z9bPRlGtyIKlrz0k7XqWH,Tony Brouzee,33,999,0,
+167,5eHNeUjS4GogffJdQ1vVN5,Pastor López,35,905,3,cumbia | latin | tropical
+168,2feNtcJ1uaxCQFDqv4zajg,Domingo Hindoyan,50,844,0,
+169,3tveA7l6PmZICdkhBPVvak,Jerry Di,52,559,0,

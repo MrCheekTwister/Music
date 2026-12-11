@@ -1,0 +1,384 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,0xByDfltDVpk6LDsUMHyI2,Poshlaya Molly,64,1915424,5,alternative rock | punk | pop punk | rock music | pop-punk
+2,5RqIkHQnXRZlm1ozfSS1IO,Скрябін,53,1430465,5,pop rock | synth-pop | alternative rock | new romantic | post-punk
+3,10oSboDn5ncLNjjFIgJXm6,Нервы,58,1160123,2,pop rock | pop-punk
+4,2zYmwYLeJvcr8vRQe5pQRa,Valentin Strykalo,59,1099827,10,comedy rock | indie rock | pop punk | pop rock | post-rock | garage rock | bard song | pop-punk | neo-psychedelia | indie pop
+5,4ywf1iH1ruKEcfpCgfJvyA,Artik & Asti,57,1096828,4,dance-pop | pop | pop music | contemporary r&b
+6,6NTzEgUmN1PIBIYEHhf1kS,Okean Elzy,56,1092338,5,rock | alternative rock | indie rock | art rock | pop rock
+7,46rVVJwHWNS7C7MaWXd842,KALUSH,50,1039527,4,folk | hip hop | pop rap | hip-hop
+8,01lZudgXsojt5TBHuygB8r,T-Fest,58,862530,2,trap music | pop music
+9,59oe7CAquFZ5mNjQ1efKPN,LOBODA,54,839741,3,dance-pop | electropop | pop
+10,6wbEgVlGqWb4I9tbMluu5Q,MONATIK,52,757336,3,dance-pop | pop | pop music
+11,7o6cOczXTB8ioTAAJTbESf,Jinjer,57,748122,7,progressive metal | groove metal | metalcore | metal | djent | heavy metal | progressive metalcore
+12,11sIz9STeD6yVSuBaD8nMW,Artem Pivovarov,50,682323,1,pop music
+13,6DdeqvIfYu3sH02gdavOu2,Vremya i Steklo,52,612565,2,pop | pop music
+14,2c3PFZtun8HemDbDfRPV6G,Boombox,57,590069,8,alternative rock | funk | reggae | hip-hop | pop rock | rapping | rock and roll | funk rock
+15,5zXGVPJHUzQPUXKA7AlTi5,MAX BARSKIH,47,559904,4,dance-pop | pop | electropop | pop music
+16,5ja9cfKWW8Zj9aloyK8WuY,MoonDeity,62,536060,1,drift phonk
+17,3BkRu2TGd2I1uBxZKddfg1,ARTBAT,66,480213,7,house | techno | deep house | melodic techno | future rave | melodic house | peak time techno
+18,5zjgy7grnZbt2L12meuxog,YAKTAK,53,477680,1,pop music
+19,7wl1m5vgWkCP3cqYVj2noM,DOROFEEVA,53,453787,4,contemporary r&b | dance-pop | pop | pop music
+20,4lAjitjrUJgjJgEVj2CwFc,SpongeBOZZ,45,451256,2,gangsta rap | hip hop
+21,1Uf3QoT2BwTN9ZW71cIiAo,Dabro,51,444901,0,
+22,3IIpbS5XHnLSdXTP4c1YN2,фрози,68,443404,0,
+23,4J6A7DGmVEA4CXhTnCxxEd,ANDRO,53,409427,3,hip-hop | pop music | contemporary r&b
+24,71DkA619tW0bpaMi4QBzmr,Jerry Heil,54,390981,7,alternative pop | baroque pop | dance-pop | pop | pop soul | singer-songwriter | pop music
+25,5sc9td6C7xxPa3mOmmvXPu,Antytila,43,375084,1,pop rock
+26,2ojY7fXJxZQhg8Rx5e8h9G,SadSvit,57,366956,1,post-punk
+27,6tnqzaOroG2OtBaSfVJbEw,KAZKA,46,366105,1,ukrainian pop
+28,5r2JG9bxzdaGLiu4cq9X9t,Estas Tonne,50,363623,0,
+29,0Aj4ZvDgwd9DSs7E2nrox0,SKOFKA,49,353041,1,rapping
+30,4IJcztNtY5L7G3qK4yu1qt,The Hardkiss,43,350948,4,alternative rock | pop rock | rock | electronic rock
+31,5HLfYFRFHhhDAswKM6rFeS,DZIDZIO,43,347137,5,rock music | synth-pop | dance-pop | pop music | folk music
+32,29TpNOsTNYbLb6Xa10H0PR,Miss Monique,58,316959,6,melodic techno | progressive house | trance | electronic | melodic house | melodic trance
+33,5lLVx3mMyUvZ9QKzM09CZa,Khrystyna Soloviy,49,309358,4,pop | folk | indie pop | traditional folk music
+34,1VZ1TofaV3kj90QJSdg6NG,Ivan Dorn,53,305562,11,dance | pop | dance-pop | electropop | hip-hop | funk | house music | neo soul | pop music | disco | jazz
+35,6l5IEx62Nsc2k1QyfaWvEz,Wellboy,49,288850,1,pop music
+36,5BwbVAdT6rFF2vGVE8su2y,Klavdia Petrivna,56,287304,2,dance-pop | pop
+37,44T03OWDUjwDgg4IYgFCWi,MARUV,43,282215,6,club | dance-pop | pop | electronica | pop music | electronic dance music
+38,4bIZE5XbGFjR4rT2VQPIHy,Druha Rika,38,271684,1,alternative rock
+39,3DUi7MrtGNXwgYKAG3mBCh,KOLA,50,269327,3,alternative pop | dance-pop | pop
+40,5fMNki1cAszN37EYRTVdOc,Odyn v Kanoe,44,264295,2,indie rock | experimental rock
+41,2E701AAAlg7LthbISEZv0N,Rory in early 20s,56,259880,1,breakcore
+42,0snouHYzOWSgxRBYMQsa3H,Hensonn,59,250469,1,phonk house
+43,2ic3GGGmkixOZP4qnakSA8,alyona alyona,51,240325,3,hip hop | trap | hip-hop
+44,5bprYsTLa9fbJByKTIu5OM,Сметана band,43,231548,6,alternative metal | alternative rock | comedy rock | pop punk | punk rock | rock
+45,0oHyOQzDKjW5JVf347hue4,YARMAK,49,230991,0,
+46,6jc6H0uwSfRE3Tnd4628cL,БЕЗ ОБМЕЖЕНЬ,44,228569,0,
+47,4Xpfcr6PHXIPeoCBlXNwtC,Phonk Killer,59,226663,0,
+48,6N2neiZftq16Phw99zxLDS,MamaRika,47,221658,3,pop music | alternative hip-hop | jazz
+49,2Reqc0B9PCsI6t78c9k11o,Zhadan i Sobaky,47,221417,1,ska
+50,7i68fmsIERvgavI8Q1H09h,Minecraft,62,217372,0,
+51,4jvSWWCldt8S60klczrNev,MOZGI,39,217182,0,
+52,260kWe4y9lg7YFDsZBgsLv,zhanulka,55,216388,0,
+53,5YgAXaiDXfn1JotXCdJg8W,100лиця,47,214852,0,
+54,4kvCU3MzggM2piZCqvxj0x,Go_A,50,212035,11,folktronica | dance | edm | electro house | electronica | electronic | folk | melodic house | melodic techno | pop | psytrance
+55,54HaZmktN1cmdL8Ygdrmzz,RXDXVIL,61,197766,0,
+56,0I6oCyQQ1Q50q97y9B9gAx,Korolova,57,194596,3,melodic techno | progressive house | techno
+57,3zzOs4npAwsNSmwFYDzdHx,Carpetman,58,189756,0,
+58,5hQYZqZaPcRceL82mFZTO5,DakhaBrakha,42,187956,5,experimental | folk | white voice | world fusion | world music
+59,7n5zpKbOmeWWmXA1mqDc3q,VIA Gra,49,184191,4,pop | dance-pop | eurodance | europop
+60,3QN85cB7Cehb4ZLjpRW2Jt,Vera Brezhneva,46,181949,2,pop | pop music
+61,1BtGSVQey2HyYbFiw8O1mz,SHUMEI,49,179986,0,
+62,5Tn926kZjrSFPWnig9XxCy,Flëur,46,175781,4,art rock | ethereal wave | baroque pop | dream pop
+63,0W3C8tSz8ERP2t37m6Ru6r,Tina Karol,48,174121,11,soul | contemporary r&b | dance-pop | pop | deep house | electropop | jazz | neo soul | pop soul | synth-pop | pop music
+64,3YkZxu7ClLCOqRJG7CxlK7,NK,44,168755,4,hip-hop | electropop | pop music | contemporary r&b
+65,2MVGuFg7kJgmXC2RkpJxz6,ONUKA,38,168494,7,electronic | experimental | folk | chillout | dance | new wave | experimental music
+66,7yNqUSyJGymfJQghNU0zcH,Грибы,47,156572,2,hip house | pop rap
+67,72unU2j2vnNWFiITlvx2nv,Këkht Aräkh,44,151780,3,atmospheric black metal | black metal | depressive black metal
+68,5q8tYmXoNXEJGIuafacuHa,Kozak System,41,150835,3,rock music | folk punk | folk rock
+69,776uRsooWrGiVZkVWtvfgO,Miss K8,48,148282,1,hardcore
+70,64XGTiElvPUfmJjyWJnW8C,Parfeniuk,54,148073,0,
+71,4sTO5nmBIlTF35aTnt6U7n,Luna,45,146303,11,pop | dance-pop | electropop | synth-pop | indie pop | hardstyle | melodic house | singer-songwriter | house music | trip hop | pop music
+72,5hpfP3fMcBFgQyTEpo19tl,Olya Polyakova,36,146053,1,pop music
+73,23lyMLxYNPS15hpVvFNptR,Stoned Jesus,36,138222,4,stoner metal | doom metal | psychedelic | stoner rock
+74,0PdkdCdzIY5XUTa7hE4S6S,ALEKSEEV,40,131158,7,pop | alternative rock | dance-pop | pop music | pop rock | indie pop | deep house
+75,6kLsCQ1gKvJmjmC8XbfqFE,VISXGE,59,120656,0,
+76,187fS4swOKe4m6p5G0ciwF,ZLATA OGNEVICH,43,118354,1,pop music
+77,1gSZGX47zZPhr8DYyR5bUC,Артур Бабич,20,114393,1,pop music
+78,4EXfia20rgVLyubQiYtOIC,Jamala,39,111977,9,jazz | soul | art pop | blues | electro | neo soul | pop | pop music | folk music
+79,2sOErXYVMC4jCWVvBPI19l,ТНМК,38,111014,8,electronic | folk | funk | rapcore | reggae | rock | hip-hop | rapping
+80,5qr3Q9yXnDkxF3RLs5ZPLn,kavabanga Depo kolibri,50,110598,0,
+81,1QljgLVnBEZge237LSpemA,Какая Разница,51,110299,0,
+82,7xD76cR2sg2mAH29zBGnks,glichery,59,108624,0,
+83,3ZqOY9WidLr2FzpfcbdFra,MILKOVSKYI,46,107917,0,
+84,1ppxFH3BBfEBFTAo4sj7KJ,Pianoboy,35,105577,3,rock music | indie rock | pop rock
+85,4AupETQEHkWQL9H3O6f9h8,СТРУКТУРА ЩАСТЯ,47,105226,4,electronic | indie pop | hyperpop | pop punk
+86,7uH6CJjqK71HlHW4WHNAJg,Verka Serduchka,50,104011,6,dance-pop | folk-pop | folk rock | pop rock | comedy music | disco
+87,4yAxWAp7yFeQJu9la6eaCg,SKYLERR,46,101920,0,
+88,3ByuhMmJyglDCLFcBiZ30g,Nensi,44,101422,4,pop | chanson | pop music | pop rock
+89,21bKsZrHsq3UcdHgeaKH2l,Quest Pistols,47,99341,0,
+90,3NOlXM7t15vx8M9hwmQc9L,Clonnex,46,97989,0,
+91,6mQd5HeHhMBZK8u2bTCduH,Vivienne Mort,39,96803,8,alternative rock | experimental | folk | indie rock | instrumental | rock | folk music | baroque pop
+92,4q5mj9YpaYesKvHzN8XYve,Drudkh,39,95687,7,black metal | atmospheric black metal | folk | metal | pagan black metal | contemporary folk | folk metal
+93,6yxKWJK7XtaOMK2j9FXqSC,SCXR SOUL,58,94932,0,
+94,1qqW4QBTgFMH2Vpzwboo8z,Schmalgauzen,47,94915,0,
+95,763SuGjtCI9H4bCNOPFyrp,DAKOOKA,52,94345,6,indie pop | pop | drum and bass | trip hop | pop music | electronic music
+96,1RzwDDPsg9uiMt7qFo1OdU,Tartak,41,93317,7,alternative rock | nu metal | rapcore | pop-punk | funk rock | rap metal | rap rock
+97,5ERw1G2b8kceV2YuK2MPSe,I Hate Myself Because,43,87460,0,
+98,6CGtZxtbtpIutU9L4kdQsN,TamerlanAlena,43,86884,0,
+99,4udXDlf1VbsKEaII28KQLt,Shanti People,45,83998,6,edm | electronic | mantra | psytrance | trance | trip hop
+100,0Y7o1ue5AkKssSk9d9ZJzv,Motor'Rolla,40,82010,0,
+101,1ae0XWFchgXeHTFNVDnBCH,TIK,38,81674,2,pop | rock
+102,6klooWKc13AOY1BVfE0Tm6,Juicy M,35,78353,0,
+103,0eFAXtLIVxGHPJgUS8gI2E,Volodymyr Dantes,40,76462,2,pop-punk | power pop
+104,0e0x0UVnYtJkqMOmpYdAWW,Lama,32,75364,2,pop rock | rock
+105,2xEuSZSodyOIuUAxBM3I5I,Svyatoslav Vakarchuk,40,73362,7,rock | alternative rock | rock music | indie rock | folk rock | art rock | jazz
+106,5qgeG4MsrfCsA6ETMyqprD,Vopli Vidopliassova,34,73004,4,hardcore punk | rock music | folk punk | folk rock
+107,40Teyg4qSzR04DzHpPP0o6,4WHEEL,41,72405,0,
+108,3CEZrAeabrLAbYzGTvw52e,Sershen&Zaritskaya,40,71981,1,metal
+109,68MDO1qEjlimdYonMiWEZt,TAYANNA,33,71953,3,folk rock | soft rock | electronic music
+110,2sdWfIbu9rLQ0p7MULuhxC,хейтспіч,44,71872,0,
+111,0jWniZlqlLCZY3xSPwPXz5,TVORCHI,43,71062,3,disco | indie pop | electronic music
+112,6B7diwe5KfP2oNHLUF0hzv,SKAI,38,69703,3,alternative rock | pop rock | rock
+113,3xT2YG5knwqo4duPeQ6x9S,Michelle Andrade,37,68757,1,pop music
+114,3H9tbqoneuzYDgg2CAcUuy,O.Torvald,34,67081,5,rock | rock music | alternative metal | pop rock | pop-punk
+115,2cWAkrZPYPs9JSA6KCdnva,Open Kids,35,66493,1,pop music
+116,431b0apCCvR7GFtpzqaBAO,Тінь Сонця,32,65259,2,folk metal | symphonic metal
+117,75FLSLJt2boQ6T2bEvgh1K,NuAngels,39,64861,1,pop music
+118,0IpKWttPlwhd7Cevxsh1Bz,1914,34,64735,3,black metal | doom metal | death metal
+119,1t6OTC1dbNIqb1jOUnfVQf,Марія Чайковська,47,64208,0,
+120,2T1bAXQppVRoSNm63zcvzI,044 ROSE,27,63630,1,hip hop
+121,2sADpsTiKjzV9DRVDMXAeN,ARCHEZ,49,62543,0,
+122,7h7gRSNxa7zUwNqkP7rfjL,Sofia Rotaru,38,62482,9,pop | estrada | rock | rock music | folk-pop | pop music | folk music | disco | chalga
+123,5SFA8vO07EK8SGJVdr9mX6,LAUD,32,62404,1,contemporary r&b
+124,3MoZ4E89fo2vGdf2IKfRCj,Карна,36,62354,4,folk metal | alternative rock | folk rock | nu metal
+125,3PI6jFJpFKYyrHmTw0yxo5,DOVI,45,60121,1,pop music
+126,3nLZDVpDU6RrQ9k98yHTKh,KIIXSHI,53,59760,0,
+127,4TgfvyEmBASJc82lfcHZjh,Олена Тополя,36,56896,4,chanson | pop music | folk music | contemporary r&b
+128,7E7V95LId9MPJ6anIK1qrM,Ignea,38,56601,5,symphonic metal | progressive metal | folk metal | melodic death metal | metal
+129,4sgZ0Kad8DGhIP422wLArV,Somali Yacht Club,31,56581,7,stoner rock | psychedelic rock | post-metal | dub | psychedelic | rock | shoegaze
+130,1EnZjgGD81emhSdq6adEKt,GRAVECHILL,49,55769,0,
+131,5XPjmh7BsTQfSfp9wqSoJQ,Golubenko,43,55729,0,
+132,4yKd2ditzVgjUGOTCXhYy3,Marika Rossa,24,55118,0,
+133,09QRMWYyLUALbOUjP5rhUP,Epolets,41,52241,1,rock
+134,2lmGNYpNMqJr2vF972qn68,Оля Цибульська,32,52151,1,pop
+135,7Bz25xQt9VwEWNRtRC8EQd,Zwyntar,40,51936,0,
+136,61D6KlxqzZEAWfD2CGc6Qp,White Ward,31,51491,6,black metal | atmospheric black metal | metal | post-metal | blackgaze | depressive black metal
+137,5msO3VLWhKFDqmpBlGIfy7,Ірина Федишин,30,50657,3,folk-pop | pop music | folk music
+138,2xhJPYkf5fLYow68Vc4Ejb,Наталія Могилевська,37,50439,4,pop | estrada | pop music | jazz
+139,4NKiKE60GYOcPCe02G9Ke4,Watsebha,54,49770,0,
+140,5rRyGasapvQWgfTijFs2mq,Sable,44,49641,0,
+141,2rC7t19zOtFIcJvmi6lH1i,Alina Pash,38,49438,2,dance | pop
+142,0XZkeCAlpiO5qcIlAJzZaA,Omnia,48,47849,2,edm | trance
+143,2APh66XEiqOiDt3bKhBWmn,NONTHENSE,56,47785,0,
+144,3mRaoamjAyrixUbbej4KFu,BALKON,32,46720,0,
+145,7Lkrx8ZHssF4eRu7lSHJxJ,АрХангел,42,46616,0,
+146,5rZcCYFGSeRDMOQcP7S5vn,ETOLUBOV,40,46471,2,pop music | indie pop
+147,62JQ43L2DbFstnSNthNPIA,Fiolet,38,46359,2,pop rock | pop music
+148,2Um5y6fRSZz9cttLtet2xS,Potap & Nastya,26,45728,0,
+149,4nym9MDEPnWmPfuWwsyKeL,MELOVIN,42,45570,1,synth-pop
+150,4RQE1qddtKPJzcQZ8RpSiG,Mistmorn,33,45180,0,
+151,3MtohoQqvZFtmRTwzp0xSH,dity inzheneriv,42,45110,0,
+152,3NSPUQNQB8sZ4dUdHSGa0Z,Krobak,46,44623,1,post-rock
+153,4rOBmdIdNqYrYSRea6iYrh,Sad Novelist,39,43399,0,
+154,2fDpKB1rWi5aoflXC4Yvve,Мята,27,42481,1,pop music
+155,3B2zav2zeToujHfMTa7ZB0,Make Me Famous,26,42447,1,metalcore
+156,2vSV4052CmG3RE9mLFXIrR,Lowx,51,42006,0,
+157,09trukw4HlMz8i6TAn5Xpu,ENLEO,38,41858,3,rock music | pop music | pop rock
+158,3S2ZPs0ccEwknZLPQDbGSw,Lely45,44,41649,4,alternative pop | indie pop | indie rock | pop rock
+159,6a0o2otpPIVqPpeuGGOTiS,"Убей меня, Эйс!",34,40531,1,post-punk
+160,4CDqcsxDc670sXyEMhVt94,jockii druce,39,40443,0,
+161,4IGHF22vbC33ColRBUHIXd,Tember Blanche,42,39915,3,indie pop | indie folk | indie rock
+162,4w8RbPbs4n3ceag62qvMl2,PROBASS ∆ HARDI,34,39818,0,
+163,7jprx8lPHYsj3CP4J8MyhU,Tipsi Tip,38,39705,2,hip-hop | alternative hip-hop
+164,7MFvm8pwjLdmVBZddGNiQH,VovaZiLvova,37,38903,1,hip hop
+165,6Wis5wVztZEytwCmF1OX2k,Blade and Bath,44,37634,1,depressive black metal
+166,3TRGNgtC8KdP5XOWrwzpxO,DEMCHUK,36,37433,1,pop music
+167,23z16jDNwdZLV9fvE7KliP,LATEXFAUNA,39,37134,0,
+168,6uPnr3XdPsToaX6kKfptwd,KAZAKY,30,36295,1,synth-pop
+169,0lxgtTr0rNyTf3j6smPBp2,Alex Luna,51,36266,0,
+170,4s2I9QhWJUGTIhX6shOzsN,Goryachiy Shokolad,29,35538,3,dance-pop | contemporary r&b | electronic music
+171,1Bt4owwtQWGz1D0PKLFVi1,Потап и Настя,48,35419,0,
+172,0zazzKWsThTBwSOVbwBNZY,Kristonko,28,35004,0,
+173,4lkuCrbRHsGwfVR916oqsM,The Unsleeping,39,34785,0,
+174,15Zjsds7yeW4RPsT2sN7S9,Олександр Пономарьов,32,33295,2,pop | pop music
+175,74sycYE6hlYuoelM902cE0,Dakh Daughters,27,32765,3,dark cabaret | cabaret | folk music
+176,4d3xJkRPmqX0jfvI3pgeXh,Степан Гіга,42,32233,1,pop
+177,6fNkvAT7XRYuIynD5RTSLf,Kalush Orchestra,48,31898,2,folkhop | pop
+178,1xhTkIWAZxPeZpJWbjClqL,BAH.ROMA,43,31530,1,pop rock
+179,2P4sIQzRSbTjwWLApeXamY,Luke Muzzic,60,31311,0,
+180,5nkB6GEbHINTSqmi5XMSoa,Ruslana,37,31196,5,dance | pop | folk-pop | world music | pop music
+181,19JYV5zLhGkyqClNjdSfdb,Adam,50,30269,3,contemporary r&b | indie pop | neo soul
+182,3kM7MT7h1sQm1PMiCxkkSX,паліндром,38,30212,1,hip hop
+183,1YHTEJ3H4Qop7qxN5hZ5jK,KHAYAT,37,30146,0,
+184,3AVDMWWNOYjcp2mtGLdM9C,Lieless,56,29699,0,
+185,4aXja3fAUHCtIr2H4geJzD,Oleg Kenzov,37,29293,2,hip-hop | pop music
+186,3cjxUpsyr916tEX0DBBSGH,Lesfm,51,28243,0,
+187,62V9PGJyCd8DyWyXSLzdpC,Мертвий півень,34,28149,2,rock | rock music
+188,1ewZuAmm3Em0KlM0pIBwVe,Nikow,48,28083,8,alternative pop | alternative r&b | contemporary r&b | hip hop | pop rap | hip-hop | alternative music | pop music
+189,0vX16aPLB5IGeyzFDHBm6T,Sx1nxwy,53,27654,0,
+190,3GvCDEg7s8LxI3FNS1CWRK,Крихітка,29,27631,6,alternative rock | indie pop | indie rock | pop rock | rock | trip hop
+191,6tj6mp6fHJW5q7EfUXBXk2,TARABAROVA,31,27561,0,
+192,2IeDAlsxWzXuwU5i0kbE28,Лінія Маннергейма,32,27363,1,rock music
+193,18XhbB07IBOH5ZNPn97tf0,Quest Pistols,38,27327,0,
+194,7aqBH1ZjIXLzwkMk4QraRW,Rohata Zhaba,39,27277,0,
+195,4Ge7e4OovxABUtAAhLhk8n,Xenia (UA),24,27265,4,hard house | hardcore techno | industrial techno | techno bass
+196,0fB3vIwNC9q3MCIBugQ5o9,Patsyki Z Franeka,34,26902,4,hip-hop | folk-pop | folktronica | dance-pop
+197,4A2YFhVf1CosFA443ibQhH,corn wave,37,26417,2,post-punk | punk
+198,5JHw3zW4kgwIZlh33geR1K,Sagan,37,26393,2,electronic | house
+199,0UCa56b7hiX05ZWC5BH2zo,Nikita,20,26316,2,pop | pop music
+200,1YgQMGLeH8C8Y6552fZ3Lm,Маша Кондратенко,47,26004,1,pop
+201,2C62QiJ3Rme5no5evMD1hH,The Cancel,46,25764,9,hip hop | downtempo | electronic | jazz | jungle | lounge | soul | trip hop | experimental hip-hop
+202,5wnPg3gAN19gmRi0sIyqEx,Iryna Bilyk,39,25746,4,dance-pop | pop | synth-pop | pop music
+203,6EkxNdVClS3VI3zVWbDch9,Sasha Chemerov,41,25560,3,grunge | pop rock | rock
+204,3b1ptNUGXbqu28JMv7YDBV,Максим Бородін,46,25525,1,pop
+205,1MQrUVl8fu6oQqAe3wQ1ap,NORD DIVISION,39,25361,3,conscious hip hop | hip hop | political hip hop
+206,4DV5USGPXQCpIsTeC2Iu6B,KOZAK SIROMAHA,42,25021,1,alternative folk
+207,2jA3HhqCRImTV9hQF1qz1C,OTOY,40,24539,0,
+208,4MN9USFb1WCdfbOFk370T1,Був'є,28,24159,0,
+209,1V0To66zahDDDWxlecmkMv,Пирятин,30,24041,5,blues | country | folk | folk rock | rock
+210,38BTzy0ZnEd1Jvde8wJhDE,Улица Восток,40,23981,1,post-punk
+211,1xn58akm1S6uU3ZVbNNfSw,Vitaliy Kozlovskiy,26,23977,1,pop music
+212,5EV1hHwuQux71pYt2Cu1Tw,Grandma's Smuzi,32,23927,1,rock
+213,58UBmhZzNl22EI94dh9Gx0,OSTY,49,23841,0,
+214,72B99GBEFdbbEAfmKMdYrr,Undervud,29,23693,3,rock music | indie rock | russian rock
+215,37kh4W61I9Gm5R3hOFfIG9,NASTEISHA,56,23676,0,
+216,7b85knFTqgPmQmbUt77rYy,Yan Cook,28,23505,2,electronic | techno
+217,1PYz5uoK1NSdWERupvt8BR,Ziferblat,48,23341,1,alternative rock
+218,7o1vFulYnM0aDDFL3eH6tQ,Gaitana,30,22847,5,folk-pop | soul | funk | pop music | jazz
+219,03dgMbqosvNOQzxyfqALkq,D4C,44,22383,1,drift phonk
+220,08NLQUHt8ilEJsNBRuiz8d,The Вйо,29,22353,2,reggae | reggae-pop
+221,5qSxXLPylP3iQVCT3SVbjI,Sense8,19,22351,0,
+222,4dZlYmIgngIVcPl2qw8qbd,CHASHKAKEFIRA,54,22224,0,
+223,5ZCqsLsFST7VxWXjwAUkUV,NOAPOLOGY,30,22103,1,metal
+224,0dTjZaDfOStkPF0fiUOaCG,Quest Pistols Show,41,21927,0,
+225,23CY1YGP9uZ25s79rZXZI9,Гурт Made in Ukraine,28,21642,0,
+226,7BxvbZy8vMWGskAEh3uueA,Alex Yarmak,30,21360,0,
+227,7f71uxsHmte2UkACZzGKMl,Харцизи,37,21311,0,
+228,4mXtuH5JEtxW61gxSoUk21,Zambezi,40,20823,3,hip-hop | alternative hip-hop | ragga
+229,387gWxnXhGdDQFO7Ld3mLZ,анастимоза,42,20679,5,synth-pop | gothic pop | new wave | electropop | indie pop
+230,4iBLNOPS6bfWtsxPFmN29w,Xarakter,32,20551,0,
+231,2ce8oHn9K9U9aXOtTPxkZf,thekomakoma,30,20479,3,techno | electronic dance music | electronic music
+232,4zTPXx27j9bFvcnui3sRNI,Nikolai Kapustin,36,20186,3,classical | jazz | third stream
+233,63rdj5M62DqekNMdevuyw3,Panivalkova,17,20153,2,pop | indie pop
+234,76xgdHQ2mo9PHhClwMQGjE,Курган & Agregat,42,20112,1,hip-hop
+235,4j6ZTpxuwyGi9ZBa6Ckxuy,Скажи щось погане,34,19835,0,
+236,6Dy8gfZKwnrGI6G0V0aehZ,Sabl3,42,19592,0,
+237,3H0FByDMvCmet0IdroFRMA,Тарас Чубай,40,19347,1,rock
+238,33xlLiptsAIW56IqRxaQoV,Domiy,51,19030,4,alternative pop | indie pop | pop | singer-songwriter
+239,5pfzf2J3aOC77G3gGBEjBX,Мандри,28,18775,0,
+240,1Bmaz25pIQGUjunO4d1a9Z,KRUTЬ,37,18705,2,pop | soul
+241,3tgeIf8gtvjH6Hjr7FxgZ0,Віктор Павлік,35,18599,0,
+242,3Q7wNwNLJiQ8MDVbGoB69M,BaWN,41,18452,0,
+243,7LXu2nHjv2ad5hMIRttY2y,Цвях,33,18257,2,ska punk | funk rock
+244,3OTyLjDNzzo72TGG8GwiDk,Кажанна,39,18068,8,pop | alternative pop | dance-pop | pop rap | synth-pop | synthwave | trap | pop music
+245,3C25DyRTXI62MvfFYBMP7Y,MAYOROVA,34,17932,3,pop | pop music | indie pop
+246,70MEj6TnbVEjYdKgE8ZRGC,Схожа,31,17931,0,
+247,2U62L4rrr6CuZX6x6PIbs0,Voloshyn,39,17600,0,
+248,7ud4BSqYxbum6CEult1m1G,Sudno,40,17518,0,
+249,6xCMU1X2Zu8sO6kGnPpwD7,Vitaliy Tkachuk,15,17243,0,
+250,13NAXNT9stnvGPXbkj7d9u,FIЇNKA,42,17081,0,
+251,6pVNUAEbJhrYLreCpML96a,Потап,26,16926,0,
+252,0kDuIuxZhlgE9XYRy6NVSq,DRYM,34,16895,3,edm | electronic | trance
+253,5ZaA4lK0Z5LScbA7FCise2,Grebz,32,16784,2,hip house | pop rap
+254,6mcSNYbGthL93gHZEIdsw6,Space Of Variations,23,16326,5,metalcore | metal | post-hardcore | rock | rock music
+255,6vx5nhHgobaaaRSHM9ZN1R,Тоня Матвієнко,43,16160,0,
+256,7h0kop4Vg2UdQV77BLfFHY,Warma,41,16141,0,
+257,0VwCm41TLbckvzuvHuapBh,Гоня,36,16075,0,
+258,3eYHCFBRUK9hyTm6aG08LD,ДК Енергетик,44,16012,2,post-punk | rock music
+259,6W4aup6f745SyZe2vShUnZ,The Best Pessimist,30,15997,4,post-rock | ambient | idm | instrumental
+260,6hdOzSe3EIQzPGqKtRX6q9,Лівінстон,31,15882,0,
+261,1xTFT2RmbMoHyKwfGb0rUI,Zymosis,28,15641,4,ambient | electronic | psybient | psytrance
+262,1bauOA5U5M3RwH2euX3Eq6,Valentin Silvestrov,53,15630,4,classical | piano music | contemporary classical music | symphony
+263,1OORbu3WFAyYlgoIZrzNw4,Agressor Bunx,28,15491,3,drum and bass | neurofunk | electronic
+264,1AbmsaKuOkDN5bVSunBoIY,Ницо Потворно,32,15367,0,
+265,2bkZ1uaI06UpTuDchPk8bE,Апатія,34,14772,0,
+266,6tWEWLQxHcea8qSHfbyWUV,badactress,36,14755,0,
+267,2fWLg15PYt7hPTQngwc6vn,Мері,31,14661,3,sentimental ballad | alternative rock | pop rock
+268,0Ro0mnP7zGLiDGlpZNcUaU,44neverluv,32,14481,0,
+269,6Z0JQx2gaHoT6fiBgTS9p3,NAZVA,39,14330,2,indie folk | art film
+270,4bI1b116KZGjJl5Dy7Lsjy,Sимптом,52,14064,0,
+271,2q4QQApDOk5PUdFGWfHmJR,Max Freegrant,35,14044,1,trance
+272,7igN8kqLCyyGn6QoVmB6CO,DaniSogen,46,13821,8,chillwave | downtempo | instrumental | lo-fi | boom bap | hip hop | instrumental hip hop | lo-fi hip hop
+273,073AaGdfoT7IzCpOgmKkql,Photographer,38,13464,0,
+274,7tKfttZq7dMkO1UHqPfp4y,Мія Рамарі,40,13385,0,
+275,1vjVjrMopGFYfuvczWXXM4,Pencil Legs,40,13251,0,
+276,1DH5gB0AVs87Vg3webgJAV,SARCOMA HORROR,40,13150,0,
+277,786wkSz1XtFBydYGbiJ0tt,Падаем,36,12986,0,
+278,3NriITovw5vUZcywhWZ2FB,renie cares,35,12902,2,dream pop | indie rock
+279,1gg8DiQzv8QV2Ej1lWGIQV,Alena Omargalieva,46,12849,4,dance-pop | pop | r&b | swing
+280,2N0mbAIb33TV4rvt4TOXe4,ROXOLANA,37,12713,0,
+281,3XDX6PbRtAzovlF2DnoT5F,iilliaa,49,12696,0,
+282,0WBxktj7eb89sByiSeFelF,MOLODI,44,12422,0,
+283,1Bwy7oV8LElFsgBr2QmI34,Karfagen,33,12375,3,symphonic prog | progressive rock | symphonic rock
+284,72WPri6uCSfr6l9WdgZ2D6,Пиріг і Батіг,35,12350,0,
+285,01aKzpR7phgsyOpq4ndvB7,Labyrinthus Stellarum,33,12294,2,atmospheric black metal | black metal
+286,6qUIEcT6FzexFtuv7riOXs,Сусіди Стерплять,41,12288,0,
+287,4VnECM6avO6XogtNebPh0M,Марний,32,12215,1,rock music
+288,5N4JPCILHmKjyrhr97DOpG,Olexandr Ignatov,45,12086,0,
+289,5WS072r9erpsWfh15GulpM,PVNCH,31,12017,0,
+290,6RBwMAGd1Ep3EITgXeqRxk,Alexey Omelchuk,41,11987,0,
+291,0CQb2TobJEI0LmUopqks5N,Anderholm,38,11913,2,house | progressive house
+292,4RnM2qExKVcy2IMQBa3a52,svlient,50,11835,0,
+293,5YBtvuzpXoIj041GzSIeHk,GROSU,33,11797,4,synth-pop | estrada | pop music | power pop
+294,7pBsLYrKwaLsDIezadNyQ3,Tricky Nicki,32,11600,2,hip hop | trap
+295,2FbcO51yLIYdfqIQXocwVg,Drevo,38,11582,0,
+296,4R5wiVl9fXPuS71ws235Ch,Disappeared Completely,36,11561,2,indie pop | indie rock
+297,5RRa1AAPROhlvdJHweQdWI,Шугар,44,11387,1,pop
+298,7N01QxNI9inYVGY6kTVUwt,Tery,31,11373,0,
+299,393Q8JdQXQXqnIW8hhRkiT,Yuri Petrovski,42,11361,0,
+300,1CqrtuYsF9FgMfSeWM4uB1,Burned Time Machine,31,10765,6,alternative metal | alternative rock | metal | metalcore | post-hardcore | rock
+301,24J42cd49Cw8B3m1V7iV4D,QsensX,34,10306,0,
+302,0Rd1HuRqe1kxAXV2RjpOZ2,Игорь Кибирев,34,10292,0,
+303,7ifsjGOD2trth519JuzcuW,Плач Єремії,33,9897,3,sentimental ballad | folk rock | blues rock
+304,3wE8Y6YQXzNY2m1PTunW73,North Posse,45,9589,3,hip hop | memphis rap | phonk
+305,7JThbRHgQpaRM87SKqPqoB,BRYKULETS,41,9286,0,
+306,3jiFQ3NPFm9VvzDragD4av,takizava,33,9166,0,
+307,0uiVxrM68v5NoVFPQshjtm,Sopik,33,9139,4,acid techno | hard techno | hardcore techno | techno
+308,6dCIsrM4buxz5VFqfrktF5,5 vymir,34,9027,0,
+309,7vUQFioWvCavqy0WKpo1yD,Після Дощу,32,8731,0,
+310,0LK67TfgE1O9GrBXJ9KLUe,Edvard Kravchuk,50,8587,0,
+311,6yvtjGJV6Q5XayHVYb3Q1N,Міша Правильний,36,8582,0,
+312,61v6YcV4juu3cN4xzVji03,Do Sliz,37,8483,0,
+313,1oP9GamuyWaSSh4w2NsAtR,ODYSSAY,34,8452,0,
+314,63xSLyOmEqo6NZUsjFDyZ1,Гурт Експрес,31,8390,0,
+315,6lBN3Tzt61u8i9AJoAhKzF,Mykola Dmytrovych Leontovych,33,8260,0,
+316,1JK4hfx5B8oTtjsfYgaOeD,The Curly,31,8183,0,
+317,37oPFegoFXsfDNMdVOASlT,Unusual Cosmic Process,38,8141,1,ambient music
+318,7fT4gOIpKd0HOOGu8MSmWz,ba.latskii,33,8008,0,
+319,2mI6A1by7u32RZH8Kf61Kw,KLIM,44,7819,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+320,3TU2ypJAzSbPvuyH54Y8Xu,HRXSTAL,33,7675,0,
+321,0yqwhapWYzRkT5u7fcI5Ai,Ukraine National Symphony Orchestra,33,7576,0,
+322,3udoTlgIpeC1VAFeR8BcPK,Lestmor,52,7435,0,
+323,2EuvNknH6K6WfgKUPMmfzB,paashee,41,7365,0,
+324,6fBUVJW6cDrYluXjnnRdY4,OKS,41,7287,1,pop
+325,73VoAnPGod8PX4FTfoZ8Yl,DJ Sacred,31,7281,0,
+326,03wVieMf0FnJdDsHNVArlC,Earmake,33,7256,5,electronic | psychedelic | spacesynth | synthwave | vaporwave
+327,6ghVa94kvVtSsFOeYX9PP9,Electrobirds,34,7195,0,
+328,3WVsLkPEfusLnC8g3BAKay,KOSMOPOLIS,31,7028,1,rock
+329,7sMOGsm8T0YZ230abl9TcP,Nōpi,31,6885,6,deep house | house | melodic house | melodic techno | organic house | progressive house
+330,1XaPi3wwjPdMMsSw58bgCO,Morphom,33,6799,1,electronic
+331,7Im3RJDHc4svDzWNlSvoAO,Natalie Gioia,41,6789,1,electronic dance music
+332,4t9utcHzJznAOIInsK0SQg,Гурт Дно,31,6709,0,
+333,6fmbuS3uHI2jXDmTl9d64K,Jean Vayat,31,6695,0,
+334,0efc3nE6FItdogB7HGWlst,Julia Sanina,34,6294,1,alternative rock
+335,7hYVnkmEfs0BP27MvYAFEw,Endless Melancholy,37,6168,2,ambient | modern classical
+336,3WiuFgUjR1rCHpK4aucC7G,Mirami,38,6090,1,girl group
+337,7HKB2dr6EceAJM8xRlXYlK,Diana Miro,43,5683,1,trance
+338,7jlffRmz59gtUtNL7LgJSq,typeled,32,5485,1,emo
+339,4jUJBAkaX0Foc8fjhuyfpa,Tatiana Shmayluk,42,5448,0,
+340,0Fnwu2Efik3XglLCqUXJVo,Victoria Niro,36,5350,0,
+341,6rHWskJ6ifvI2GNvX1rjui,KLER,36,5014,0,
+342,51XJSRmRUa7EifeJld9Wn9,Elysees,45,4705,0,
+343,0ZAI9fuyUJleGCW5DpU6Vb,Frainbreeze,34,4668,14,trance | bassline | dance | edm | electronic | electronica | future bass | house | melodic house | melodic techno | pop | progressive trance | trap | uk garage
+344,5kgAnLGI2biBHvY7hDsF7P,Alena Cherny,48,4536,0,
+345,1zJK2aIQTlvLYcq7qrtUc3,Evgeny Khmara,40,4485,0,
+346,44APJiQpJhK4CWuLC9gGrx,Cubicore,37,4295,0,
+347,5AaUshgAKn6kxBdJM7Ul7n,Іван Попович,36,4272,2,folk | pop
+348,7cXNkazJJXqLeX9bEuTIXm,Alexei Surovykh,45,4161,0,
+349,3U6JSfkIevHN1HIx03CjVd,UDM,33,3887,0,
+350,3sK7oC6bYOLy0QZouKW7rJ,Владимир Песня,40,3879,0,
+351,6XiC61alnuiMUVER6692Y1,BITZ,31,3682,1,hip hop
+352,0v0X8EUY8KmXXumeZet5mJ,Clavier,37,3661,0,
+353,01nevKNRkYwwRvEkA2LUQi,Marina Baranova,34,3446,0,
+354,1hJ0m6yl0BGzqsjIvvSxcj,Said Energizer,31,3437,5,afro house | deep house | deep techno | melodic techno | organic house
+355,5aT55rNZ3OB3zuQ8i2XKX0,Околиця,34,3426,0,
+356,20USeJ3zyr7lnuWJMJqGUD,Archaellum,31,3130,0,
+357,6PnFs3tKw82t1j8q5bxrzK,туди-сюди і смерть,32,3092,0,
+358,7aKPljkfMF8UF2r7m28tuT,ANTICXLTXRE,31,2938,0,
+359,2wWyy4LUiILXOvvCF0RSQk,BƱBBLE,48,2853,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+360,5PQIdH1jeF2EvLoTENF0qU,Alex Boychuk,37,2835,3,chillwave | dreamwave | synthwave
+361,5Hw9w9OsYqdFSbTXdCgMo6,Maxim Rysanov,31,2831,1,classical
+362,3gTBRX9UKucqgXG0sdzQpM,B-Lion,35,2781,0,
+363,5PchdBWAnESzmi6rBbxq4M,Третя Штурмова,32,2743,0,
+364,7nuTE2JJ5QWM9xetDdg4Cz,YAROMIYA,36,2711,1,pop music
+365,56m7L0fmmJXctpLrG0GEFc,Igor Markevitch,31,2665,2,classical | classical music
+366,3RoPCko9qLmfQiDg8mHaZn,Smuff Tha Quiz,36,2549,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+367,2a34noMhBNoTjXAWD5aJeF,Monokate,35,2518,0,
+368,6xVfsVrltoRr7tm4Gq9oev,МУЛЬТИТРЕК,40,2289,0,
+369,3jKI2rCmeJNIwW4duG0sQJ,Dj Quba,31,2116,0,
+370,1HCdWr0KNt2DJXCvoTVrWK,Oleg Kirilkov,35,2101,0,
+371,0pwlotVpchkMNPglJS6EOv,Nikita,34,2092,1,pop
+372,0oVP9Y27T1FzdXSpmWqOE2,Vlad Darwin,31,1469,0,
+373,4B6QXgWoD3HHhUeXwPWYbu,Boosin,38,1255,0,
+374,3QEjJCefGJTVNDg3fKswlx,supwel,39,1045,0,
+375,5r3KBbCjpkNxIQ37XnzThR,Sasha Norova,41,949,2,neo soul | pop
+376,4XVDSQtpwsFt4UdTIcBW11,Howtodie,35,888,6,boom bap | instrumental | lo-fi hip hop | instrumental hip hop | lo-fi | lofi hip-hop
+377,0Q1ZpNiiMqVSKWCF3VcoGH,Ukrainian State Symphony Orchestra,39,878,0,
+378,3tqnuNx8iINNIrDx94I71a,Kuaskio,32,823,4,alternative hip hop | alternative pop | indie pop | post-punk
+379,20whPMCABrPbpDinC991ZW,LVNA,41,797,0,
+380,77b02Ay3rVJeJq4YeO4Ps9,Olepash,38,590,0,
+381,1Q3YEzih7Pe8D7NekTkxWQ,DJ LYVIXRA,57,585,0,
+382,4R3RDYAysOS0Joet8zTxc7,Kirill Karabits,34,549,1,classical music
+383,6W817ZKFLn9Mu3vY56FkpH,The Вуса,33,542,0,

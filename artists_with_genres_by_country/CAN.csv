@@ -1,0 +1,2047 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,1Xyo4u8uXC1ZmMpatF05PJ,The Weeknd,97,102484717,15,r&b | alternative r&b | contemporary r&b | dance-pop | synth-pop | pop | hip hop | dance | dubstep | electronic | electropop | funk brasileiro | hypnagogic pop | soul | pop music
+2,3TVXtAsR1Inumwj472S9r4,Drake,98,97342434,12,hip hop | r&b | pop rap | contemporary r&b | alternative r&b | pop | trap | hardcore hip hop | latin | southern hip hop | hip-hop | pop music
+3,1uNFoZAHBGtllmzznpCI3s,Justin Bieber,91,81570336,13,pop | teen pop | dance-pop | contemporary country | r&b | tropical house | contemporary r&b | gospel | hip hop | pop rap | reggaeton | pop music | electronic dance music
+4,7n2wHs1TKAczGzO7Dd2rGr,Shawn Mendes,83,44635511,8,pop | folk pop | pop rock | pop soul | teen pop | piano rock | folk-pop | pop music
+5,2wUjUUtkb5lvLKcGKsKqsR,Alessia Cara,75,12082092,9,pop | r&b | alternative r&b | contemporary r&b | soul | pop rock | pop soul | pop music | indie pop
+6,0p4nmQO2msCgU4IF37Wi3j,Avril Lavigne,78,11632962,11,pop punk | alternative rock | pop rock | post-grunge | pop | teen pop | acoustic rock | alternative pop | rock | soft rock | pop-punk
+7,4S9EykWXhStSc15wEx8QFK,Céline Dion,77,9651899,11,pop | soft rock | contemporary r&b | pop soul | chanson | rock music | dance-pop | pop music | adult contemporary music | pop rock | electronic dance music
+8,20wkVLutqVOYrc0kxFs7rA,Daniel Caesar,86,8809992,5,contemporary r&b | r&b | alternative r&b | soul | neo soul
+9,2HPaUgqeutzr3jx5a9WyDV,PARTYNEXTDOOR,88,8735087,8,contemporary r&b | alternative r&b | r&b | trap soul | hip hop | soul | hip-hop | dancehall
+10,2jku7tDXc6XoB6MO2hFuqg,Tory Lanez,82,7577279,11,hip hop | r&b | alternative hip hop | contemporary r&b | dancehall | alternative r&b | synth-pop | trap | hip-hop | pop rap | pop music
+11,6deZN1bslXzeGvOLaLMOIF,Nickelback,80,7469814,9,hard rock | post-grunge | rock | pop rock | alternative rock | alternative metal | electropop | funk rock | grunge
+12,45dkTj5sMRSjrmBSBeiHym,Tate McRae,91,7289503,6,pop | dance-pop | contemporary r&b | pop rock | pop music | alternative pop
+13,3Sz7ZnJQBIHsXLUSo0OQtM,Mac DeMarco,81,7244746,13,indie rock | indie pop | jangle pop | experimental | folk pop | lo-fi | pop | post-punk | psychedelic pop | psychedelic rock | bedroom pop | neo-psychedelia | singer-songwriter music
+14,6LEG9Ld1aLImEFEVHdWNSB,AP Dhillon,76,7113354,4,hip-hop | trap music | pop music | contemporary r&b
+15,5r3wPya2PpeTTsXsGhQU8O,Shubh,77,6954977,6,bhangra | hip-hop | pop rap | trap music | pop music | contemporary r&b
+16,1GxkXlMwML1oSg5eLPiAz3,Michael Bublé,75,6764807,9,jazz | pop | big band | jazz pop | swing | easy listening | vocal jazz | big band music | traditional pop
+17,2xiIXseIJcq3nG7C8fHeBj,Three Days Grace,78,6752287,5,alternative rock | hard rock | post-grunge | rock | alternative metal
+18,6sFIWsNpZYqfjUpaCgueju,Carly Rae Jepsen,73,5068547,12,pop | electropop | synth-pop | folk | dance | dance-pop | disco | pop rock | chillwave | teen pop | folk-pop | pop music
+19,68rvMwPL0yMbYR5cv0pzCR,Elissa,60,4809278,7,pop | sentimental ballad | world music | music of lebanon | pop music | khaliji | arabic music
+20,0e86yPdC41PGRkLp2Q1Bph,Mother Mother,73,4367575,5,indie rock | rock | indie pop | pop | pop rock
+21,2jw70GZXlAI8QzWeY2bgRc,Nelly Furtado,78,4350774,16,pop | folk | singer-songwriter | alternative rock | dance | eurodance | indie rock | latin | soft rock | hip-hop | latin music | traditional folk music | pop music | folk music | rhythm and blues | contemporary r&b
+22,3Z02hBLubJxuFJfhacLSDc,Bryan Adams,77,4288003,14,rock | soft rock | pop rock | aor | hard rock | power pop | classic rock | heartland rock | new wave | alternative rock | rock music | roots rock | pop music | adult contemporary music
+23,0qT79UgT5tY4yudH9VfsdT,Sum 41,73,4157790,9,pop punk | punk rock | alternative rock | punk | rock | skate punk | alternative metal | melodic hardcore | pop-punk
+24,2WzaAvm2bBCf4pEhyuDgCY,Ruth B.,73,4121547,8,piano rock | pop | pop rock | singer-songwriter | soul | pop music | adult contemporary music | contemporary r&b
+25,2p4FqHnazRucYQHyDCdBrJ,Simple Plan,70,3785216,3,pop punk | alternative rock | pop-punk
+26,5l8VQNuIg0turYE1VtM9zV,Leonard Cohen,65,3575144,17,folk | contemporary folk | singer-songwriter | blues rock | rock | poetry | pop | rock music | spoken word | folk rock | world music | soft rock | sophisti-pop | pop music | folk music | pop rock | blues
+27,7rkW85dBwwrJtlHRDkJDAC,NAV,73,3540204,9,hip hop | trap | pop rap | alternative r&b | black metal | cloud rap | hip-hop | trap music | contemporary r&b
+28,5e4Dhzv426EvQe3aDb64jL,Shania Twain,73,3246126,14,country | country pop | pop | contemporary country | rock | country rock | dance-pop | pop rock | soft rock | rock music | dance music | pop music | folk music | country music
+29,6v8FB84lnmJs434UJf2Mrm,Neil Young,70,3174376,16,rock | folk rock | country rock | folk | classic rock | hard rock | contemporary folk | country | grunge | alternative rock | rock music | experimental rock | rockabilly | country music | southern rock | blues
+30,6ogn9necmbUdCppmNnGOdi,Alanis Morissette,70,3034178,14,alternative rock | post-grunge | pop rock | singer-songwriter | rock | pop | dance-pop | freestyle | new jack swing | rock music | experimental rock | pop music | progressive rock | electronica
+31,7K3zpFXBvPcvzhj7zlGJdO,Crystal Castles,72,3027650,16,electroclash | bitpop | witch house | electropunk | new rave | synth-pop | alternative dance | dance | edm | electronic | electronica | electropop | experimental | pop | experimental music | synth-punk
+32,2CIMQHirSU0MQqyYHq0eOx,deadmau5,68,2852405,27,progressive house | electronic | house | electro house | tech house | edm | idm | electro | electronica | melodic techno | bass house | breakbeat | club | dance | deep house | dubstep | melodic house | pop | techno | trance | complextro | drum and bass | future bass | orchestral | progressive trance | trap | electronic dance music
+33,053q0ukIDRgzwTr4vNSwab,Grimes,70,2538323,26,art pop | synth-pop | avant-garde | avant-garde pop | electronic | indietronica | dream pop | ethereal wave | experimental | indie rock | alternative rock | ambient | chillwave | contemporary r&b | dance | dark wave | electronica | electropop | idm | indie pop | leftfield | pop | witch house | experimental music | ambient music | electronic music
+34,2Hkut4rAAyrQxRdof7FVJq,Rush,67,2456003,13,progressive rock | rock | hard rock | pop rock | classic rock | progressive | heavy metal | progressive metal | progressive pop | alternative rock | aor | art rock | heavy metal music
+35,3kjuyTCjPG1WMFCiyc5IuB,Arcade Fire,65,2358639,10,indie rock | chamber pop | indie pop | alternative dance | alternative rock | synth-pop | baroque pop | post-punk revival | rock | art rock
+36,74eX4C98E4FCrAMl39qRsJ,Theory of a Deadman,64,2215501,6,hard rock | post-grunge | rock | alternative rock | grunge | metal
+37,3zmfs9cQwzJl575W1ZYXeT,Men I Trust,74,2152271,8,dream pop | indie pop | bedroom pop | neo-psychedelia | downtempo | pop | shoegaze | sophisti-pop
+38,4rTv3Ejc7hKMtmoBOK1B4T,Ali Gatie,67,2133973,5,contemporary r&b | hip hop soul | pop soul | r&b | pop music
+39,41X1TR6hrK8Q2ZCpp2EqCz,bbno$,79,2055341,22,hip hop | pop rap | trap | alternative hip hop | cloud rap | contemporary r&b | electronic | underground hip hop | bass house | bassline | dance | deep house | edm | future bass | grime | house | hyphy | organic house | pop | uk garage | hip-hop | electronic music
+40,0le01dl1WllSHhjEXRl4in,Tamia,64,1935956,11,contemporary r&b | neo soul | r&b | deep soul | hip hop soul | pop | pop soul | smooth soul | soul | hip-hop | rhythm and blues
+41,0dlDsD7y6ccmDm8tuWCU6F,Freddie Dredd,68,1911212,10,phonk | hip hop | trap | horrorcore | electronica | lo-fi | memphis rap | future bass | jazz | rock
+42,6DvlemMOlMH6VD9tB7BPRf,Tom MacDonald,65,1778943,6,hip hop | political hip hop | trap | hip-hop | alternative hip-hop | political hip-hop
+43,6qgnBH6iDM91ipVXv28OMu,KAYTRANADA,72,1680496,23,hip hop | house | alternative r&b | electronic | afro house | bass house | bassline | club | contemporary r&b | dance | deep house | electronica | experimental | funk | future bass | pop | r&b | trap | uk garage | hip-hop | house music | dance music | electronic music
+44,79AyR6ATpj2LTPxfb6FX50,Lauren Spencer Smith,69,1624171,2,pop | pop music
+45,5zixe6AbgXPqt4c1uSl94L,Connor Price,74,1617566,4,hip hop | pop | pop rap | trap
+46,25bvyjHJAszeSV3q0TmEhY,Jazzy B,58,1616532,1,bhangra
+47,2RJawMqX9ESxws2KMtHyP3,Deep Jandu,60,1591228,0,
+48,5hW4L92KnC6dX9t7tYM4Ve,Joni Mitchell,65,1579382,15,contemporary folk | folk | folk pop | jazz pop | singer-songwriter | pop | vocal jazz | jazz | rock | folk rock | world music | art rock | pop music | folk music | folk jazz
+49,00sCATpEvwH48ays7PlQFU,Jonita Gandhi,72,1556175,1,filmi
+50,3xYXYzm9H3RzyQgBrYwIcx,Colter Wall,70,1502826,5,country | country folk | outlaw country | western | folk music
+51,0DxeaLnv6SyYk2DOqkLO8c,MAGIC!,69,1498961,6,pop | pop rock | reggae | reggae rock | reggae fusion | ska
+52,2y246nnP9pQT0E6v3ZMMOO,Night Lovell,66,1470788,7,hip hop | cloud rap | trap | hip-hop | grime | trap music | phonk
+53,3KedxarmBCyFBevnqQHy3P,Jessie Reyez,69,1467783,3,contemporary r&b | r&b | swing
+54,6GfiCQDFYANz5wUkSmb3Dr,Thousand Foot Krutch,67,1439039,3,alternative rock | nu metal | christian rock
+55,6bmlMHgSheBauioMgKv2tn,Powfu,69,1410266,7,emo rap | hip hop | lo-fi hip hop | rock music | hip-hop | lo-fi music | power pop
+56,2vJvM1hPBYqDoGBje0kRMd,Jassa Dhillon,61,1342922,0,
+57,08yf5A2nS4XEeNvabDXqyg,Billy Talent,65,1308126,5,punk rock | alternative rock | pop punk | pop rock | post-hardcore
+58,7e1ICztHM2Sc4JNLxeMXYl,dvsn,56,1260974,3,alternative r&b | contemporary r&b | r&b
+59,7mDU6nMUJnOSY2Hkjz5oqM,Roy Woods,61,1195920,6,alternative r&b | contemporary r&b | r&b | trap soul | hip-hop | trap music
+60,4ZgQDCtRqZlhLswVS6MHN4,grandson,64,1190366,9,alternative rock | rap rock | indie rock | political hip hop | nu metal | trap music | alternative hip-hop | electronic dance music | political hip-hop
+61,4vpDg7Y7fU982Ds30zawDA,The Band,63,1182294,10,folk rock | country rock | rock | roots rock | pop rock | americana | rock music | blues rock | alternative country | country music
+62,1UdQqCUR7RwB9YYJONwbdM,Trapt,59,1167309,5,alternative metal | alternative rock | hard rock | nu metal | post-grunge
+63,3NR7hAacOhmcztWvD7vJfS,Sickick,66,1149440,1,contemporary r&b
+64,5z1VAFwT35EVvCp1XlZZuL,Diana Krall,63,1141389,5,jazz | vocal jazz | contemporary jazz | pop | smooth jazz
+65,6d8NscVVbeMVINZwJDOoN5,Crash Adams,57,1120910,1,pop
+66,0znpFLuaey34oJTE1jHSnT,Alexander Stewart,61,1103419,1,pop
+67,5q4AzEtCoYJyXjMMoEkSU5,Bachman-Turner Overdrive,59,1075184,7,rock | aor | boogie rock | classic rock | hard rock | rock music | blues rock
+68,2qNrJcE9LjzPdiXbrjkqFa,Music Travel Love,69,1074980,1,pop
+69,5X4LWwbUFNzPkEas04uU82,DVBBS,60,1068529,4,edm | electro house | big room house | electronic dance music
+70,0YMeriqrS3zgsX24nfY0F0,The Tragically Hip,62,1032749,13,rock | blues rock | folk rock | roots rock | alternative rock | alternative pop | hard rock | indie rock | pop | pop rock | psychedelic rock | rock music | canadian rock
+71,4HzKw8XcD0piJmDrrPRCYk,Majid Jordan,68,985424,3,alternative r&b | contemporary r&b | r&b
+72,23rleGXVOVVgTk3xgtmfE4,Gordon Lightfoot,62,976404,10,folk | country | singer-songwriter | contemporary folk | rock | rock music | folk rock | pop music | folk music | country music
+73,2CLVPk9FcywjClBcTvWPkT,Loverboy,56,954993,5,rock | hard rock | rock music | album-oriented rock | pop rock
+74,4NgNsOXSwIzXlUIJcpnNUp,Sarah McLachlan,63,922637,11,pop | rock | christmas music | folk pop | easy listening | rock music | piano rock | soft rock | pop music | adult contemporary music | pop rock
+75,6zO1dZ40fTZ5hY9NnnRJSk,yung kai,76,895274,2,bedroom pop | indie pop
+76,74gcBzlQza1bSfob90yRhR,City and Colour,57,890668,6,acoustic rock | alternative rock | folk | folk rock | indie folk | alternative country
+77,1rCIEwPp5OnXW0ornlSsRl,Metric,63,885160,5,indie rock | electronic | new wave | pop | soft rock
+78,6aX6KqXgEcARRHwvWxHcFW,Johnny Orlando,55,873447,3,bedroom pop | pop music | post-punk
+79,4O2YL4ygn6eTBC0w1hyWUM,Melanie Fiona,51,870262,4,r&b | hip-hop | neo soul | contemporary r&b
+80,4MzJMcHQBl9SIYSjwWn8QW,Spiritbox,71,863380,5,metalcore | progressive metal | djent | progressive metalcore | heavy metal music
+81,3HR1xtIsUefdFnkI1XHgeA,The Dead South,61,855455,7,bluegrass | americana | folk | folk rock | rock | bluegrass music | folk music
+82,6fC2AcsQtd9h4BWELbbire,Peach Pit,63,854199,4,indie pop | indie rock | jangle pop | surf rock
+83,7bPs6jf983f0bjRAt1yxDM,Patrick Watson,72,852472,5,chamber pop | indie rock | rock | rock music | pop rock
+84,65dGLGjkw3UbddUg2GKQoZ,BADBADNOTGOOD,64,836408,3,hip hop | instrumental hip hop | jazz
+85,7d7q5Y1p2QWS4QRAhTQR5E,Anne Murray,60,830767,7,country | pop | soft rock | country pop | pop music | adult contemporary music | country music
+86,0dEvJpkqhrcn64d3oI8v79,Barenaked Ladies,60,828104,13,alternative rock | acoustic rock | jangle pop | pop rock | power pop | comedy rock | geek rock | folk pop | folk rock | jazz pop | rock | rock music | acoustic music
+87,6jEiUoyyJNPHzSR0Nib6HX,Walk off the Earth,60,809865,4,indie pop | indie rock | ska | reggae rock
+88,5NhgsV7qPWHZqYEMKzbYvo,Faouzia,64,806899,9,pop | ballad | contemporary r&b | dance-pop | downtempo | electronic | oriental ballad | r&b | pop music
+89,0OS0NZnK7TGIAWx8MkWNFN,Intense,68,799040,3,hip hop | indian pop | pop
+90,0niJkG4tKkne3zwr7I8n9n,Finger Eleven,63,797479,16,post-grunge | alternative rock | rock | alternative metal | hard rock | metal | nu metal | grunge | dance-punk | funk | post-punk revival | dance-pop | acoustic music | pop rock | funk metal | funk rock
+91,6CWTBjOJK75cTE8Xv8u1kj,Feist,59,792168,12,indie pop | folk | art pop | chamber pop | electronic | indie folk | indie rock | traditional folk music | pop music | folk music | pop rock | anti-folk
+92,0cQuYRSzlItquYxsQKDvVc,The Guess Who,56,778883,15,blues rock | rock | pop rock | garage rock | hard rock | psychedelic rock | boogie rock | beat music | classic rock | merseybeat | jazz fusion | rock music | folk rock | pop music | progressive rock
+93,7ceUfdWq2t5nbatS6ollHh,Paul Anka,63,772553,6,jazz | pop | vocal jazz | soft rock | pop music | doo-wop
+94,1Tsag5J854qxeOo2apszug,Silverstein,61,769368,13,emo | post-hardcore | emocore | pop punk | melodic hardcore | rock | alternative rock | hard rock | metalcore | pop screamo | punk | screamo | hardcore punk
+95,4YwB41gFHCxY5bcNR3CcIH,Monstercat,28,761900,0,
+96,5FKchcZpQOkqFvXBj1aCvb,Excision,60,761480,11,dubstep | electronic | briddim | drumstep | hybrid trap | melodic dubstep | riddim dubstep | tearout | tearout brostep | brostep | riddim
+97,0vN920jukdAbErvjo2OJ2o,Zaho,58,745101,3,r&b | hip-hop | contemporary r&b
+98,2ScEhgArBEdKyU4vNHSyiY,Sunny Malton,62,726873,0,
+99,0ImEDe9tW5n4pxHOK39zIc,Kittie,54,707666,4,nu metal | heavy metal | alternative metal | metal
+100,4aEnNH9PuU1HF3TsZTru54,Caribou,58,706546,15,electronic | folktronica | house | dream pop | indietronica | neo-psychedelia | psychedelic rock | noise pop | shoegaze | psychedelic pop | intelligent dance music | electronica | electronic dance music | deep house | electronic music
+101,3nqS8jzqmsPKFJTp0BOIel,Ikky,72,682532,0,
+102,6t1gpxYbY8OlLA7D2RiikQ,Loud Luxury,67,677109,8,electronic | house | deep house | edm | electro house | future house | pop | electronic dance music
+103,64g59lHsc4g2jMFokrKDGW,My Darkest Days,61,646407,4,rock | alternative rock | hard rock | post-grunge
+104,4oYZcPoj3q3DneXomtQBzg,Merkules,57,645437,0,
+105,1KqJqf6cDp26AtuXFqrJaK,Nawal Al Zoghbi,37,642786,2,pop music | arabic music
+106,5e1BZulIiYWPRm8yogwUYH,Tegan and Sara,56,642200,8,indie pop | acoustic rock | alternative rock | electropop | indie rock | pop rock | rock | synth-pop
+107,67qogtRNI0GjUr8PlaG6Zh,Zeds Dead,65,639664,3,dubstep | drum and bass | electronic
+108,1G0YV9WooUBjrwDq0Q7EFK,Charlotte Cardin,68,624945,7,pop | bedroom pop | chanson québécoise | electronic | jazz | pop music | electronic music
+109,3kzwYV3OCB010YfXMF0Avt,Alvvays,59,603644,10,dream pop | indie pop | indie rock | shoegaze | alternative rock | chamber pop | jangle pop | power pop | rock | twee pop
+110,1TtJ8j22Roc24e2Jx3OcU4,Purity Ring,50,598398,13,dream pop | electronic | futurepop | indietronica | art pop | dance | drum and bass | electronica | house | pop | rock | synth-pop | witch house
+111,66W9LaWS0DPdL7Sz8iYGYe,JP Saxe,66,580590,4,indie pop | pop | singer-songwriter | pop music
+112,4aKdmOXdUKX07HVd3sGgzw,Rezz,59,568071,6,electronic | edm | electro house | midtempo bass | techno | electronic music
+113,0HLOP0AdsaWe5Pt5TNueGC,Terri Clark,48,565229,3,country | folk music | country music
+114,5vBrKGOjN10BMwB0cJADj4,bülow,50,562054,1,indie pop
+115,69bG9tC62d8oTFC9aTTosn,New West,70,548295,0,
+116,5A2yiLLhc0NJaG8rn4mYp5,Calpurnia,41,547195,2,alternative rock | indie rock
+117,1JdeDdujDbS6ZeSlkXqx3a,Loreena McKennitt,54,542728,6,celtic | folk | new age | world music | new age music | celtic music
+118,38SKxCyfrmNWqWunb9wGHP,Good Kid,66,527802,2,indie rock | indie pop
+119,0bBz5bRBkExaej2HxtVfCw,347aidan,62,523885,3,emo pop | pop | trap
+120,4MvZhE1iuzttcoyepkpfdF,ThxSoMch,67,509087,1,post-punk revival
+121,0w0mlcvl7QH28Cs28O6waY,Akshay Kumar,52,507587,0,
+122,4YfnJEbTz8QLD5FusYFwV6,Triumph,49,505468,8,hard rock | aor | arena rock | classic rock | progressive rock | rock | heavy metal music | progressive metal
+123,2eRNMtoi82UZUuaL6naDjA,Cœur De Pirate,56,502879,4,pop | chanson française | pop music | folk music
+124,4zNEj5bkHE0kNSpfIwgdvu,Behzad Leito,52,498355,1,hip-hop
+125,0UdoKjWIe3tHyiqc4qT3Oz,OMFG,49,492764,0,
+126,0OcclcP5o8VKH2TRqSY2A7,Howard Shore,69,484985,5,classical | orchestral | cinematic classical | contemporary classical | instrumental
+127,0gCGZZ1Ibo5QsOnll977PD,KILLY,48,476597,5,pop rap | trap | emo rap | trap music | canadian hip-hop
+128,2I9SLklAOG0vdMiUUMNxRl,88GLAM,47,461164,2,hip hop | trap
+129,4svpOyfmQKuWpHLjgy4cdK,Godspeed You! Black Emperor,47,459736,7,post-rock | instrumental | ambient | experimental rock | drone | art rock | rock
+130,35R1B97CfrqKFFI3QBkTDx,RealestK,59,446163,3,alternative r&b | r&b | soul
+131,53RsXctnNmj9oKXvcbvzI2,Alexisonfire,56,437452,12,post-hardcore | emo | rock | screamo | emocore | experimental rock | noise rock | pop screamo | post-grunge | punk | hardcore punk | melodic hardcore
+132,68EB3QvNdVLkC7SAgDbHIR,Marianas Trench,56,435198,4,alternative rock | emo pop | pop punk | pop rock
+133,2mV8aJphiSHYJf43DxL7Gt,Chromeo,60,418097,10,funktronica | dance-pop | electro-disco | synth funk | electro-funk | nu disco | synth-pop | electro funk | nu-disco | electronica
+134,1JHzh1ETQTMoFb2CgncnTL,April Wine,50,414183,5,hard rock | aor | pop rock | rock | rock music
+135,0L8QRAAuWjqvTM8FpQ1gYO,Annihilator,47,413629,6,thrash metal | heavy metal | speed metal | metal | technical thrash metal | heavy metal music
+136,0WfaItAbs4vlgIA1cuqGtJ,Daniela Andrade,55,412687,2,alternative r&b | r&b
+137,3IR6DvP0x2a6oUSist9UMu,elijah woods,64,411695,1,pop
+138,6W1BHDF0T4a4KYcSwzD586,k.d. lang,50,409634,9,country | folk | traditional folk music | americana | pop music | adult contemporary music | folk music | jazz | country music
+139,1fd3fmwlhrDl2U5wbbPQYN,Apashe,61,407682,6,dubstep | electro | electro house | house | electronic | orchestral
+140,1lqW59DUEKqvcHc8mVWBtH,Our Lady Peace,55,402575,4,alternative rock | pop rock | post-grunge | rock
+141,4C50EbCS11M0VbGyH3OfLt,Bahamas,58,398180,3,folk | folk music | pop rock
+142,6LHsnRBUYhFyt01PdKXAF5,Bob Moses,57,396762,6,deep house | electronic | house | jazz | dance music | electronic music
+143,1oXtLNYfNMQLxWsatCTCCn,Garou,53,392680,4,pop | chanson française | musical | pop music
+144,1cZQSpDsxgKIX2yW5OR9Ot,Lennon Stella,61,391045,6,alternative rock | indie pop | indie rock | pop | rock | pop music
+145,2RgldIVB6hgTzEjSXWNFE2,MandoPony,48,389704,0,
+146,7lOJ7WXyopaxri0dbOiZkd,Broken Social Scene,52,388134,6,indie rock | art rock | baroque pop | experimental | post-rock | rock
+147,6FDDxz6lYakINkmWPOlIZG,Sukha,61,385030,1,bhangra
+148,5rOhfAsK4uxq9OdREiQRKa,Dan Hill,55,379807,2,folk | pop
+149,2bdcBjvuI9worc472GbeU0,Samuel Kim,63,379530,0,
+150,4DMSJzGjw2SMkKAT5EEE5u,HOMESHAKE,48,376371,5,dream pop | hypnagogic pop | lo-fi | r&b | synth-pop
+151,7f0OLhGgBMX9fUjm1dcPip,Alice Merton,56,369831,9,blues rock | country blues | dance-pop | electropop | rock | singer-songwriter | southern rock | alternative rock | indie pop
+152,1hatwkL9sjz45yLimEcQOS,Smyang Piano,49,368602,0,
+153,1z6xb7fWEynx9m92JVA8ZR,Annapantsu,57,361452,1,pop
+154,1t44XSPiW7z8PebleCo7uP,Fateh,50,356659,1,hip hop
+155,0L6Gwm0JDrgIQJfjarWSUR,Edwin McCain,57,354075,5,rock | indie rock | pop rock | alternative rock | rock music
+156,2PfBzriIMRsCXPDtSy9vg8,Rufus Wainwright,55,353748,7,alternative rock | chamber pop | folk | indie rock | singer-songwriter | pop music | indie pop
+157,7EkzQPP0cgt2qCnXUg6PHj,Ghostly Kisses,49,351004,1,pop
+158,1YEGETLT2p8k97LIo3deHL,Crash Test Dummies,53,347498,5,alternative rock | indie rock | folk rock | rock | rock music
+159,48q2mPVwlKnlSaCx07i6Ta,Datsik,43,339815,5,dubstep | electronic | brostep | post-dubstep | drum and bass
+160,6Y1uosuiV7bpiOuCUgibsN,Tony Ann,60,331887,2,instrumental pop | neo-classical metal
+161,0ynzbXwyCzxicMKHBoOkSH,EKKSTACY,63,331885,3,indie pop | indie rock | new wave
+162,6ws5XBA70XgeBpnLZhQBoy,The Beaches,60,320171,4,indie rock | garage rock | pop rock | post-punk
+163,7ApzfFN0BmeeVJPsQBReRv,Elita,55,318705,3,dream pop | pop | rock music
+164,4nxKz1dRYXnsGzN1lUURtG,Leith Ross,60,312939,0,
+165,3ceQN2NVlLg1hgTzljDE4n,Half Moon Run,56,312910,3,indie folk | indie pop | indie rock
+166,5CdJjUi9f0cVgo9nFuJrFa,Adventure Club,53,312465,9,dubstep | electronic | brostep | chillstep | dance | drum and bass | edm | electro house | electronica
+167,54BZLczVMsW9sPSIcUst1a,Les Cowboys Fringants,59,310319,7,folk | néo-trad | folk rock | chanson québécoise | country pop | rock | alternative rock
+168,0e5Rda7VQAY786739xp0Jt,Rare Americans,57,309818,5,alternative rock | indie rock | rock | pop rock | rap rock
+169,4zxvC7CRGvggq9EWXOpwAo,Kiesza,55,308942,11,contemporary r&b | dance-pop | deep house | electronic | pop | tech house | uk garage | house music | pop music | folk music | electronic music
+170,5pdyjBIaY5o1yOyexGIUc6,Lights,55,307905,21,alternative rock | dance | drum and bass | dubstep | edm | electronica | electropop | future bass | house | indie pop | melodic house | melodic techno | new wave | pop | pop rock | post-rock | progressive house | rock | synth-pop | trance | trap
+171,7xTcuBOIAAIGDOSvwYFPzk,Daniel Powter,60,303658,5,pop | piano rock | singer-songwriter | soul | pop music
+172,47SaOSOqcrxSJNZUuqpLuu,Jay Trak,62,301787,0,
+173,18H0sAptzdwid08XGg1Lcj,Death From Above 1979,48,301693,13,dance-punk | rock | punk | disco | electronic | indie rock | noise | noise rock | alternative rock | garage rock | hard rock | pop | punk rock
+174,6zkX5fhrSD4tdVOmimR9wB,Oscar Peterson,56,301617,8,jazz | bebop | cool jazz | hard bop | vocal jazz | funk | third stream | blues
+175,0smy8yDrRoI4CnhpOuthg0,Corey Hart,51,300839,3,new wave | pop | synth-pop
+176,043r4OwwUAYREkBLK5jAiV,FM Static,55,298601,1,pop punk
+177,6ujr1NkqbZpYOhquczUUfl,The Strumbellas,56,294665,4,folk rock | indie rock | pop rock | rock
+178,6dhXvR5MsnlwYguRuqoapR,Cameron Whitcomb,72,293083,3,alternative country | country | folk rock
+179,7jLpPyJ5gQxCvwiBsUfFu6,4*TOWN (From Disney and Pixar’s Turning Red),52,291160,2,pop music | rhythm and blues
+180,6pDRa5fS3myWSP0fpIUcNl,Evans Blue,53,290037,1,alternative rock
+181,7pGyQZx9thVa8GxMBeXscB,K'NAAN,63,284203,3,hip hop | pop rap | reggae-pop
+182,6DdbeAeBlrYj8bNToZv4TY,JESSIA,53,281351,1,dance-pop
+183,3AhwIUus3pIaA3CvYBEtpy,Richie Hawtin,39,280623,3,electronic | minimal techno | techno
+184,3AFsnAC0H9hes71BeRypbq,Fish in a Birdcage,61,280562,5,alternative rock | experimental music | indietronica | folk music | renaissance
+185,3GQboECxDT1xqPPWC30p7v,Charlotte Day Wilson,60,279971,1,alternative r&b
+186,1efrXlPhLKv7PvgUxVcqIS,Emerson Drive,39,279836,1,country
+187,59sBwR0jPSTrbMtuTkRPN5,Wild Rivers,66,278997,5,indie folk | folk | folk pop | folk-pop | country soul
+188,6Fwq3TDWpMhcL1KTKVQiI8,Saint Asonia,50,276876,3,alternative metal | alternative rock | post-grunge
+189,5gsyao2Qm21EKylbVIuRQ3,11:11,40,276798,0,
+190,53e9n1LucuH3guikmtv180,femtanyl,62,275442,9,breakcore | digital hardcore | electronic | rave | techno | hyperpop | jungle | rave music | electronic music
+191,6A7uqgC2N1nUhrCLAytHxN,PUP,53,270450,7,punk rock | punk | indie rock | pop punk | emo | hardcore punk | pop-punk
+192,2TGfzbEaJkHLEsRvryVhsJ,Ekaterina Shelehova,52,269562,0,
+193,34PLzyi7CdXUekiLHYyqXq,Men Without Hats,54,266365,5,new wave | pop | electronic | synth-pop | rock music
+194,13dkPjqmbcchm8cXjEJQeP,Glenn Gould,58,265820,4,classical | baroque | instrumental | classical music
+195,4nCzT3o7lMgCWBcmdwCMsT,Default,48,263587,2,hard rock | post-grunge
+196,1miK7RIscxXIgQgHQ0G7ch,Natasha St-Pier,45,263202,3,pop | chanson québécoise | pop music
+197,7blXVKBSxdFZsIqlhdViKc,Valley,57,262884,3,indie pop | pop | pop rock
+198,6kXm2YCtdUOpRYNKeKhfue,Ryan Gosling,59,261946,3,indie rock | folk rock | pop music
+199,59KX7XUUgAOOo5IyDjca0T,Verzache,55,259675,7,electronic | bedroom pop | hip hop | indie folk | indie pop | pop | singer-songwriter
+200,0uqrdF1UCmMshSk6veOa5K,Sarah Jeffery,53,254885,0,
+201,0FOWNUFHPnMy0vOw1siGqi,Belly,57,254545,8,hip hop | alternative hip hop | alternative r&b | trap | hip-hop | trap music | alternative hip-hop | contemporary r&b
+202,4F9apzBcSE0OSfHYbxo4RF,80purppp,64,248333,1,hip hop
+203,0wajW5BBnk40YAhJdTkrrG,MICO,64,246557,7,indie pop | pop punk | pop rock | indie rock | pop music | pop-punk | contemporary r&b
+204,54Xuca1P5nDqfKYZGDfHxl,Devin Townsend Project,44,245606,5,progressive rock | progressive metal | ambient | experimental | post-metal
+205,6uejjWIOshliv2Ho0OJAQN,Devin Townsend,46,244471,8,progressive metal | ambient | metal | progressive | progressive rock | ambient music | industrial metal | heavy metal music
+206,5OyoCvyau6TiGqcCKnDBCR,Ollie,51,243478,1,emo rap
+207,16AVsBqzmIZTNHd0eX8VbK,The Birthday Massacre,51,240133,6,gothic | industrial rock | industrial | rock | electronic rock | dark wave
+208,2D2svlzUpyTfcEEq0t3dgV,Sebastian Bach,35,238329,3,rock | heavy metal music | hard rock
+209,1QO8PBgZ3Cv1xtKyw9ihjT,Byg Byrd,58,238301,0,
+210,5Mu0EMEsUIVE132pNMywns,Skinny Puppy,42,233312,7,industrial | electro-industrial | electronic | singer-songwriter | electronic body music | industrial music | industrial rock
+211,1bq8rqNnfrojn0OSAfeNXJ,Sarcastic Sounds,57,233063,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+212,4DMkrFIqGXLycc4YLYTn1i,Tiagz,66,232376,0,
+213,4xXQxNcBCtsaz6Gw1IblE3,Michael Cera,53,231993,3,folk | indie folk | lo-fi music
+214,5jbk18C7YXRcEZxUWPJCyT,Ocie Elliott,65,230237,3,folk | indie folk | folk music
+215,5LyRnL0rysObxDRxzSfV1z,Counterparts,51,229202,3,melodic metalcore | melodic hardcore | metalcore
+216,3d2hJTVTwo08F9b0ZFQukJ,The Jeff Healey Band,45,228505,4,blues rock | jazz | rock | blues
+217,7q7IUe2AqtifSZ2q52kHFc,Forest Blakk,64,227948,1,pop
+218,4ukk0IyB7vL97QirpOcNr3,Alice Glass,39,223132,6,electro-industrial | electronic | hyperpop | noise pop | witch house | electronic music
+219,2jlWF9ltd8UtoaqW0PxY4z,The Halluci Nation,46,222034,1,electronic
+220,5VPCIIfZPK8KPsgz4jmOEC,The Blue Stones,55,221964,4,blues rock | garage rock | alternative rock | hard rock
+221,4nkuNzBcYGlNmAqFWbHLqS,Ash,59,221512,2,deep house | downtempo
+222,7HeVXdOdMhLslVputGTZFQ,Timber Timbre,47,221420,1,folk music
+223,6mx5dgNlLjrDDMyFsgrW87,TALK,57,221123,4,folk rock | glam rock | indie rock | pop rock
+224,28Ky95tmlHktB96DBUoB0g,Tristam,51,220653,7,electronic | drum and bass | dubstep | drumstep | electropop | pop | electronic music
+225,4JnJjqxsTp8E5rZsyITf63,Jade LeMac,66,220224,2,indie pop | pop music
+226,4hj6ZZxaiKvG5GU3PYf7Gh,Hawk Nelson,48,219756,4,christian rock | pop punk | pop rock | pop-punk
+227,6VTvaLJ9arNmKi8e1ekOwW,cleopatrick,54,218126,5,alternative rock | hard rock | indie rock | pop rock | stoner rock
+228,2qDdxfKUpYg8wc49KIuT3b,Tommy Genesis,58,217120,13,hip hop | alternative hip hop | cloud rap | conscious hip hop | experimental hip hop | hip house | house | pop rap | trap | house music | trap music | alternative hip-hop | experimental hip-hop
+229,0xpJGyjbEzkWSNfcf2tcMl,Intervals,48,215101,6,progressive metal | instrumental | djent | metal | progressive rock | progressive
+230,0ru4hXR4RJY1mikvbQKgWa,Jon Lajoie,57,212579,1,comedy
+231,7mGDv3CYlPghTIWzE6tOpv,Gdaal,39,212362,3,hip hop | hip-hop | rapping
+232,3CYSRCHfilgR8DSbkCMp5j,Cowboy Junkies,48,211714,4,folk | alternative country | contemporary folk | alternative rock
+233,0MfC3pip8rY8OFLJVVNvBO,Nicole Dollanganger,49,210890,1,indie pop
+234,4z0EquFxDCtiHuPGiWDCq1,Gabriela Bee,56,210267,0,
+235,5COD136qwj9wtuea78EGbF,Parker Jack,61,210237,0,
+236,6z3BjfmgvDUIHaJ0UPTtrQ,Protest The Hero,44,209679,4,progressive metal | mathcore | metalcore | progressive metalcore
+237,62RUJAVFb2U8n54mYnZAmS,Roach Killa,52,209438,0,
+238,4mO4aGO6u29UyR6XLZR9XW,The New Pornographers,43,208409,6,indie rock | pop | indie pop | power pop | rock | alternative rock
+239,41PE0deubI6MpwYruSEWHG,d3r,57,208042,0,
+240,4d6Rawrese4OLF1zZCztod,Brand of Sacrifice,50,207919,5,death metal | deathcore | brutal death metal | metal | technical death metal
+241,53fzjsJnjEKkA6TdncuIM4,Jutes,63,207103,2,hip hop | pop rap
+242,1VFt2HpmFG8Ufq6SDCoZe4,Devon Cole,53,206204,1,alternative pop
+243,2dfNhCW7cElnUBvmDvKGGi,Ashley Sienna,50,205303,0,
+244,3IbqRfvnvj5C22pHD38KXI,Lhasa De Sela,48,205105,6,folk | latin | singer-songwriter | alternative rock | world music | folk music
+245,3jtTd1E9mBxYYU987s32Fm,Aldo Nova,39,204555,3,aor | glam metal | hard rock
+246,3wyfo3svXNWnszGAEVey11,Tokyo Police Club,44,203769,2,indie rock | post-punk
+247,6ltcwvni6HdZAJaWhmIvNR,Gino Vannelli,51,203072,2,jazz fusion | pop music
+248,6Shas1ACrMl25XHgTrzxeo,Hedley,48,202929,9,pop | rock | emo | alternative rock | rock music | pop music | pop rock | pop-punk | reggae
+249,5xzGjhYnWUd2CFDL1B9srb,My Singing Monsters,52,202685,0,
+250,0epidpyARaIPmKpFUwcgnJ,Sex Bob-Omb,48,201349,0,
+251,50Fwc6LYQ2aYsWVN10hhTY,PLAZA,53,200658,3,alternative r&b | contemporary r&b | r&b
+252,7CGoviGsNXYmGOBkXk8dtW,Danko Jones,53,200592,3,hard rock | rock | rock music
+253,2EO56JK4txid1Pss9GVbOL,Stars,44,199348,3,indie rock | dream pop | indie pop
+254,6irKXFXk2sPNmHtKqmrfuU,Unleash The Archers,47,198845,3,power metal | metal | melodic death metal
+255,28DlNBW2UlEVVgTuCcYtTe,Art Of Dying,43,198764,4,alternative metal | post-grunge | rock | alternative rock
+256,5CPxrqCStgt6AfI4fLiedH,The Glorious Sons,51,198693,1,hard rock
+257,7ijkc3O3uxDdAmSuQUg2f2,The Aubreys,36,198073,3,alternative rock | indie rock | rock
+258,1ryIDQiTzFFxHmmjijqghs,Drew Seeley,45,197906,1,pop music
+259,7qpy5KY3DVrezixTl6mziA,Propagandhi,53,197733,6,punk | melodic hardcore | anarcho-punk | hardcore punk | punk rock | skate punk
+260,6c1pBXHYjFcGQQNO5MMsdd,Keys N Krates,46,197256,4,trap | electronica | grime | hip hop
+261,2GBDOaCl73BVUs2RerIme7,Corneille,52,195885,3,chanson française | contemporary r&b | soul
+262,5mFKYdmiYwNJTDtSzgFyQx,Andy Shauf,50,193403,1,indie pop
+263,2mOzrayQHznyyCwOcGGHOr,Madchild,52,192641,4,hip hop | horrorcore | hip-hop | hardcore hip-hop
+264,64JnTLWu6BRluLTlgge3FB,Uglyburger0,54,191854,0,
+265,7lZauDnRoAC3kmaYae2opv,Dabin,58,191805,7,dubstep | electronic | melodic dubstep | edm | electro house | house | house music
+266,2E6ODN4Dna1vkh6s8sxHC0,Prodgk,61,191715,0,
+267,7kozeGeawfP7IEEL6dddrM,Kataklysm,45,190735,3,death metal | melodic death metal | metal
+268,1AdrYGYDz4oa9dvW2jfFrG,Angelmaker,48,189448,5,brutal death metal | death metal | deathcore | metal | technical death metal
+269,0Jzbm3ifxDNLxxS8M4BS51,Massari,49,188858,1,pop
+270,3ShGiAyhxI6Rq3TknZ3gfk,Arkells,49,187263,1,alternative rock
+271,70LuGDrcHRTN0dQJoLN7rf,Alex Sampson,54,186063,0,
+272,67f7GZXNMGRn98lqrtIdrN,Comeback Kid,47,185956,2,hardcore punk | melodic hardcore
+273,7oWSqrgMuIEyH9qp5nu2e5,Raffi,65,185532,1,children's music
+274,2ynrjBfi2sZwoHaejMInRv,The Moffatts,48,182665,4,contemporary country | country pop | pop | teen pop
+275,22ojy4H4ZVpowC4lRRC8In,Destroyer,49,182281,5,chamber pop | indie pop | indie rock | sophisti-pop | pop rock
+276,3NrGqWwh6dKk99v1UFqQak,The Agonist,38,181744,3,melodic death metal | metalcore | metal
+277,4uOFEWy9mIcvQbr03IbPcL,Manafest,49,180927,4,rap rock | alternative metal | christian hip hop | hard rock
+278,29PgYwTelpNl6370XLqFtN,Cryptopsy,42,180048,5,technical death metal | brutal death metal | death metal | deathcore | metal
+279,0o9qzOHuHkGZ3xMFKpMFkC,Black Tiger Sex Machine,49,179366,7,electro | electronic | dubstep | house | techno | industrial music | electronic dance music
+280,49YbNTLaaAbZHLtDI2aPGL,Tesher,60,178074,0,
+281,4ftctxasGrW5Ud5Pbw6kWq,Loving,52,177949,3,folk | indie rock | psychedelic pop
+282,0tkKwWigaADLYB9HdFCjYo,The Irish Rovers,57,175600,4,celtic | irish folk | folk rock | irish folk music
+283,457qPvtiBTIl6LR4dZiKZy,Strapping Young Lad,40,174729,4,industrial metal | progressive metal | death metal | thrash metal
+284,7F9ZL4TJNr8AoU0UUQX8ih,Archspire,45,174640,2,technical death metal | death metal
+285,3bnpcWBcvlfq4hPFJjNPbz,SAFE,43,174161,2,alternative r&b | r&b
+286,4b19vuzlDcNdU4quI7L6sW,ElyOtto,52,172631,1,hyperpop
+287,5FRM46QLXYjCJb19bYq3qu,Zach Diamond,50,169960,0,
+288,3CbYyyd8wH3RT6t0jwpdzC,Murda Beatz,58,167734,2,trap | hip-hop
+289,1f2Bnuuv7FxEx2x8iiEBzR,Eric Reprid,56,165388,1,hip hop
+290,0ryF1Gy87xVCOF0Jb666ak,Dean Brody,50,164640,1,country
+291,0XSqX2PB3C5dTMv7SZaxSm,Wolf Parade,42,164065,1,indie rock
+292,0sYlth2PW1zWJMEU2vCukz,Flower Face,53,163467,5,bedroom pop | dream pop | indie pop | singer-songwriter | folk music
+293,1o43SzzuLoyOxqThmp7s0g,Austra,38,162569,7,electronic | experimental | dark wave | indie pop | indietronica | synth-pop | new wave
+294,6N3egqZ7OtcYYXyU6PBdNr,TWRP,51,161753,7,disco | alternative pop | alternative rock | electronic | funk | pop | rock
+295,6k96FH3t0HYJRLaMi3TNXa,Dice Ailes,38,161038,0,
+296,331QVEZKK1yz5KhYiR2pBj,The Wailin' Jennys,46,160209,1,folk
+297,6G1yTgvoYsuVb2Ja8cVVJ2,anders,49,158755,0,
+298,1YczG6BNjM9XAnw64RqnXi,The Real McKenzies,48,158488,2,celtic punk | folk punk
+299,5gx3I0a3G8F4hui6GZLfQF,Isabelle Boulay,42,158012,6,pop | chanson québécoise | country | folk | pop music | folk music
+300,4ZAk3yVJdtf1CFnTiG08U3,Luna Li,51,157460,4,dream pop | bedroom pop | indie pop | pop
+301,3TyeX0lk4B7k56ukfzEE0z,Tenille Townes,47,157254,3,country | folk music | country music
+302,2OlZK0VIzr7wQYSrj9bOvF,SonReal,47,156299,0,
+303,3v2NAsnsViisa2k0CNolXW,Rynx,41,155917,0,
+304,1plTV3dffWAksGX2XEQKvS,suggi,39,155791,0,
+305,53RaPTbZOx2mBoZD6LLWIv,Glass Tiger,44,155283,2,rock | rock music
+306,0mzTssRDPIQVH5wSNzOdFZ,Fefe Dobson,43,154800,4,pop | pop punk | rock | pop music
+307,4c7ssQj66cEGMq6viiJdTZ,F-777,46,154676,6,dance | electronic | trance | piano music | techno | electronic dance music
+308,64NhyHqRKYhV0IZylrElWu,TR/ST,46,154267,9,synth-pop | dark wave | coldwave | dance | electronica | pop | post-punk | rock | witch house
+309,1qiwaJwjKod5WhcYZ76O1B,Tim Hecker,46,154246,10,ambient | drone | electroacoustic | electronic | dark ambient | experimental | experimental electronic | glitch | noise | electronic music
+310,3SziwNj6JCnqd2ajUdXlIT,Faber Drive,45,154163,6,alternative rock | pop rock | emo | electropop | pop-punk | country rock
+311,5PVSEFUT4Inqu3yEq56Ku9,Raghav,58,152333,0,
+312,5sQqZtsAbXAoAnvA8iN9kN,High Valley,47,152318,2,bluegrass | country
+313,2ev6Cd0yJVCcpf2zezEQ8Z,Anomalie,43,150592,3,jazz fusion | jazz house | nu jazz
+314,1xCrrnnj9xif5G0y3ie5dM,Patrick Brasca,58,150498,1,pop music
+315,6zsJjoCtL1WByG0VsuFWzR,BLOND:ISH,66,150253,5,deep house | house | dance | techno | house music
+316,14Tg9FvbNismPR1PJHxRau,Sultan + Shepard,59,150197,1,progressive house
+317,77xlFule9mFzOWT9Uk80xY,Roch Voisine,44,149109,2,pop | pop music
+318,28821fRwpAWk44HfJ96PGV,Glenn Lewis,39,147675,3,neo soul | r&b | soul
+319,04GCjO1r1hPelibCUq9S8H,Fog Lake,53,146607,1,bedroom pop
+320,2SdK1QDmZIP2hk94rSaLl9,TOPS,48,146559,1,indie rock
+321,54lUDwCk35ihJuK3yJCqHA,James Barker Band,48,145952,1,country
+322,0Y0QSi6lz1bPik5Ffjr8sd,Ekali,43,145625,6,electronic | future bass | trap edm | hip hop | pop | trap
+323,2yT7X3Gg2S51DHz67FAYL6,SNAILS,41,145194,5,dubstep | electronic | briddim | hybrid trap | trap edm
+324,2f9PTWJfMMDTAFZcvHy1Z5,OVERWERK,46,143934,2,electro house | electronic
+325,0WmzT6tMLhdST5BfYagbha,Mort Garson,46,143686,5,electronic | moogsploitation | progressive electronic | psychedelic rock | electronic music
+326,0BwxeEcojb5X47ugNMQvhL,Matthew Good Band,44,143359,1,alternative rock
+327,5olrQpDroHT7sjmYWMLivy,Pressa,52,142462,0,
+328,1ZGTSMjK1D2HrpPTOh916U,Josh Ross,64,141034,1,country
+329,6nT7RjBCuuggrafnb43vUX,Lauren Babic,52,140113,3,metal | metalcore | rock
+330,2MG7NjBnZsaiKekJ0Q2z89,Snak The Ripper,49,139171,2,hip hop | conscious hip hop
+331,5l9wiTZVfqQTfMDOt0HtwC,Tiga,49,138428,7,electronic | house | edm | electro | electroclash | techno | uk garage
+332,0tfnDOJ5a2ib3mHAI4qGyD,The Dreadnoughts,50,137868,5,folk punk | celtic punk | polka | rock | hardcore punk
+333,1wUtnIM66rOLpg70aCDY7f,Pathetic,54,137751,3,electroclash | electronic | synth-pop
+334,3MjNMjqBpaQ0P8ebfbZjYn,Despised Icon,39,137322,5,deathcore | death metal | metal | grindcore | metalcore
+335,3TaUSUXn41GixL7zbvrIDt,A-Trak,63,136911,6,electro house | hip hop | turntablism | electro | house | pop rap
+336,3fHjwMnkM9ov8CozqkYxWY,Ramriddlz,39,136656,0,
+337,3w6sr0v1PArSe6JAwqk8Bl,Frazey Ford,57,136314,4,americana | folk | singer-songwriter | soul
+338,0maNhqGx60ucjS4UaAH6cP,Anvil,40,136166,5,heavy metal | metal | speed metal | thrash metal | heavy metal music
+339,0iF2gedsSjoVHRUh5vXSdu,Cirque du Soleil,49,135831,3,downtempo | experimental | new age
+340,6NgYKD0TKGjwtRFqTyyqKF,Monsune,47,135783,4,bedroom pop | indie pop | r&b | soul
+341,3jzXlBF2157k4exx7idecs,Leif Vollebekk,56,135743,0,
+342,3GsRbtyKPsORUduU4xAaQS,Abandon All Ships,36,135697,4,electronicore | electronic | post-hardcore | screamo
+343,0bdJZl7TDeiymDYzMJnVh2,Preme,59,134953,2,hip hop | hip-hop
+344,4cXLEhsZ1W4T6qBiDYVih4,Aqyila,53,134953,2,r&b | soul
+345,4M1fxLs3K8DkyCaTEpdfo0,Blue Rodeo,49,134926,3,country rock | folk | rock
+346,3IoGpeLyopeqGwiD4Nnt1f,Nemahsis,46,134638,0,
+347,5UVftEhSsIg0kkXlmfhB6M,Hot Hot Heat,41,134115,2,indie rock | alternative rock
+348,4U33udokhmKATsu8UoqUEN,The Sheepdogs,45,133854,4,blues rock | rock | southern rock | boogie rock
+349,2lP3Fx1aGCbQvH1F6i5Qeg,Michelle Gurevich,47,133742,2,slowcore | sadcore
+350,53Gnd3lGlcL8ua9Yyu9xDP,Amanda Cook,53,133148,1,contemporary christian music
+351,2N79L5eT2Xraec4UJsi2Fz,Justice Der,53,131887,0,
+352,7eKIP3IoPoUAZgZuvMM6hf,Venetian Snares,39,131352,8,breakcore | idm | electronic | orchestral | gabber | acid techno | drill and bass | modern classical
+353,2WQQRKpu2PMLsHSrUJmyCS,The Veer Union,46,130319,1,hard rock
+354,5gFZo6Oh5WehnbEj0XtxiF,Like A Storm,43,130016,3,nu metal | rock | hard rock
+355,30QbUq31PEXAT4QFYZyBAM,Swollen Members,46,129147,6,hip hop | alternative hip hop | abstract hip hop | boom bap | gothic | hardcore hip hop
+356,62ggJuZV87VvP3sAHM0V3K,Jonathan Roy,50,128645,1,pop
+357,4OyRutd80DZC22C4pl63l7,The Barr Brothers,49,128624,4,indie folk | delta blues | folk rock | traditional folk music
+358,5DXzQwj6Kgr5kBjVlYdSHo,Loud,45,128301,2,hip hop | quebec hip hop
+359,2WcCoPxAWFNSCvsFPrpf30,Japandroids,37,128262,5,indie rock | garage rock | noise pop | noise rock | post-hardcore
+360,1Gc5ZiJhqjQQcfvMTSCa3q,Nik Nocturnal,49,127936,2,metal | metalcore
+361,7kFyhQTV7cbd3iSYW2yt1Q,Honeymoon Suite,42,127915,2,glam metal | hard rock
+362,0HyM2wwUfOsZYD4Dj5IOOZ,Alexandra Streliski,60,127819,2,classical | neoclassical new age
+363,2OuSnRT9BKAvFuw0yoTim0,Desire,50,127028,1,synth-pop
+364,4AFmCAFHwoV2o3QR1Wgup4,MDK,44,124913,5,complextro | dubstep | edm | electro house | electronic music
+365,557SGrCJ59ysjCE1xjVZbS,Big Wreck,45,124811,1,hard rock
+366,6IYnSXO40Bh7Zdqhf6rQoj,Alannah Myles,56,124720,6,rock | blues rock | pop rock | singer-songwriter | rock music | blues
+367,7FFwJQ58hAy7PMo4lUBW96,Black Dresses,51,124711,4,noise pop | electronic | industrial | electro-industrial
+368,1zkKkDDra0jlsiJYz57P3P,Mustafa,61,124537,0,
+369,3EaMbsBlExxNxLvTJcZvDq,July Talk,42,124148,6,rock | blues rock | indie rock | alternative rock | garage rock | punk blues
+370,3qBOp2bo17mSbJS5Q3KxE2,J-Statik,51,123373,0,
+371,00sAr10UTV1JZtHqxsLVn4,Black Mountain,37,123078,6,indie rock | rock | psychedelic rock | psychedelic | progressive rock | stoner rock
+372,0lFiKrJUofJpnrAJnMsnQ3,Voivod,34,122846,5,thrash metal | progressive metal | art rock | avant-garde metal | progressive rock
+373,1iH2Yx2Ea0kZ0zKI3Nlk30,Goody Grace,49,122117,2,pop rap | pop rock
+374,7AbKOHOvn27dK0FOiboAno,Black Atlass,51,121195,0,
+375,0fZ2s0I6Gyt60JUJybaEZA,Jesse Cook,49,120186,4,nuevo flamenco | folk | latin | rock
+376,0iiDqBBNToKJG4YoyESrBf,Always Never,46,119725,2,electronic | r&b
+377,5MjcGshMggPgIHinIUDaX0,LØLØ,54,118440,5,alternative rock | indie rock | pop punk | pop rock | singer-songwriter
+378,63vaeIIBKIe9zT91EORVbr,MorMor,41,118349,3,pop | indie pop | r&b
+379,4nhvb6x9ZhPiYCzrHDNia9,Daphni,41,118077,14,electronic | house | folktronica | psychedelic rock | noise pop | shoegaze | psychedelic pop | dream pop | intelligent dance music | neo-psychedelia | electronica | electronic dance music | deep house | electronic music
+380,0sc5zYshOdiFD4ayqMrJbJ,Jazz Cartier,44,117635,2,jazz | hip-hop
+381,2KD9QZ3u2oLgdRKsKVSW4I,SERAPHINE NOIR,44,117444,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+382,7HifubxN0gO1nHbRIqWhrY,Andrew Huang,36,117277,10,electronic | electronica | electropop | experimental | idm | rock music | ambient music | pop music | rapping | electronic music
+383,4wxSKb9ur3AbGRCv81xFAd,Jean Leloup,47,117237,2,rock | alternative rock
+384,672ogXHsMCSQv7QPvbmviJ,Little V.,47,116838,0,
+385,6nKQmcReKxJx1vUt9g25j6,SayWeCanFly,42,116750,7,acoustic rock | electronic | emo | folk | pop rap | singer-songwriter | trap edm
+386,0NFlmEJpgyF2sO4mtlwFfl,The Backyardigans,41,116514,0,
+387,0GxOdKrtD5oUmQROcCs8M4,Great Big Sea,50,116480,7,celtic | celtic punk | celtic rock | folk | folk rock | irish folk | pop
+388,6O5Xi2xT3bICu1ZLXqLYRE,The Tea Party,42,115827,2,crossover prog | progressive rock
+389,09XH90DXG8hru6NN96GbA0,Sam Roberts Band,45,115623,0,
+390,1oR9pQhucVTJyi5lH2Y2iT,Blank Banshee,35,115477,6,vaporwave | vaportrap | electronic | ambient | fidget house | idm
+391,2s0438sn0pYL2OuukcFqPN,Kid Koala,48,114861,7,turntablism | ambient | electronic | electronica | experimental hip hop | instrumental hip hop | trip hop
+392,6MCEjFBlmasFeGvtO2SMT4,jmancurly,42,114743,0,
+393,45YbCFM0an4hsEXMdQ4k3b,Electric Youth,49,114252,6,synthwave | electronic | disco | dreamwave | pop | synth-pop
+394,720fJ5sGqAOhvU2IUypqIr,Lennon & Maisy,42,113959,0,
+395,37PywjKNsxHji5F9eFODF2,The Be Good Tanyas,48,113688,2,folk | traditional folk music
+396,1qKLikeNYpQFSsDAjg7HpI,The Kiboomers,64,113298,0,
+397,4uwJ3NRArTb8VlKbuAFyFG,Jamie Fine,48,112555,0,
+398,7KC9q5wx0bxMD5ABgLCoEd,MANILA GREY,46,111915,3,hip hop | r&b | hip-hop
+399,3jERgGiTwNAPxNmDasAb31,Tyler Shaw,51,111809,3,pop | contemporary popular music | pop music
+400,5Ip2ecnyGpNyZvPuuYU8Ai,Dzeko & Torres,46,111568,4,edm | electronic | house | progressive house
+401,3m1IaEwT7D9hFKOfpz5VHk,[bsd.u],46,110919,1,lo-fi
+402,3sJQwG0SsGRyv5C5kh4o9a,Shay Lia,50,110899,0,
+403,6rcE30MaP92XafelMNZ2Sq,Frank Walker,54,110878,0,
+404,5P2rwRBgIN450RaJxdjYdA,Kardinal Offishall,64,110693,3,hip hop | pop rap | hip-hop
+405,6rVJyC8TepqtRRPeEFZfi0,Lynda Lemay,40,110181,4,chanson française | rock | singer-songwriter | rock music
+406,0IUq1plF3ON4Fboj1bE6kN,Delerium,57,110062,7,ambient | electronic | pop | dark ambient | industrial | new age | worldbeat
+407,3JBmecDGXTll46ygrnGTM6,Allison Russell,51,109716,4,folk | singer-songwriter | alternative pop | country
+408,0SgQK24WzZf2pXBXYqHJYF,David Foster,51,109587,5,aor | pop | gospel music | contemporary r&b | classical music
+409,4CqzwlyoNSvoGeMk7NiMhd,AR Paisley,55,109566,0,
+410,2squZ8HjM4AzR0j6jsPn4a,MSTRKRFT,34,109513,5,electro house | dance-pop | electroclash | industrial techno | electronic music
+411,2Xoi1HPP0Wa6nyNSYyHxgI,Les Trois Accords,47,108618,2,pop rock | rock
+412,5exO2eW84QucBhrRhcK76x,Buffy Sainte-Marie,40,108245,12,folk | contemporary folk | country | folk pop | folk rock | psychedelic folk | rock | singer-songwriter | rock music | folk music | country music | electronic music
+413,6roDXEmZ6AARdOUv6x5U2v,Felix Cartal,49,108026,2,edm | electronic dance music
+414,4NYeChhB65zL0ywl4rHmSk,Smrtdeath,37,107498,0,
+415,3aROeSNBd69DWHpcyyMOcI,Alex Porat,48,107443,0,
+416,2mCd5QO8EUB5rmbGUbCrTJ,The Trews,42,107438,2,alternative rock | hard rock
+417,7t6GsqGAwrj1kwYbvNX0hN,Classified,46,107330,2,hip hop | hip-hop
+418,7JF6mRd5N8LzsKugg4rcSG,Helix,37,106996,2,hard rock | metal
+419,1hZV95OfyaTHN7iHaJXCCW,Les Colocs,42,106740,3,alternative rock | néo-trad | rock
+420,7MlotYZhHjOlXcvmwrITj8,Tep No,52,106472,4,deep house | dance | edm | house
+421,1IdkKQ9CM1i0wygfxYV4Z3,Lido Pimienta,41,106287,0,
+422,4Eon8wJtGHP3JNL7lB8Qml,LilDeuceDeuce,41,105999,0,
+423,4G6HhUUQ1LgyYnA2WJppf8,Colin Stetson,45,105329,7,jazz | experimental | avant-garde jazz | free improvisation | instrumental | new age | nu jazz
+424,2LY0E3xg8svCVYXVNTze5T,Vanic,45,104762,4,edm | electronic | future bass | trap edm
+425,4EGlaDAVZTNNknDdKHrHRp,Red Rider,46,103444,5,aor | new wave | pop rock | rock | rock music
+426,4GLJPBj5Cdr9AgLKvLWM4n,Dragonette,60,103131,17,dance | dance-pop | pop | synth-pop | afro house | bass house | deep house | drum and bass | edm | electronic rock | electronica | electropop | house | melodic house | melodic techno | new wave | tech house
+427,18iQQOuyGlHunPVzmoLY20,Miami Nights 1984,43,102744,2,synthwave | electronic
+428,2CPDwyokR2lgqu0yNGe2cU,Asal,61,102512,2,tech house | pop rock
+429,06bun5reMRmLxFCbcB6UHW,The Tech Thieves,49,102241,3,future bass | hybrid trap | trap
+430,1c5SlzViAqsaB0kXygfSjh,JAHKOY,38,102075,4,contemporary r&b | hip hop | r&b | trap soul
+431,3HBOxN9iagI9Ot1kTHpPX8,Beyond Creation,34,99661,4,technical death metal | death metal | metal | progressive metal
+432,7GoFQNOTX0suC6Tn59qx8n,Plastikman,36,98461,4,microhouse | acid techno | minimal techno | techno
+433,7D25zMq1tDmT0nfh6ieYph,Cate,40,98356,0,
+434,24dCDrr94SNSAREMJhBHCs,Woods Of Ypres,41,98237,5,doom metal | black metal | metal | gothic metal | melodic black metal
+435,5QYAExYvxixCVwX70SRf7F,Front Line Assembly,36,98108,10,ebm | electro-industrial | electronic | industrial | industrial metal | post-industrial | electronica | breakbeat | industrial rock | metal
+436,0gSAxSvAApQc71cTpoXDFu,Tenille Arts,48,98032,3,country | folk | folk music
+437,5WvFLGeK0O8imCwfQF1j3b,The Jins,44,97730,0,
+438,10YNQq86z4shHwDSymTyWc,Cancer Bats,38,97669,2,hardcore punk | southern rock
+439,09u8U2kk11NOZFLcNJEdJF,Saga,42,97236,11,progressive rock | crossover prog | rock | alternative pop | art rock | classic rock | neo-progressive rock | new wave | pop rock | progressive metal | progressive pop
+440,3AHFDfqhSqPBecjQDIOIJA,U.S. Girls,39,97181,6,psychedelic pop | hypnagogic pop | indie pop | indie rock | lo-fi | pop
+441,1PVmM2c79UdIymMzxYlywJ,Lenni Kim,44,96941,1,pop
+442,1Y4l4YawNAZndGBSrZxb3N,54-40,39,96852,7,alternative rock | folk rock | indie rock | jangle pop | power pop | rock | roots rock
+443,7wGrLSB3v7jkV3fSsjYwtv,Born Ruffians,39,96637,6,garage rock | indie rock | lo-fi | pop punk | pop rock | power pop
+444,45RZn1pAEvQYqkRnvFaIJx,Dylan Sinclair,45,96413,2,alternative r&b | r&b
+445,3UkN1XeK2D4wD4uhtJx4vb,SUUNS,35,96236,9,art rock | electronic | krautrock | art punk | pop | post-punk | psychedelic rock | rock | indie rock
+446,2dIP3oiEt0xB8CrfSqN9Og,Corb Lund,52,96002,6,country | bluegrass music | western music | independent music | folk music | country music
+447,4ExEi8SBEd3QRgwbGw2nHC,Lilyisthatyou,56,95799,5,pop | bedroom pop | dance-pop | electronic | leftfield
+448,0MiCOT2cVYso39XSskiUUo,The Souljazz Orchestra,42,95698,1,jazz-funk
+449,0Q4ioaeWOOlKFVPNdFvp9q,Gorguts,34,95387,7,death metal | technical death metal | avant-garde metal | dissonant death metal | progressive metal | metal | brutal death metal
+450,0YEyuuhfdNXnTJh1uFhl3p,Pat Travers,30,95157,3,blues | blues rock | rock
+451,7fJYw1vK9yWb8o51I8qHin,Chad Kroeger,60,94917,2,rock | post-grunge
+452,6Q0gMZJNIebNFFaJeonc11,Holy Fuck,60,94712,5,electronic | electronic rock | instrumental | post-rock | electronica
+453,0JXDwBs1sEp6UKoAP58UdF,Seaway,37,93927,6,pop punk | pop rock | punk | emo | alternative rock | pop-punk
+454,2HcZuUtnktqMHm4H1R9gAR,Great Lake Swimmers,46,93815,8,country | indie folk | acoustic rock | chamber folk | contemporary folk | folk rock | indie rock | slowcore
+455,7GwwoezwdbKvUaNgtg51pX,bludnymph,53,93772,2,hip hop | pop
+456,0ygIgsjUzKivFgxgjQ9iV9,Jacques Greene,40,93760,7,electronic | house | acid house | club | future garage | techno | uk funky
+457,3Nb8N20WChM0swo5qWTvm8,Tennyson,40,93718,0,
+458,5P6mPJKEwpIgjFIIFZhEma,Kim Mitchell,42,93359,1,rock
+459,13pYXGtaLO9d06VrXX4Aw0,Softcult,45,92414,3,dream pop | shoegaze | grunge
+460,4lpA7MWpQpY7hKkwfLxw2Q,Lindsay Ell,44,92026,3,country | folk music | country music
+461,0P54cVemq1DCHUfUMlWAoN,TOBi,44,91895,6,hip hop | r&b | soul | hip-hop | hip-hop soul | contemporary r&b
+462,4SOtk3HtPYKqxnVuxNBMti,Donovan Woods,53,91845,3,country | folk | traditional folk music
+463,5CMaNobmJYgXcfiT0zYOwi,WHIPPED CREAM,51,91809,3,edm | electronic | trap edm
+464,4doI7TR51c6DTaveTwpIkg,Emilie-Claire Barlow,54,91509,3,jazz | orchestral | vocal jazz
+465,3GYvf7puxwkr51EYoD9E7D,renforshort,45,91425,2,alternative pop | bedroom pop
+466,1tHzhv6nGl2i5ZaSSFiwK7,You'll Never Get to Heaven,53,91254,5,ambient | dream pop | electronic | lo-fi | ambient pop
+467,0slSgjqTuj6hcod6IcG6zu,Monster Truck,44,91089,6,hard rock | blues | blues rock | rock | stoner rock | southern rock
+468,3s9kaLrpplvv4vIzZBYPga,The Diamonds,42,90904,0,
+469,7t6dcfG1BhMh3LTAXhxmeL,Madelline,50,90754,2,pop | singer-songwriter
+470,1US3cA3tVZ50O7n4xE1o0K,The Weakerthans,41,90702,3,punk | indie rock | post-punk
+471,6vclJnUiJ9D7IW0OP54MFT,Fredz,55,90520,2,hip hop | pop rap
+472,5Jj4mqGYiplyowPLKkJLHt,Tom Cochrane,50,90334,4,rock | country | rock music | heartland rock
+473,7sNr4UxauWqLRElKZufDRU,CARYS,49,90188,0,
+474,2bs3QE2ZMBjmb0QTqAjCj3,Preoccupations,37,90072,5,post-punk | art punk | art rock | experimental rock | noise rock
+475,7C4fslVznRj1BAu6A0iQ5L,Honey C,35,89896,0,
+476,0h3ltaoCYAfisEeddUYDZT,Noah Reid,43,89241,0,
+477,1sjeOeIPG7quxVgmNspYyT,Julie Doiron,65,89019,6,indie rock | pop | rock | singer-songwriter | slowcore | pop music
+478,6ekcMUMZoiX2HBbQGZgNh1,Souldia,56,88962,2,hip hop | trap
+479,35Of0m0cvpLYrmQ6qd5ocp,One True God,51,88933,0,
+480,2YqJwmohaNjg9lg51flSax,Chiiild,45,88807,7,alternative r&b | r&b | experimental music | psychedelic soul | indietronica | jazz | contemporary r&b
+481,2saNOYtb2v8aXMmezcwAiI,Zeina,48,88433,1,pop
+482,17pJAHDfdLvGuUwl2DkEgv,Cory Marks,54,88271,2,country | rock
+483,0MID3D49WKmEGfBINN0VJC,Billianne,50,88240,1,pop
+484,2bT4eELLlSuDTtZWV2Z3jN,Trooper,43,88200,6,aor | hard rock | pop rock | rock | classic rock | pop
+485,1x1NsoNPyVy6FlgSLSovSk,Chantal Kreviazuk,45,88180,1,pop music
+486,6PvScqSJuICxvoA3UDYPmu,JON VINYL,43,87820,2,alternative r&b | r&b
+487,7xYcJfhrRx9Iv8smhoEibc,Ephixa,41,87724,9,dubstep | edm | electronic | future house | hard trance | hardstyle | house | synthwave | trance
+488,0YN64WuO9KaKCUbTx8hNd0,CLANN,44,87200,0,
+489,3Ru5n2T3JIrjnSZhf2rinv,Braden Bales,47,87191,0,
+490,3jmxkI8Jhv8bHOd2qSiU9j,Serena Ryder,42,86943,2,indie rock | folk rock
+491,4XMc1qHObZ7aXQrH5MmbjK,Busty and the Bass,48,86611,4,soul | electro | hip hop | ska
+492,1joqsAPOg4vW2yn2BrEtzQ,Roxane Bruneau,46,86353,3,hip-hop | soft rock | pop music
+493,18TNVFTJ6WfeicsMRrdJHI,Metz,31,86251,9,post-hardcore | noise rock | punk | alternative rock | grunge | noise | punk rock | rock | hardcore punk
+494,0UJdwlfezi0xwt7z7HPpsO,Mcap Steve,36,86213,0,
+495,5ikWl4mjoiFlLPvkFRZETq,Trevor Morris,55,86208,0,
+496,47cHAE0NFwzGOlc3L4oszT,Enima,53,86014,4,drill | algerian hip hop | canadian hip-hop | rapping
+497,0hrMKLqgNEIemiF4Ag8dTI,Sophie Powers,51,86004,4,alternative pop | glitch pop | hyperpop | pop punk
+498,0ixiCtcREt9RRn5M92GWVu,Opal In Sky,38,85898,2,deathcore | metalcore
+499,3v9wPA58IVrX2dg6AjSPgi,Virginia To Vegas,47,85816,1,pop
+500,2M1EOE4J6tnaLCfMhE3eFq,YonKaGor,51,85468,6,pop | swing | jazz | rock | pop music | independent music
+501,5Ui0TOcqUVmXQORMMkMaD3,Xana,53,84855,5,pop | rock music | dark pop | independent music | lgbti+ related media
+502,6bx5jeXP6LSRVY29adUFdB,The Flatliners,42,84487,4,punk | punk rock | ska punk | skate punk
+503,7E8gU2qkctwGqHBizPRH9A,AsapSCIENCE,47,84461,0,
+504,5ziVRv2caoBDNG2fythJ2n,Burton Cummings,37,84431,3,rock | soft rock | pop music
+505,1xU1V8I8pFrMOjtuSmjPBs,Love & The Outcome,37,84120,1,contemporary christian music
+506,3uZFBSsMiooimnprFL9jD1,Snow,64,84000,5,dancehall | hip hop | reggae | hip-hop | reggae fusion
+507,3k0HFz1mMtmsaWYsX75MiW,Daniel Bélanger,45,83401,4,dance | electronica | pop | pop music
+508,3IMC79WXhjXUkDHhpsSN8n,FouKi,47,83157,5,hip hop | reggae | trap | hip-hop | quebec hip hop
+509,7aB2KbM3pphL9mU3dXbyh2,Far Out,47,83154,2,dance | electronic
+510,6N1GBr0koYYU0W59ECgg5u,The Theorist,47,82960,0,
+511,67pQ8Yr09zDDzzwWw3EG9R,Martha Wainwright,48,82922,4,contemporary folk | folk pop | singer-songwriter | folk music
+512,11Rb0Ax3Q2dZJ7jNlOvxxP,Paul Brandt,41,82843,2,contemporary country | country
+513,59c59jqSTrVDZhSyrnaCLz,Madgal,32,82773,1,pop
+514,6nXco5Q3cJJ0ZutnBOsSpq,MacKenzie Porter,59,82267,1,country
+515,37lYaYPWOHjKXBD33S6LNv,The Reklaws,50,82043,2,country | country pop
+516,1DCRoiKOntBEezKXznDca4,Current Swell,47,81601,6,blues | indie folk | indie rock | reggae | roots reggae | ska
+517,3I6KMDdmPiLE5UQ4XF8Kpl,INFEKT,43,81143,2,dubstep | electronic
+518,6o5wSBDuLpn2vRpPvGuGBy,Dj Smokey,46,80763,3,hip hop | phonk | trap
+519,2uHlq6ERoXk8dqRZmq2OEr,Jean-Michel Blais,52,80660,0,
+520,0zi2OowIfzNqUQiuUVyGLs,Main Source,34,80649,3,hip hop | boom bap | east coast hip hop
+521,2rdSCmWgrIWA8pmwhS1T2k,Vandelux,58,79774,0,
+522,6VOaUBrKfzd49nIAzjVKmm,Brett Kissel,47,79757,3,country | rock | country music
+523,6ynSq3csnauyqZeQgfuWWt,Downlink,36,79421,2,dubstep | electronic
+524,1aftUCES5zD5xXI7O9ZF9F,Jann Arden,44,78252,2,pop | rock
+525,0v6gOfGBclTSGu6agfXb23,The Rural Alberta Advantage,41,78158,1,indie folk
+526,6cZqUJFOubd93SOH0yDHRj,Funguypiano,33,78057,0,
+527,332mFY6yBda91AsIOSKirG,Planet Giza,48,78039,4,funk | hip hop | instrumental hip hop | jazz
+528,6xgvgzXNv3ymcITXTrxRaA,ELIO,49,77957,3,alternative pop | contemporary r&b | electropop
+529,3fzExoQtGmGs8w7ba2nTJc,Éric Lapointe,45,77911,1,rock
+530,3zEJAyZ1qSHSx9936UfXuM,I Mother Earth,36,77815,3,alternative rock | grunge | progressive rock
+531,39ZEMGRv3pIYTYKEhr4Abu,The Weather Station,46,77153,5,indie folk | art pop | folk | folk rock | singer-songwriter
+532,6zmMGBnFE2DCkAxaCVULRP,Pierre Lapointe,42,75902,2,pop | chanson
+533,4aLij7W6aqtpsRriCSjGLq,Koriass,44,75757,3,hip hop | pop rap | hip-hop
+534,2EzNKTHTCUaHUkKaNFUH8d,NorthSideBenji,48,75033,0,
+535,13XMB4VG3ioT5OfHLOy22R,Nirinjan Kaur,47,74868,0,
+536,0Geq9Y20DjOlUjvmFZtzGx,Jill Barber,57,74746,5,chanson française | folk | singer-songwriter | folk rock | jazz
+537,5S0AJvE9NB1kGrXRfYh690,Daniel Lanois,50,74445,17,alternative rock | ambient | ambient pop | breakcore | rock | singer-songwriter | rock music | experimental rock | folk rock | new wave | ambient music | blues rock | art rock | acoustic music | folk music | pop rock | blues
+538,3WC4zw6QqkpKgs9rqk6ot6,K Money,40,74016,0,
+539,5ByjU6oarxRC2Y85JpKx1n,Dan Mangan,42,73915,3,folk | rock | indie rock
+540,2HgKf6VcQtGmAKpNXidtiC,Dallas Smith,46,73334,2,country | country rock
+541,1K0Gi1qUFGSyZUFXvJF4F2,Jon and Roy,56,73326,2,folk rock | reggae
+542,1jH2JkQvdH6R63yORA8GTd,Exciter,28,73113,4,speed metal | thrash metal | metal | heavy metal music
+543,5Npr4HpRE8YlsisRjN9T8h,Philip Sayce,44,73065,1,blues rock
+544,255w1O3tp19jnUZPI6cMVL,Benjamin Dakota Rogers,42,73057,3,folk music | country music | blues
+545,19GI8I4UhSpBl8Y9XpKyT4,Sophie Milman,39,72648,1,jazz
+546,5vQfv3s2Z2SRdPZKr82ABw,Dzeko,58,72567,4,edm | electro house | electronic | house
+547,1aVH8BgQhW8TT5hgNGwLc7,Karl Wolf,38,72435,2,pop | r&b
+548,3GM5cpCBadq2PMHjFoEvhK,Loscil,40,72226,5,ambient | ambient dub | electronic | progressive electronic | electronic music
+549,3z3xPw2NyqrZgITJS0Xvs4,TJ Porter,33,71985,0,
+550,7Gsu15RkjjdKhMecdRpk9x,Art Department,26,71729,2,house | house music
+551,2r3A0lVppaYaTz2ttY1Jws,Maurice Moore,34,71713,0,
+552,1ahN3WDDULKaAQs7ZUrGNP,Sloan,41,71668,1,power pop
+553,0V0XsSn8lNPXAEEFG292iX,Alicia Creti,47,71543,0,
+554,3fuxStOqQv8TiytHeuGiE8,Delaney Jane,52,71517,4,electronic | dance music | pop music | electronic music
+555,4wMQTWavQZgr8ySlo5s2Tt,Isabella Lovestory,50,71425,0,
+556,4EnymklUyqZwvmHQGlRssl,Saya Gray,57,71112,3,alternative pop | electroacoustic | electronic
+557,41y1iPh0WqB7tyGdzyeinZ,Blue Hawaii,44,70948,2,electronic | ambient music
+558,7dqQORpq3dlRfhgMIO58uV,Marianne Beaulieu,44,70925,0,
+559,0xD6n0wj7aqV5g5LcRNBUd,RIELL,56,70883,0,
+560,3q9nybxzbSHsesDBHUlP4c,Coleman Hell,44,70654,4,alternative pop | dance | edm | indie pop
+561,1FHDMgGdmIP4IsoFkAwbS0,River Tiber,52,70554,0,
+562,0gNkDUN42nBxKOcpoF7iQ4,3 Inches Of Blood,37,69870,2,power metal | heavy metal music
+563,6GmanMVkSuu0Dsn86ZW9lK,Skye Sweetnam,29,69819,4,pop rock | rock music | alternative metal | pop-punk
+564,5ybU1P0ufoGH5CMclUKebd,Ruby Waters,51,69689,0,
+565,2Au2mS47rMRkqbU4XJqKMh,Bedouin Soundclash,43,69608,5,alternative rock | indie rock | ska | reggae rock | reggae
+566,0gbJdZ0gqf7y9NnCbfV3vp,Elsiane,42,69172,6,chillout | downtempo | electronic | trip hop | dream pop | electronic music
+567,05C3EDw4Rf0qMhrdjFKncL,Fucked Up,34,69070,3,hardcore punk | post-hardcore | punk
+568,1tdHPEu7gU9axrfswtGmhL,Seycara Orchestral,42,68535,4,instrumental | jazz pop | lo-fi hip hop | orchestral
+569,1I7oHjCjMrMUz66v67yJJu,Joshua Hyslop,48,68317,0,
+570,5R6GD31ZP8YPGIlt73Madf,Robbie Robertson,43,67977,9,rock | roots rock | singer-songwriter | heartland rock | world fusion | rock music | folk rock | rhythm and blues | country rock
+571,2iHrc69sZgyWFBAhLpS3oH,Meltt,54,67890,4,alternative rock | folk | psychedelic | psychedelic rock
+572,4b99uGDv75xD1n2QHuPRDN,Jessy Lanza,35,67864,1,synth-pop
+573,5x9UA1g9OYt1wCyPb0YN8l,Ariane Moffatt,41,67832,2,pop | pop rock
+574,3GKdEPHUSBp3iNT4SG2Med,Luca Fogale,46,67778,1,pop
+575,7oRT0oC3vhUGQJCL6CYYzk,Cat Clyde,44,67680,0,
+576,1WudHeuEN3d18SXVos95mc,Do Make Say Think,33,67384,2,post-rock | instrumental
+577,3SvCpwSeoWCcjfo8zjPZKB,Autoerotique,51,67315,0,
+578,6o52orvClP7ba1qV4zMVlg,Moontricks,47,66981,0,
+579,4sh4MHP7lhrSUakxwZzwqz,Bruce Cockburn,43,66753,6,rock | folk | jazz | rock music | folk rock | folk music
+580,3O96LSvlQrNeKpZ8FuZkEk,BK,48,66617,0,
+581,2LgklPXmvWVOQfzPVkuChg,Scott Helman,43,66545,2,indie rock | pop
+582,3d5yBCe5SBKkJnWvl9GB7r,Nick Johnston,38,66450,0,
+583,2iG6QPoQAVjR93cWyMKqen,Vincent Vallières,40,66382,2,rock | rock music
+584,5eKwTB9ociIYxmAsVR0kXp,Ben Caplan,38,65914,0,
+585,4fmvA5uVlZUNsje29D1PaW,Milk & Bone,40,65455,0,
+586,0QTnH6UEP2jbZEVO6g6Vfe,Said The Whale,35,65387,2,indie folk | indie rock
+587,0J0xSsfGVwCJJ8YXEMwBHL,Cepheid,41,65274,1,metal
+588,7JRs0G0kHZTBs0Lo7qOjL8,Dirty Beaches,31,65059,5,ambient | experimental | hypnagogic pop | lo-fi | neo-rockabilly
+589,3EZWlSBWlPsC8lCI2Y36Gl,K-OS,43,64951,7,hip hop | alternative hip hop | rock | hip-hop | funk | alternative hip-hop | reggae
+590,7xJVICbAWizNBKBD3mRWjF,Marie Davidson,45,64633,3,electronic | electro | pop
+591,7x4So74vIUx3DaLk93JCFf,Kathleen Edwards,40,64298,3,folk | folk music | alternative country
+592,16T3el1CEjX49qFA7UT2n5,Snotty Nose Rez Kids,41,64182,3,hip hop | trap | hip-hop
+593,7x7rCZwlkVvRGOQVeDqND8,MALFNKTION,27,64017,0,
+594,0ETOPq7bpPG7rxYsV0MEzu,Samantha Ebert,51,63623,0,
+595,3E5bEHs7YziZG0ELHmYnHl,Kurtis Conner,28,63546,0,
+596,2bhtSpyMNiPZJlkisy4T9G,Carcosa,42,63504,2,deathcore | death metal
+597,2ON3fLFbL1rHfHEjeYNKsO,Amanda Marshall,42,62623,1,rock
+598,0BOXARfvlX6FdiyMJUUn1Z,Story Untold,46,62618,2,pop punk | pop-punk
+599,7mX72Bq2iXNr8fZdu23fQL,Boslen,44,62527,0,
+600,5ifXprV3Ehe3xSTObbk16Y,Labess,38,62476,0,
+601,1Ss8sy3C3XXQgxYRwjDln8,Ralph,34,62461,1,pop
+602,3LwiPwIJNshV4ItekGcIMo,8485,45,62347,11,hyperpop | pop | digicore | experimental | electronic | electropop | glitch | glitch pop | indie pop | synth-pop | experimental music
+603,3M8JKaNdIRChzvxVK1XxKm,FLEECE,36,62211,2,indie rock | neo-psychedelia
+604,3bd5EpE5vC93GJT2u0fx4n,James Labrie,29,62195,5,progressive metal | heavy metal | metal | progressive | progressive rock
+605,1w9VjfHGE5qPLJQy3dKups,Gord Bamford,42,61994,2,country | country music
+606,7blkMNJv8n9ceP9zlA4W2U,Shawn Hook,39,61804,1,pop
+607,47YTOUaDKlPoDHr00r5Wu2,Get The Shot,43,61594,3,hardcore punk | melodic hardcore | thrash metal
+608,186IEnMYqWBPOAFn78wTPB,Aliocha Schneider,59,61485,3,chanson française | folk pop | indie pop
+609,77Rj6PHmQJFb8nbSH62y68,Owen Pallett,52,61348,3,experimental | indie pop | baroque pop
+610,6u3PN3PCsWLGsw1OffKQ2F,Lou Val,40,61175,1,r&b
+611,0TZExq5Dma8hecEIAKwQYA,Cindy Lee,41,61168,6,experimental rock | hypnagogic pop | lo-fi | noise pop | post-punk | slacker rock
+612,0oNT7doR0CV9mAXYDSk8Tx,FLOOR CRY,46,61119,3,bedroom pop | indie pop | lo-fi
+613,5KkD8xu03OtqjuUJXKBPBl,Young Spirit,42,61113,0,
+614,0dns940bo2pILe1Flk0WH3,Patrick Holland,44,60837,3,electronic | jazz house | lo-fi house
+615,5oxTKyMgf6POnzlqM1mduA,Platinum Blonde,35,60205,4,new wave | power pop | rock | pop rock
+616,5bdLfpk3TpFVwrlHWmPL55,Sofia Camara,58,60040,0,
+617,2heZLxgJjmZjVPO0gZsscb,Mes Aïeux,37,60029,2,néo-trad | contemporary folk music
+618,2GCHfAuitdlOYPjRrgPhI6,Blood Ceremony,28,59713,9,doom metal | occult rock | progressive rock | psychedelic folk | psychedelic rock | hard rock | heavy psych | metal | stoner rock
+619,2cdnxq3gRcJudFLmWhDTQp,Beau Dommage,38,59617,2,folk rock | progressive rock
+620,4R0EwsTKt1LIFcdezmuezM,Grandtheft,35,59326,2,future bass | trap edm
+621,2iuqXpyyC67z6S2pq2m0gV,Basia Bulat,42,59311,3,folk | indie folk | singer-songwriter
+622,2QnCvSa46mN4Wi4gDVdnso,Johnny Reid,41,59117,3,blues | country | folk
+623,0c4fpXIFPFNve1CxmGgXQf,Gob,43,59110,3,pop punk | punk | punk rock
+624,0BJeP79i5wKgCqsEEiQ7G0,Helena Deland,49,59031,7,folk | folk rock | indie folk | indie pop | indie rock | pop | singer-songwriter
+625,4ldpayfBpr5si9T5bDQ5vA,Alexz Johnson,27,58871,1,rock
+626,1VrpL9mx2a6WRolLh7mHrE,Wintersleep,38,58859,0,
+627,3uUcdriXzvaQapjo3a4DZR,Cristobal Tapia De Veer,59,58809,6,ambient | dark ambient | edm | electronic | experimental | psychedelic
+628,6sa0lNcq7YdXNnQKZHFb0D,biosphere,47,58808,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+629,38vVrIl7XQVwKEg9lvuygG,Calling All Captains,35,58659,1,pop punk
+630,2gWNtwxO5mOAmjE8EWw2qt,USS (Ubiquitous Synergy Seeker),41,58643,3,alternative dance | drum and bass | electronica
+631,597yzFFRvWnxCtDInHwciZ,Chad VanGaalen,27,58372,1,indie rock
+632,5cX6PE94aP77FQP0YVHNPX,Aaron Pritchett,34,58175,7,alternative country | americana | contemporary country | country | country pop | folk rock | roots rock
+633,6C6ihkW3hujy6POn6CDlxQ,PRINCESSBRI,20,58170,1,emo
+634,5KbEFz293OMDqqk9ajZKZV,vbnd,53,58134,0,
+635,4YsjYDobnm0mf2tB4I9Zya,Lisa LeBlanc,38,58111,3,folk | singer-songwriter | traditional folk music
+636,4BEYBN6NCPrFk3sOLMTby3,Majical Cloudz,40,58070,2,electronic | indie pop
+637,0SwVn4s8PdhY9XQhi9SetC,Carolyn Dawn Johnson,28,57886,0,
+638,3cS04S9ChhEClgDghrhOzg,Stan Rogers,45,57844,2,folk | singer-songwriter
+639,2YqKOT955onYp7NLWySVZ6,Casper TNG,43,57840,0,
+640,1BAdSa5cdtCNLbvT7gWmtJ,Conro,46,57739,0,
+641,4x2kecgGRpDooou3CIYnlr,Les sœurs Boulay,39,57681,4,country | folk | pop | folk music
+642,12YY9wgi8ufdP5iw8RggVO,Threat Signal,29,57548,5,melodic death metal | metalcore | groove metal | industrial metal | progressive metal
+643,3CiuuHKIxxJPoNRvF94GtR,Veela,49,57488,4,drum and bass | electronic | grunge | trip hop
+644,571aCWzg7bObPJl5RAs0ZZ,Devin Townsend Band,33,57312,5,progressive metal | metal | post-metal | progressive | progressive rock
+645,5oLxJrktO7kOEJANS6nkZB,Alex Lustig,46,57284,5,alternative hip hop | ambient | electronic | grime | hip hop
+646,6hha7AM7ao3kNpN0VwOXgD,Redlight King,42,57233,1,rock
+647,6q72NwO3LCZ2WNKkDKy5va,Harem Scarem,42,57211,9,hard rock | alternative rock | aor | glam metal | grunge | post-grunge | power pop | progressive metal | progressive rock
+648,3g92p1YpivbOqVLiYVd4Yk,D.O.A.,32,57175,2,punk | hardcore punk
+649,3r7VhSKMedZrOa3zCD3e7X,Traitrs,46,57062,2,post-punk | coldwave
+650,7gZRUp2WL6r11PXTv309P1,Alex Cuba,48,56910,2,latin pop | afro-cuban jazz
+651,2TV1zBJZ3hQaJpTt46DBIc,Cole Rolland,42,56884,0,
+652,33iW4ezRFw7H7i4OXmILci,Satin,35,56644,1,pop
+653,4fPl9Aa0FMkATDiA7AnBNM,Wine Lips,43,56318,7,garage punk | psychedelic rock | garage rock | psychedelic | punk | punk rock | rock
+654,5VKmfBc2pR80IxYoC1gHyH,Like Pacific,30,56020,4,punk | pop punk | emo | pop-punk
+655,5hW7RukGK6ErG26zM3Sfzl,Kobra And The Lotus,31,55849,2,heavy metal | thrash metal
+656,5R1cUyk9ysrruOo4ErpGjg,LU KALA,49,55781,0,
+657,6JhWoD4lxBqIkSYfhrWMDx,Marc Dupré,38,55720,1,pop
+658,7ym3CMfXJCuyIMf60Vm9Wm,Structures,31,55569,4,metalcore | djent | progressive metal | progressive metalcore
+659,0q9gV5iFHokttrI4WBuRQu,Émile Bilodeau,45,55391,5,folk | singer-songwriter | rock music | folk music | blues
+660,3RosuARXNIOfNYoJXR7fzA,Tobias Jesso Jr.,34,55096,2,indie pop | indie rock
+661,25s9H1JQmTu3iuFzpXWUIg,Stephan Moccio,60,54806,1,classical crossover
+662,7JU13ATc2v3kzIuSqNNPWN,meat computer,45,54681,3,cloud rap | digicore | experimental hip hop
+663,2gaWNB3YrlTc0KRlHNqhol,Paul Rodgers,33,54478,5,rock | blues rock | hard rock | rock music | blues
+664,5sGy7zfcUWYPh3wHbyz4fn,Marjan Farsad,35,54447,1,pop
+665,4LOZt2Vt1xqIWRCVG4v6tV,Shawn Desman,43,54386,3,contemporary r&b | dance-pop | pop
+666,2Hkg1gn2Hpar1sVP8adtNp,BRKN LOVE,47,54270,7,alternative rock | blues rock | hard rock | indie rock | pop rock | rock | stoner rock
+667,1RUYZZ0nOP43qnDtey0cKd,I Hate Sex,39,54268,1,screamo
+668,2nTzAHwCk0swkDdIPj2FIP,Jade Eagleson,48,54235,1,country
+669,2GE6MAdyGzeXpY9TwIYd3l,Teen Daze,38,54208,8,ambient | ambient house | ambient pop | balearic beat | bedroom pop | chillwave | house | indie pop
+670,0Wv8mXdyQifZvmp6SKXRwr,Dan Gibson's Solitudes,56,53864,2,ambient | new age
+671,10tvYvaoSO32hlvu3NrrPC,Dominique Fils-Aimé,47,53807,6,r&b | soul | contemporary r&b | singer-songwriter | jazz | neo soul
+672,5heEwugc3JGxjIIivDEAg3,Obey The Brave,28,53806,2,metal | metalcore
+673,1lUgVZBGL1Ejxm7r1FBnBG,Streetheart,36,53783,4,rock | classic rock | hard rock | rock music
+674,51hAPClmrwe6oa8aXLsbq7,Red Handed Denial,33,53780,3,metal | metalcore | post-hardcore
+675,5BSPl6yCVGvrCyKUp2peGM,Hildegard von Blingin',41,53695,1,bardcore
+676,0FvgCHaMG7KL6M83yJuhmL,Stephen Walking,41,53406,1,electronic dance music
+677,6LLYwvo2N1nDcUvyw9XPGN,The Franklin Electric,45,53194,2,indie folk | pop
+678,0BBwlSQvHHtahgYpLj1wJE,Shaun Frank,42,53131,4,edm | electronic | house | house music
+679,4DTbdShHu2RPYEEMUp2XWV,Anjulie,57,53025,1,pop music
+680,5X1JzPIIonP3u9lA580pPT,Francesco Yates,63,53021,1,pop music
+681,5GJWwpX2tnOruZviItXvM6,William Prince,42,52956,0,
+682,5Bo5WRNdz8ZOSVA6nJs5M9,RAAHiiM,44,52872,5,alternative r&b | contemporary r&b | quiet storm | r&b | soul
+683,6okAv2ACUPrUrwux2B17Rc,Alyssa Reid,42,52860,2,contemporary r&b | pop
+684,7hHwwhjG9V3HkHZoPsJB5Q,2Frères,45,52812,3,folk pop | folk rock | folk music
+685,5E2FPuRWzBojRkL6CwyBzw,Beneath The Massacre,25,52709,2,brutal death metal | technical death metal
+686,0mEF6nwliNqJuMldWFPuvo,Land of Talk,37,52564,2,indie rock | alternative rock
+687,1Z2aqwlKmotGmI3wjJnY93,arya x,54,52530,2,dance | electronic
+688,0A8ej3hXTozbQAMhcU8RNb,Adam K,47,52444,0,
+689,1zFGR4NaBbCDBGwifPKGfM,Tomb Mold,27,52377,2,death metal | progressive metal
+690,3KEb1kbIZN5jumsjFEWgSW,Tal Bachman,56,52272,3,alternative rock | rock | rock music
+691,0i4M8k5IcQpiEH6nBMdfPT,Haley Blais,38,52173,0,
+692,3b6TinIPahsS8iSCYAeinr,Galt MacDermot,53,52138,0,
+693,6S4WAihWktrOYeJdslsjcM,Daniel Lavoie,46,52066,1,pop music
+694,6fSNDuge2fLINdnCCbpZx6,Omar LinX,46,51822,2,hip hop | hip-hop
+695,6Y2m4AEOS9JFrsK2goyg7T,Babygirl,41,51687,3,dream pop | indie pop | pop
+696,6ApzBusQnGyfdiQ63CBLon,Ginette Reno,34,51603,2,pop | popular music
+697,0esldOhgJb5AkjUre9EgLk,6ixbuzz,43,51273,0,
+698,235ZVf4thM2FFfyE4ACwB3,Dan Bremnes,48,51244,0,
+699,4jZfJWTKg0oea9gn2EER4C,Geordie Kieffer,54,51237,0,
+700,1cEcF3RdBDSBjhF5Udcmdb,RUSSELL!,41,51208,3,hip hop | pop | r&b
+701,4sj7VQUlAl4Bkkxudd5h3E,Graham Kartna,45,51193,4,chillwave | electronic | experimental | vaporwave
+702,6eMqM0bpqakYd4EA857uD9,Down With Webster,44,51093,0,
+703,0QitJHI0ZwMa5F9TR6EYSl,Sylo,37,50675,1,bedroom pop
+704,3D3blX3lLE3BCMdo3SOMlB,Bran Van 3000,44,50594,4,alternative dance | pop | trip hop | alternative rock
+705,12WiIkK6iBWyRefeKpMaKo,ivycomb,52,50518,2,alternative pop | indie pop
+706,4zJBJBMBUDWrtXDgG5edS1,Norm MacDonald,36,50496,0,
+707,1DzQInbDVhE9Lh5s6T0DUL,Bishu,38,50449,0,
+708,3raES4AyYCX6XlbO6lEvco,Manic Drive,31,50446,0,
+709,0hhEcYduSsklQIaMFAgaMc,Gord Downie,31,50436,2,contemporary folk | roots rock
+710,3qfqqDpGv4XNfa3G0EfP9s,Savannah Ré,36,50415,2,alternative r&b | r&b
+711,69Lg4McXyOIjgODP8I3l10,Bob Bissonnette,45,50142,0,
+712,5ar4zFgUQG1RsH8nhmjOeM,Robotaki,41,50059,2,edm | electronic
+713,2gzH4rGNFJeNg13yv2uI4L,Jon Bryant,48,50004,2,folk rock | indie rock
+714,0jM4IKp6YlTxq8tNDH9fX3,ATTLAS,38,49995,21,dance | deep house | downtempo | drum and bass | edm | electronic | electronica | future bass | house | mathcore | melodic house | melodic techno | organic house | pop | progressive | progressive house | rock | tech house | techno | trance | trap
+715,5mzB7lyql8vF1CFjZ5tGuQ,Derina Harvey Band,48,49780,0,
+716,2zZ8py1CLFzH10bc2unTpn,Richard Desjardins,38,49778,2,rock | rock music
+717,5Vby8ALwGN41v2nXpu2TSO,Melissa Laveaux,43,49558,1,indie folk
+718,2RhRT6DNOVoDTfS0rG31pZ,Project 46,37,49523,3,electro house | house | progressive house
+719,1VmTG1NmumTwTIOGbew6gH,Esthero,41,49488,3,jazz | pop | trip hop
+720,732h1QEXVf21E1QTOmOAQY,Gowan,35,49412,3,hard rock | progressive rock | rock
+721,0pWpQhmg5KRsyo2Y6QRtc7,Brian Doerksen,41,49333,2,praise & worship | singer-songwriter
+722,51etCwhy3kaQLY5Tj06PW5,Cody Ko,34,49307,0,
+723,1KMHmX2PgvEl1nFzFmEdcZ,Kaïn,43,49254,1,folk rock
+724,6nPggL1KGOD5Ba0yK0cxmb,FM Attack,37,49214,1,synthwave
+725,52ue4x5xVjLx4cw2HEXMhi,Hey Rosetta!,31,49202,4,indie folk | indie rock | alternative rock | rock
+726,16aFAW8bLL83CmrOEfDEx0,The Bilz & Kashif,50,49191,0,
+727,2HnpdXm17xsrVYtmsf7CHM,White-B,48,49163,1,hip hop
+728,6wyGyjn9ixZDXBwcapqapJ,Burna Bandz,47,49158,1,hip hop
+729,6jeg7JBX9J9097esK752iR,Smiley,49,49002,7,dance | hip hop | pop | reggae | trap | hip-hop | trap music
+730,4FHtVj8v4il9h5HRQ4Ib3n,12AM,36,48929,0,
+731,5TvdGhdmRObqOkU6eGfXb5,Preston Pablo,59,48774,0,
+732,5dtbsNKCK6Q9yZzdhZpaqW,Sean Leon,46,48770,4,alternative hip hop | hip hop | leftfield | underground hip hop
+733,2CgysNw5B7rFNRtRjQbPZ9,Ryan Hemsworth,39,48742,3,electronic | hip hop | electronic music
+734,6UTUjmko5raD927Hbx960a,Jackie Mittoo,37,48698,8,reggae | rocksteady | funk | ska | dub | easy listening | jamaican ska | roots reggae
+735,3L7svRFWE5kcIReq1uwC5J,Mikayla Geier,36,48662,0,
+736,2mGENPk4M4jtaf5D7fDi98,The Dirty Nil,38,48575,3,metal | punk | rock
+737,5F2L8tQs3nAcg9P4uxWufg,Klaatu,34,48428,5,progressive rock | rock | art rock | classic rock | progressive
+738,0MnazDWzh4tAnT5y4vWZFr,Crown Lands,32,48425,1,progressive rock
+739,5xwd7lKJeb2opUvYZnXFut,The Funk Hunters,38,48337,1,electronic dance music
+740,7zH1d81QnIKfrZ71VCnncv,Lenna,36,48265,0,
+741,2ndxSSEDxr0s9csEgGYMrE,Bernard Adamus,40,48140,3,blues | folk | country
+742,3KdqkzCC6uPPxW3ZV9vLtT,Félix,53,48095,0,
+743,5so7YSsRh7TGtWfkRZ2fbo,Termina,35,48077,0,
+744,6V6MyDcytW48stIykhH937,Skull Fist,31,48030,3,heavy metal | speed metal | traditional heavy metal
+745,6unIK8JFrGemCge3NIUDKE,Percy Faith,40,47985,1,easy listening
+746,6k8x9QgjJkEQ1xRIDYa0tU,Chad Brownlee,38,47794,2,country | country pop
+747,4OaSyxqlkp7aVpAZwF02QZ,SABAI,53,47564,2,electronic | future bass
+748,5FjTtbpfWj8SBN3SGjkY0W,Azam Ali,35,47401,7,classical | jazz | neoclassical new age | new age | persian pop | pop | pop music
+749,13WkWlzyPWxHSfnNQxPsFT,Hunter Brothers,41,47400,1,country music
+750,0p8vSmebVzAFzZTluQPvMy,CHVSE,36,47349,0,
+751,2jR6Lr47O21Iq7l5Bs2mig,Kristofer Maddigan,49,47292,0,
+752,1862NkVrufCFJZkZJMfftO,Robert Charlebois,40,47262,2,folk rock | singer-songwriter
+753,4wDDRTuUAWHiYtrvYsU0kp,Nomeansno,31,46971,9,hardcore punk | post-hardcore | art punk | post-punk | punk | experimental rock | punk rock | rock | math rock
+754,1KXSj6uiC8Wtl2wCckVmAD,Arm's Length,50,46925,2,emo | pop punk
+755,50b6p8UF5dHfvjaN3GduG3,Marc Houle,26,46819,3,techno | minimal techno | new wave
+756,3i6zP2x9GMBV3WyRzqQtM6,Spectral Wound,33,46799,1,black metal
+757,3NaMuUYTIGm6CC3YqTuTvi,CRi,50,46718,0,
+758,1E1u1P7Fse6SKnETGdo6XK,Evil Ebenezer,49,46631,0,
+759,6ZsvBr9pLJY16NqVRKO88G,Louis-Jean Cormier,39,46596,2,rock | pop music
+760,5wGox9x2iVERIeTJIQnFeL,George Canyon,31,46532,2,country | country music
+761,2dOaom01dm1MhNLnyHpWD5,Matt Andersen,37,46335,1,blues
+762,05kfnkzu8HdqnCdHHkJeci,Tim Hicks,45,46295,2,country | country music
+763,74EhQOxqIuZSj1wsMLQabN,Lou Phelps,41,46208,1,hip hop
+764,297Z0teiCkp5s9eneWROpI,Kasablanca,52,46165,10,dance | edm | house | melodic house | melodic techno | pop | progressive house | tech house | techno | trance
+765,6qAVoMGl7omcu0RhX1B3fm,The City Harmonic,30,46154,0,
+766,0VzoflxRgSVEWHYmCbMOJJ,Geoffroy,49,46106,1,indie pop
+767,5n4JXEQjauDsFSHTjhHkDq,Northern Cree,39,46063,0,
+768,1BmW7gk5sNUff7U3JEWqxa,Marie-Mai,43,46051,3,dance-pop | pop | pop music
+769,7MJSeuocRuASrNOZaYawlD,The Watchmen,37,45736,1,alternative rock
+770,0lF1vCOKBjs21HtxkGmWIm,Clay and Friends,42,45658,3,hip hop | funk | soul
+771,2dPIBvg7mU59dCTGjhPylV,Foxwarren,43,45537,1,alternative rock
+772,0OhbmRARz9nrChla8W2OGU,Molly Johnson,41,45505,7,jazz | contemporary jazz | jazz pop | rock | soul | vocal jazz | pop music
+773,1RvroR5di6EndZNcfNNL0d,The Little Sunshine Kids,61,45282,0,
+774,5rG00A9pRANrMDzVI3DrmF,DLMT,43,45229,2,electronic | house
+775,2bN5hXtWZXEIfnHO34eXfe,Beverly Glenn-Copeland,37,45120,4,ambient | contemporary folk | new age | singer-songwriter
+776,4KH3T3jZJtfFtNyfBqwUuu,Madeline Merlo,42,45091,2,folk music | country music
+777,7oJtghmTMHdQ49zN8uLSob,Harrison Brome,47,44931,0,
+778,4tF39UYlbBLqTo5JK3qX1u,blackwinterwells,42,44789,1,digicore
+779,0H307pF74X7H7kXOmDyYGU,GRAE,37,44738,0,
+780,10butpS2A0V5nRIu2YDrKI,Crack Cloud,31,44705,2,art punk | post-punk
+781,4dktzc5hWsQPqmovObGZIG,Tor,43,44695,6,downtempo | ambient house | chillout | dance | electronic | trip hop
+782,4uReB9HwMdEgwDXredJoVW,Katie Tupper,55,44534,2,indie pop | smooth soul
+783,09dDdtfi4mWLdC2BHOrIrl,Terry Jacks,49,44512,5,folk pop | pop | pop rock | singer-songwriter | pop music
+784,2lmWYYMM80tsoDES4aUB1m,Potatohead People,42,44426,0,
+785,62iEYJuqOpo6M5UAu4aw3U,dad sports,40,44340,3,alternative pop | alternative rock | pop
+786,1LLRRrE5gZ3964ThLvo2nu,Ouro Kronii,30,44246,0,
+787,47Jz2n2v5J4DydiDUp3NkI,La Chicane,42,44220,4,rock | jazz rock | lounge | rock music
+788,5ph9A8j6xyDlLNZTqYgNV1,Alicia Moffet,37,43685,3,pop | pop soul | soul
+789,7z29vXpa0PYA6mngEsWNXk,Dom Vallie,35,43642,0,
+790,5jxe5kzLkm5ICEy03BcLwo,ARDN,47,43548,0,
+791,71LY5vz7tLIHyUvmqQm52e,Azazal,27,43374,1,dubstep
+792,1wheYCHOG8jXrzyqvbEjKH,Spirit Of The West,38,43363,2,celtic rock | folk rock
+793,1JEhLfoNDGbqu40txdS8go,The Road Hammers,36,43312,2,country rock | country music
+794,5ANLE2tGUU9A9w2iqUPlSD,Lime,49,43256,4,hi-nrg | disco | dance-pop | new wave
+795,26ZHMzAarKcPwn4dL0tkdY,Plume Latraverse,39,43221,2,rock | rock music
+796,2wXBWJhbm1gfEVjyEEuhDH,Ron Sexsmith,38,43093,4,folk pop | singer-songwriter | pop music | folk music
+797,7185Q95lPFld0aoPqO6e0U,Blue Wednesday,56,42848,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+798,6YtlR8MLfO6azxwOKAvEi3,Pomo,44,42707,0,
+799,2Iyxo030DdKWKmhhEaS22p,Tedy,37,42689,0,
+800,4Js9qeA7KMFyjBYHEjFaeJ,Jonah Yano,44,42569,1,alternative r&b
+801,2qBGuYUZX53HN4Vk7Msjlc,Numenorean,29,42528,2,black metal | post-metal
+802,0IuE3Ne32K4i3BZBbr610a,The Tenors,39,42404,0,
+803,00hKB8cu5lyBE35ilxyP7v,Lillix,29,42334,2,pop rock | power pop
+804,0Y5Wgx4aNU8Jm4T9OxI22o,Money Musik,57,42161,0,
+805,7sk1rfSVKopRQf1fxSJLTq,Bleu Jeans Bleu,39,42087,1,pop rock
+806,5nrAu9uBcj8NcdZHo09qG9,Le Matos,40,42018,5,electronic | synthwave | dance | electropop | synth-pop
+807,37Hkw3PjSoS9k06WwMibM3,Elisapie,38,41940,3,folk | pop | pop music
+808,12A5ksM0yYvX6ULrJmIvQN,As The Structure Fails,37,41887,4,djent | metal | metalcore | progressive metalcore
+809,6othYuSBXua4Mx2EW0S67p,Lee Aaron,32,41887,6,hard rock | soft rock | cool jazz | heavy metal music | jazz | blues
+810,3lybdJ5QPH5NJolzMVKnLx,Old Man Canyon,45,41793,0,
+811,6QafnqFGVO80DazTYj5fAz,Québec Redneck Bluegrass Project,48,41783,3,bluegrass | folk | punk
+812,3lb6eJ0loEnughnoNfHXSR,Sweatshop Union,36,41716,0,
+813,0VlFTYaJsPHdN3Vb3EvBsn,Matt Mays,39,41642,1,indie rock
+814,2caaCPRmsp0wFF9utMxeMP,Ramin Karimloo,44,41624,0,
+815,2eiy8nxhJQnnBYMMXR6u5y,Ariel Posen,41,41609,0,
+816,1GjWNGbMtHDQ7CNYf2d7cw,Christophe Beck,58,41511,0,
+817,7jBfzxUkrHRmy6EezZuegA,Ex Deo,34,41381,3,melodic death metal | symphonic metal | death metal
+818,2mAb9JDF63azaglqA7c9bb,Robyn Ottolini,40,41339,2,country | folk
+819,4du3q8TIzsZxZZKdRT23Jg,Backxwash,35,41327,15,experimental hip hop | hip hop | horrorcore | industrial hip hop | industrial metal | hardcore hip hop | trap | conscious hip-hop | industrial hip-hop | nu metal | heavy metal music | alternative hip-hop | trap metal | punk rap | rap metal
+820,1n02UdnML6G4wR162YsSRi,Nikki Yanofsky,38,41208,6,jazz | pop | rock music | soul | pop music | contemporary r&b
+821,6JX35IQ1Yw84Yjzq2Y5p5i,Braids,29,41117,2,art pop | indie rock
+822,7vYe47XsRmlUuaA9ZSC9fi,Klô Pelgag,40,41066,1,baroque pop
+823,0nyc9SZGLITSOJASmTZsnZ,LEN,50,40984,4,indie rock | pop | rock | alternative rock
+824,1RdQK73ZgvXjkaBJkibE6X,M.I.M.E,51,40896,0,
+825,1pR1W2iWfLwtMK776UeIcF,Cult Member,59,40856,11,lo-fi house | outsider house | acid techno | ambient house | ambient techno | electronic | trance | techno | ambient music | house music | electronic music
+826,392WuM1Yb4QRI0GG4epyn5,Goldie Boutilier,51,40835,1,pop music
+827,1QiXZr91PL7BG5jT7j14uB,Dana Dentata,32,40809,0,
+828,2wYNzTzigUWAeVLaxeRrg3,The Planet Smashers,36,40763,3,ska | ska punk | third wave ska
+829,384YLF1kNQk9Ccl8pn7BSO,Matt Holubowski,36,40659,0,
+830,2Ci3Sflo2BfC77wTwn2hbH,Ramzoid,30,40648,2,electronic | trap edm
+831,19zQevA415Jm6ThEtIwVIb,ZABO,38,40525,0,
+832,5e9SnnT1mabuWwjwu6FrZD,Youth Fountain,39,40469,2,pop punk | punk rock
+833,6yBtoVjaVbLRaxnxlepboB,Alexis Munroe,42,40463,2,emo | alternative rock
+834,5Pd7zqwUqC1INMJAT2Df7b,Lost,48,40444,1,hip hop
+835,5o4dgimn1R07w1d2ZzpzpP,Limes,33,40388,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+836,3V8H59FqUdudlO1Fl019tg,Miles Away,46,40386,1,dance-pop
+837,2BLAzgwe8OzvLOPTZDBCtw,The Northern Pikes,34,40362,1,rock music
+838,2tKDLqWxsyXDmWoA4tHspF,Dr. Ozi,28,40251,3,dubstep | briddim | electronic
+839,54YpMpAIJC7FV2toZvVo5f,RYYZN,39,40243,0,
+840,1DIr8qPcgJS50FFNfC3nnp,Honors,39,40173,0,
+841,57VgMJ0yUybcQIppZESbw2,SWIM,55,40122,5,alternative pop | alternative r&b | contemporary r&b | pop | r&b
+842,2DLFxNQLAhejsOlcJLS0Ws,Slaves on Dope,35,40121,2,alternative metal | nu metal
+843,3rSpnCzb6wtsvZlGkkcHz4,Sumo Cyco,29,40105,6,heavy metal | punk rock | alternative metal | alternative rock | hard rock | metal
+844,5uTsMjH1CdE81ncmOnE4WY,Haley Smalls,35,40073,0,
+845,1icaufOGQKlDwcb5vhYHkP,Melissa Auf der Maur,32,40029,4,alternative rock | rock | rock music | rock and roll
+846,7nspbN0Rr5jTKLOqJoUnPj,Alli Walker,39,39992,1,country
+847,1qlafOeHOtRUZR4AOxlOkF,JORDANN,45,39917,2,indie pop | pop
+848,27n0OqRGBxVZWoQMkf3QHD,Loco Locass,36,39907,2,hip hop | hip-hop
+849,2GuMOJNCLkYdDGfgbJMP3v,Thornley,35,39855,2,hard rock | post-grunge
+850,0t2zcDFqWBe9E8AOv5opyj,Gage,32,39838,0,
+851,3RxjSLIz5osqOhGarH9lFV,Priestess,40,39814,4,hard rock | metal | rock | stoner rock
+852,38Cj253ij4uQ7Rce6tArIG,Ryan Harris,55,39794,0,
+853,0JnhdXEQfVjoY1OgwTExwO,MUNYA,46,39769,3,indie pop | indie rock | indietronica
+854,64tT0KKbU4AFWkO6v1VvXv,Bleeker,41,39577,1,pop rock
+855,3h3F1qpVfzQDCODlvMCQZm,Mike Tompkins,25,39577,0,
+856,34barrxpXhXrFSJXWKogMO,Plumtree,39,39516,4,alternative rock | indie rock | pop | rock
+857,6A2d6U7npV8B6suj2A5bVJ,Safia Nolin,38,39471,4,folk | folk pop | singer-songwriter | indie pop
+858,1BjaGDkxwa2fb2pSCXlFXb,Chet Porter,39,39299,0,
+859,1mVhi0LYM9U7DEZNrKyC0l,Geddy Lee,30,39297,5,rock | traditional heavy metal | rock music | progressive rock | hard rock
+860,1YFjpz13AtgmLfEo3CX8wv,Dariana,50,39080,6,contemporary gospel | gospel | pop | praise & worship | synth-pop | urban contemporary gospel
+861,5hOp5PaxAcdnaZtv4oqJCw,Kevin Parent,38,39077,2,folk | rock
+862,3L7JnVovGbYSUmRyqhXMYO,Fairlane,48,38989,0,
+863,6LjCtCPlOe8GkYz09XeQH5,Blasphemy,30,38879,4,black metal | death metal | war metal | metal
+864,2bYCvT1nqpbbspU5DZG5nA,Bogdan Raczynski,32,38835,4,electronic | jungle | techno | electronic music
+865,15lOM8PWY9pXQoURZwSZlK,Shad,32,38828,1,hip hop
+866,3vBiGAzipq0DcXDStBf8QW,Matt Lang,45,38810,1,country
+867,1pLZeUSXJwVVJSPhmBSwf6,JJ Wilde,37,38789,3,blues rock | gothic country | rock
+868,2MYkLaZHk1Fl0K0xqBK15Y,LeviathanJPTV,36,38783,0,
+869,0YAZ2nVxNnOeiGmNOxe8U3,The East Pointers,48,38750,0,
+870,0jczGxUB6EOlmuY7VbEtop,Kaminanda,26,38703,7,ambient dub | downtempo | psybient | ambient | dub | electronic | psychedelic
+871,2Gs4t6zBT69DSluLvaEBWK,ACTORS,36,38702,5,coldwave | dark wave | new wave | post-punk | synthwave
+872,4a32m0kHbxZm3V7jHpW60g,ill.gates,25,38688,0,
+873,4wM8eTlGUeleEqowJc2iiZ,Boys Night Out,34,38538,1,post-hardcore
+874,0BVWMc7JEHdh2Ku6xgKuYL,The Zolas,33,38499,4,alternative rock | indie pop | indie rock | progressive rock
+875,3DIk8KcmVKTr4uGw3AuCtJ,Rose Cousins,43,38399,0,
+876,7pM1ezvQrqGxzjulmx2rr9,Mohon Sharif,25,38353,0,
+877,1hBRkKV5vncXd6W1KRJ87U,Larnell Lewis,32,38341,2,jazz fusion | jazz
+878,7quDJwv2BxxaCkzeuLXzT2,Bruno Pelletier,43,38322,2,pop | popular music
+879,752rmY08pvHpub4FyIXp0n,Stevie T,24,38315,0,
+880,1byKIdu4GbAYNkwsrfN6mv,Gerry Boulet,39,38290,2,rock | rock music
+881,4e7DLHD3L0VvT1ubv5oq0w,YSN Fab,40,38266,0,
+882,6803XTpoywjl9e37yTvwt7,Frank Marino & Mahogany Rush,28,38244,5,rock | blues rock | hard rock | psychedelic rock | heavy metal music
+883,2kTXvMOmrHVjVewErG5kHD,Daniel Romano,35,38217,0,
+884,2iT2Fmot4VzWgdOTgp3j9M,White Lung,26,38157,3,noise rock | post-punk | punk
+885,57FbfTkxFU7crAkIEtioth,Bobby Bazini,40,38112,4,folk | soul | blues | folk music
+886,6eXJslu7IJJ6Ej8Czbd0iO,Reuben And The Dark,40,37983,2,rock | indie folk
+887,0t9i2yNpYr4QGde2gz8YVg,Alissa White-Gluz,42,37957,2,metalcore | melodic death metal
+888,51NIL49MVTWeXEC8LoVrQ0,First Fragment,28,37869,3,technical death metal | death metal | progressive metal
+889,7ymczLNmjz6AVMGApVNWbB,Vincent,40,37806,0,
+890,5HdEsw8d1ZGm49Aw7GWTuD,Girls Rituals,36,37771,0,
+891,2nGZqSJU7K5mkZCjxSlu5J,Roney,44,37576,0,
+892,56z9WF9quDfA4U6kcQrfQh,Marina Lin,33,37493,0,
+893,4RbkVdTJEHZEfppvxBD6Il,Jordan St. Cyr,48,37393,1,contemporary christian
+894,405mr7FXn2Owukvhlid2Tz,Moist,36,37372,2,alternative rock | post-grunge
+895,68HDLnp9oeBFmkT6trhkza,Ethan Hibbs,33,37235,0,
+896,3G9XTWY09egHqHlbRcP5cx,Jay Scøtt,50,37234,4,folk pop | hip-hop | folkhop | folk music
+897,1aTLhV7R5gUjrR60ubjz6V,The Mahones,35,37132,2,celtic punk | folk punk
+898,04p1jV00pBnrmh2rKl0jnT,Juelz,47,37026,5,dubstep | edm | future bass | hybrid trap | trap edm
+899,3QoFljZxcB1DQuP3WmYVJB,Why G,44,37005,0,
+900,0yv1W9HeASlBRyWrzRMhWh,Fred Eaglesmith,40,36996,1,folk
+901,2swucagr1tphnzQ3FcM54o,boggio,50,36981,2,breakcore | house
+902,30T39voTL4EiHKGNE0mQxO,Pomegranate Tiger,28,36970,7,progressive metal | djent | instrumental | instrumental rock | math rock | progressive | progressive rock
+903,6xHUXzrfhFgnIv86EBR3Ml,kai,63,36958,1,pop music
+904,5eI4MKl2BlybuVrLJGhEMT,Hampton The Hampster,38,36939,2,bubblegum dance | children's music
+905,2R2Yg2qPloNOTOfqxfXX7l,benny mayne,59,36913,0,
+906,2LwtcVTtqIvltD3kFtbE9V,Blind Witness,30,36893,0,
+907,6XC2sEBXW5xqpPSbYgMnvc,Sean Nicholas Savage,31,36892,0,
+908,14rl122F3uMCloqdEVV9WL,Elaquent,33,36770,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+909,0RyvcOVrlV86NmFz0MrG9e,Sarah Harmer,34,36757,8,folk | folk pop | indie folk | singer-songwriter | rock music | environmentalist | pop music | folk music
+910,1HISum1D6BwPt3SMXbZMLs,PhatCap!,11,36697,0,
+911,4mmbxcnICvLE3Z3FC3YFh9,Fred Pellerin,39,36593,0,
+912,0qpDBxRgLp6g0k2esJlUDn,Bearings,36,36516,3,pop punk | pop rock | rock
+913,1BeMe0yy4Sqo29rnqkZ1tc,Desiree Dawson,40,36489,0,
+914,08Uextujt6ZT2iQmSYAJfH,AHI,46,36481,7,soul | alternative rock | folk | folk rock | indie rock | r&b | singer-songwriter
+915,1rOI6HUtD1IR5lbXSbpwQH,Stompin' Tom Connors,40,36382,0,
+916,2NkpmkcWNxbWydBaETRfqT,Adam Gontier,54,36290,1,rock
+917,7aW0i5ASfG998fHzkNDniL,The Bros. Landreth,34,36267,2,alternative country | pop
+918,16cQ2AHfbk2c5DnMQhKHuR,Farya Faraji,48,36149,0,
+919,2iGQPw6XUqFdGqAqcXihfT,Chills,41,36047,0,
+920,44Wi4QHWK4CzACCqCyxo3x,WE ARE FURY,43,36010,1,electronic
+921,2S0WpGRnEPyS5OuMp3KOEo,Tebey,43,35952,2,country | country music
+922,2oofDquWt9tMCETKAHmhlG,Mocky,38,35871,9,electronic | funk | hip hop | jazz | lo-fi | pop | downtempo | easy listening | lounge
+923,24OnVX6EYwtu7P3jpMenPY,The Kount,39,35828,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+924,4CJrJassgp2sYfvhNPKh9x,Soran,33,35743,0,
+925,6Rnp9z01jyCXbdynsTOQLB,ONI,39,35719,4,alternative metal | death metal | metalcore | progressive metal
+926,7MPnGqTzCsarDScihWka1x,3MFrench,42,35679,0,
+927,74inHHm78CyQJ7RsS9FKrk,Disko Warp,49,35638,0,
+928,7oJ1EabmX7ejrie3NBzn0p,Kacy & Clayton,43,35606,4,americana | folk | folk rock | alternative country
+929,17VaTNp7RfgYr5JAJKTqAv,The Wilkinsons,27,35602,0,
+930,2qoTSbeIlsvx28CEOTLkRb,Linda Chung,36,35594,1,cantopop
+931,0ZoYAbDGICaSPSfTTvworW,Tonstartssbandht,34,35530,2,noise rock | psychedelic rock
+932,5wCYmeBtrQWxKmOBsXx3et,Jess Moskaluke,42,35476,4,country | pop | country pop | folk music
+933,4lglBegCfNnjzAqs9DBQXm,Black Pool,28,35435,0,
+934,02odAcSXGSPTSO4P44Ztuw,Bif Naked,35,35390,2,alternative rock | rock
+935,7ba7eFah7fB6SbgnSufYBJ,La Bottine Souriante,40,35387,2,néo-trad | folk music
+936,04NOFvtSv6ElxAgVdXsjdt,Matt Forbes,30,35375,4,big band | jazz | traditional pop | vocal jazz
+937,51LdwFHCk1yoK1jELZ4VOu,Canadian Brass,33,35251,1,classical
+938,1a2yfRvULXWkUSvxJbkw75,K.Maro,53,35150,8,chanson française | hip hop | contemporary r&b | rock music | hip-hop | pop rap | pop music | electronic music
+939,5GHBk4xcO1UqlbyrUXv5dq,Alaskan Tapes,49,35121,1,ambient
+940,6bCUAD9TGLoCsB8syDpFhL,Stealing Eden,23,35115,0,
+941,1pQ5oAMGcFhkkuLqGJQUCd,Ryan Ofei,51,35070,0,
+942,16GQoyXkB6VHYa5bzsKDe1,Rachel Hardy,43,35057,0,
+943,4JyfkCTV9FO5Yipee3f9EI,Trans-X,48,35003,1,synth-pop
+944,0SVd0yQpJ6xcZ3vTKXUaro,Chxrry22,44,34959,2,alternative r&b | r&b
+945,2RBojylM3CJMcaQzNoXOzB,Nicholas Craven,47,34953,7,chipmunk soul | drumless hip hop | east coast hip hop | gangsta rap | hardcore hip hop | hip hop | instrumental hip hop
+946,2AHGXy73E91elgCPcDlboC,Joel Plaskett,37,34897,2,folk rock | indie rock
+947,2KjxvxgJvbwweNVRMSuIRG,Hoang,54,34879,2,electronic | progressive house
+948,5OH6mZ9jAWB8UnC1447H1j,Colin James,41,34866,6,blues rock | blues | jump blues | rock | rock and roll | swing revival
+949,5219GST9G7RU8RXXNqOTqv,OGR-Scintilla,39,34866,0,
+950,3TbFfHyWvQdppfL0TpWufG,INF1N1TE,27,34538,0,
+951,1ILgHQXlqAxKPwQZCJsSKH,The Curse Within,34,34240,0,
+952,3HShZ9OYr5GdhHI8DU9Yzy,Duvy,46,34154,0,
+953,6CcCAJi97tqh5OFAwy1THH,Wide Mouth Mason,30,34123,0,
+954,1cZNxWhPe9pKXdVZZdA9Bz,Kontravoid,32,34071,6,ebm | industrial | dark wave | electronic | gothic | techno
+955,3bO8GsqYe5H4xTkcP5ZUZm,Johannes Linstead,42,34063,1,folk
+956,5JrVokmullzV1zq8M8iP69,Leah,32,34057,3,celtic metal | metal | symphonic metal
+957,0G9qoAVEY16XVywzpxP4wP,Lubomyr Melnyk,26,34029,1,classical
+958,1OXZY2lnrbqKniVddXYipY,Soul Push,22,34003,0,
+959,0da2pDG05vWX87bHrrC64w,Ingrid St-Pierre,41,33917,2,chanson française | singer-songwriter
+960,1Bkw1ZbvkudC1lY4jTQSpU,Chantal Chamberland,49,33916,3,jazz | easy listening | vocal jazz
+961,638CPU1xRHUo6AmfZe3F2c,Eva Shaw,37,33899,8,edm | hip hop | pop | trap | hip-hop | trap music | pop music | electronic dance music
+962,0XqIu5uDtNZLHPf1eC97ls,Paul Piché,38,33875,1,folk rock
+963,50U1jrMV6FoddCGhjovDpG,Revenge,29,33861,3,black metal | death metal | war metal
+964,4rGzQTq5qCKLme91gDHBeh,Claude Dubois,37,33854,2,pop | rock
+965,10JL2s5aUztzFyURrFrxtL,Loukeman,45,33830,0,
+966,6833GgqHOy9y9Dqnsxko1u,Amari,45,33755,4,hip hop | r&b | underground hip hop | singer-songwriter
+967,3uZWq09EA6TKOR3wqJGVMx,Chikoruss,44,33693,0,
+968,1tRsdSvjwp34PDvcmix6SJ,Karma Fields,39,33678,2,complextro | electro house
+969,63CZNEytugjFnZBdjBmWc8,COTIS,43,33629,0,
+970,5mdiygu3OgrNzMREgzdy4j,2 Shadows,29,33629,0,
+971,6jbuMVAvWgoPxEb1wMglyz,Buck 65,32,33583,6,hip hop | alternative hip hop | boom bap | conscious hip hop | experimental hip hop | underground hip hop
+972,5VJPxda81cx3ZGltjWM36I,We Were Sharks,34,33502,4,pop punk | punk | punk rock | rock
+973,57GQLJX1O8guO5PVj46e6l,Les Louanges,36,33473,7,indie pop | electropop | hip hop | indie rock | jazz | pop | r&b
+974,2k67IAknAbf9ShxGNRU2wB,Salebarbes,44,33472,0,
+975,2WIb75pwIt78VCAhAtPObY,Tanya Tagaq,32,33404,2,a cappella | folk music
+976,2DC2KJDKwTf5RGfuWCzAkc,Azari & III,46,33275,0,
+977,1c4WjNh9IM9AlX5FO9dIUc,Kon Kan,39,33252,11,alternative dance | electronic | house | new wave | synth-pop | rock music | house music | dance music | pop music | hi-nrg | electronic music
+978,5QruqADxUmpzY0bT56039j,Dani and Lizzy,44,33220,0,
+979,2Mo8dJY6EXvu41mbsJ2vOC,Mia Martina,59,33212,1,pop music
+980,7aFKbKHCNNDNAG0jSmr9go,The Organ,31,33170,2,post-punk | alternative rock
+981,7moBZujRHUZsfdHu9eAkG1,AEMIA,21,33120,1,alternative rock
+982,4aej3kKLxSLM0WauTSfZ7k,Abby Sage,46,33090,0,
+983,7bsvnY2FZ7P4TR8DAxZzCM,The Surfrajettes,30,32970,2,surf rock | instrumental rock
+984,3stlWzoChlEtbdZAz6CNC3,The Four Lads,32,32907,2,traditional pop | pop music
+985,4WQwU51LUtrVrw0K8BMpAC,Jaguar Sun,42,32901,1,indie pop
+986,6PTy8QkZxHr7Thp8SPYE71,Mathew Jonson,29,32900,0,
+987,3zj5I53p6FGaoNqD9blYuz,Mario Pelchat,35,32877,0,
+988,4uaplzxgAkmohdv30bAFZo,Richard Séguin,33,32870,3,country | folk | rock
+989,3dN1EUAKOFCUBPFXRUdqKu,Rymz,44,32867,1,hip hop
+990,3CdvcTOH01EXzXu96afkSN,Yukon Blonde,31,32793,1,indie rock
+991,0TZ8Slkdu2G6nobZiDsNEj,Hubert Lenoir,35,32788,8,glam rock | pop rock | progressive pop | art rock | jazz | psychedelic rock | r&b | soul
+992,4kmq4NmMAD2EB24v6Il3qr,Sunset Rubdown,28,32728,1,indie rock
+993,5PGABhW8oXdQS6nINmDJ53,Doc Walker,27,32665,1,country music
+994,2XD4u7kuN3tfhR1mNdEFIy,Puffy L'z,32,32573,0,
+995,3zayLOSNLcQFtRrufIbMdS,Warren Hill,39,32522,3,contemporary jazz | jazz | smooth jazz
+996,4NCKwyk9WVY6YI81tRQTLA,Heather Dale,41,32466,1,filk
+997,2QkNXWhQoTVUMyS9OIDP0H,Ian & Sylvia,34,32439,1,folk
+998,0x8J72N9ilqcIZbWEKB8T2,Mychael Danna,51,32436,0,
+999,57Vnemieu10x71jR2UWc4o,MKLA,54,32368,0,
+1000,5I0593TTVPzkanWW8xsTns,Lunice,35,32348,9,hip hop | aquacrunk | electronic | glitch hop | hyphy | trap | trap edm | wonky | experimental hip-hop
+1001,24DYOmDNLWoZxLh1SbNpSY,Treble Charger,34,32337,4,pop punk | indie rock | rock | pop-punk
+1002,1jonOyRkfkvgd1MUyZtPgj,Alain Caron,29,32321,3,contemporary jazz | jazz | jazz fusion
+1003,4IEpQR24sUgq6BQw2MdZIy,GHOSTWOMAN,45,32308,4,garage rock | blues rock | psychedelic rock | stoner rock
+1004,48wt14F9gzlkNDRdXyJTQz,kmoe,43,32255,2,hyperpop | alternative pop
+1005,122qG4lB9vG6XCjrwJPnRJ,Royal Tusk,31,32233,1,rock
+1006,4I4taY0pRzBIGmIgsBqcrE,Rosemary Fairweather,40,32224,2,dream pop | indie rock
+1007,2YftJBwNPaJJMK5ORcHq8k,The Washboard Union,35,32182,2,country | rock
+1008,5s2RlLSGQMDvvQcv3dYtAB,Sass Jordan,32,32097,2,rock | rock music
+1009,2ny69EdJqymTDYCWkJGlt6,Shady Cicada,34,32069,10,hard rock | instrumental | instrumental rock | jazz rock | melodic metalcore | metal | metalcore | post-hardcore | punk | rock
+1010,5eYIGMKb2BdsIXbScrOPK2,Exyl,35,31966,0,
+1011,3ZNUlWnJXhcuBaTJGnOO8O,Dela,34,31965,1,hip hop
+1012,6LaK7jiyyNzB8JVhddxZxG,Belvedere,33,31948,4,punk | melodic hardcore | skate punk | hardcore punk
+1013,47gDsI3zhRtZPGK7Hv3uxm,SNFU,34,31947,3,punk | hardcore punk | skate punk
+1014,484bfoveqgHfx2VhNY4zzT,lentra,55,31897,0,
+1015,0SIFfM1SbfMzDXpzZZ8PVc,Alex Nevsky,39,31768,2,pop | power pop
+1016,0zNC9bOB7Hje24yEnFWfAr,Les BB,39,31701,0,
+1017,0ujJcXFGHsPI1zGj4UoTKH,The Brains,31,31651,1,psychobilly
+1018,1ZYRTJCj869ya07OpEAlGR,Unreqvited,29,31540,5,post-metal | ambient | blackgaze | metal | post-rock
+1019,4oGlqi5TaK8r8K50fQhUbe,Karl Casey,43,31534,2,industrial | synthwave
+1020,58GC9dMNrkr3geqeV6Tvyt,Lost & Found Music Studios,29,31519,0,
+1021,4Q5AMYQRVkVB3GZxjSK5BS,Zach Boucher,41,31469,0,
+1022,4BxPAlkpM9WCW8HkRLCl3J,Zombie Girl,28,31437,3,electro | electro-industrial | industrial
+1023,5qMf7CFNNQi7gb1WQb74Pc,Rowjay,40,31366,4,cloud rap | hip hop | plugg | trap
+1024,6CVur2iw4ExLNmsSGiATZN,Michel Rivard,34,31327,1,folk rock
+1025,3M9ouLHyB0kbob1tnQN4wE,Econoline Crush,32,31287,4,alternative rock | hard rock | industrial rock | post-grunge
+1026,39ONBEBBOmsAwyANl4tsPt,FKA Rayne,48,31262,0,
+1027,4Dj6yFk1Y4v6J4jZyhtrZ7,Emanuel,32,31191,1,alternative r&b
+1028,3IYryWetzBVax8oJPkgXMk,Marjo,39,31176,2,rock | rock music
+1029,3PSH5PsWfZQiD2wieKU0ss,Whitehorse,32,31086,1,folk rock
+1030,6sp0EZC05wbJUlY1h8oOUc,The Lost Fingers,33,31066,1,jazz
+1031,06vEAqcicwoSBw85e8biJx,Rêve,46,30998,3,edm | pop | singer-songwriter
+1032,2Z5B561ejdKl84k2jsbAbJ,404vincent,32,30996,0,
+1033,2UQ6mFkiLYy5VHRJnajQYT,Neon Dreams,40,30983,1,electronic
+1034,0YnrslYN9hfy5ZRCQUjMMt,Jesse Roper,45,30936,2,blues | funk
+1035,1UDjGxtS0sJPWn9Oc3M0Fn,Wheels on the Bus,51,30835,1,post-hardcore
+1036,7lHiOFpepHokhLTy6PNAL9,Kora (CA),41,30684,0,
+1037,2QoTOACSu8KOcy3YeyDLtN,Grant Macdonald,30,30668,2,country | spoken word
+1038,1ZBR8sri8ddYowXDENBwKS,Hannah Georgas,29,30666,1,indie pop
+1039,2yNAWB78hJG1gSrodV5QSP,Essaie Pas,24,30589,3,electronic | minimal synth | minimal wave
+1040,3YQOcYukzO6U1MjFcavDUE,Anciients,29,30509,3,progressive metal | metal | sludge metal
+1041,1znowipTv2C0PgcaulHEA8,lael,26,30460,2,alternative pop | pop
+1042,5N7DAaXV1EVXS8h2wyYrx2,No Joy,31,30444,6,shoegaze | electronic | indie rock | punk | alternative rock | noise pop
+1043,7BFfb40nQrs3xKRMGK1GrC,Henry Young,45,30309,0,
+1044,6qQ2if1od4FAg6ilAETwMG,Alaclair Ensemble,32,30244,2,hip hop | quebec hip hop
+1045,35kA48fjFobl8mvwr6wIJ0,Downhere,30,30239,2,rock | alternative rock
+1046,3OiQ1K5uuHHAjM9yd3Y0rn,Beyries,37,30233,0,
+1047,2dlCuzBPpSIeyY4ZCJBKGS,Bridge Music,43,30217,1,christian music
+1048,6KvuacOcxH22xWgQTAwxui,Peach Luffe,37,30205,0,
+1049,7cq0a4di5dOeKU8sicemd1,young friend,45,30179,0,
+1050,1GjVNyMzPjdBuip6Xanllu,Five Man Electrical Band,33,30079,4,hard rock | pop | pop rock | psychedelic rock
+1051,1UbA3tvm40VqUsiFlJaPCs,Matt Dusk,42,30077,2,jazz | vocal jazz
+1052,3HYpSvGctSamkShNEVX9gS,Jordan Francis,41,30077,0,
+1053,6ZbXEwK2HJD1puxQCCL9LW,Boom Desjardins,32,29980,2,rock | rock music
+1054,0FDlMMfT3tLEKM0QdEIHYu,Owen Riegling,49,29921,0,
+1055,1pzNRIDRT064HEdW1nG59c,Plants and Animals,29,29918,1,indie rock
+1056,6ztZs0FOUv1FqwSxsj11R3,Jean-Pierre Ferland,37,29767,7,chanson française | chanson québécoise | singer-songwriter | folk rock | pop music | country music | blues
+1057,3SfEKS85dj9v75ROsWJSiL,Bensley,43,29723,2,drum and bass | electronic
+1058,4N7EfXrDs4KJFXuN2BIuCT,Frank Marino,21,29679,3,blues rock | hard rock | heavy metal
+1059,3I33pakU01BuYZ5UyQ2A0i,KEN Mode,24,29624,5,mathcore | noise rock | noisecore | post-hardcore | sludge metal
+1060,5xfJLyvC5UElVSiMuLt1ss,Young Galaxy,32,29579,3,dream pop | indie pop | synth-pop
+1061,3NQRIqPwnKZJ4KLKGSkl2Y,Don Ross,32,29535,2,folk | new acoustic music
+1062,4SCWiQbJCMTHK737aNUqBJ,Little Symphony,72,29465,2,ambient | nature sounds
+1063,0q2WkTHTEczNf8wNq6MBRk,Khotin,31,29397,3,ambient | downtempo | spoken word
+1064,0zlAVWtDZKoSfDQprOg07y,Brenna MacCrimmon,36,29391,0,
+1065,06U7PNo4pPFgmTC2Yqr2Rx,Nicholas Yee,38,29327,0,
+1066,5nWbdgU2jcFSbrPV7EAoLK,Martha and the Muffins,43,29286,3,pop rock | rock | new wave
+1067,2dPqql8xbby3nWuf98mAza,William Shatner,34,29270,0,
+1068,38osEo6ebgNhOrlD5Xi4iZ,Ibrahim,39,29262,0,
+1069,5KfrkqXY5MpnPVIPQdfCpI,Ziyaad Luceō,31,29249,4,alternative rock | contemporary r&b | hip hop | r&b
+1070,4ug92W02N1YsgX0t5wuXSl,The Deep Dark Woods,34,29227,0,
+1071,62AQgmEbWNT2jh8uL4PfRR,ceo@business.net,41,29195,0,
+1072,1WZLagiBdNltn918sr8kkw,Betta Lemme,38,29137,1,pop music
+1073,7bZ2L2XgLitgclkNQ2mYpD,Jason McCoy,28,29077,0,
+1074,5qElg3REYcoPscmGLy0NmU,Madalen Duke,52,29043,0,
+1075,0UARksVKrwd1Gwdeq3Mes1,Elijah Woods x Jamie Fine,33,29000,1,pop
+1076,4ZOwX9evB8c6oLayzq2OY8,Sina Bathaie,41,28910,1,pop
+1077,3P8KLEIz09I7tN6YUqPhAb,SVDP,41,28906,0,
+1078,35gJZRoG3gU9RVkUl9qqR8,Offenbach,37,28900,2,blues rock | blues
+1079,5aZ2PcHvEHWuFLw65MknwJ,OVI WOOD,45,28880,0,
+1080,56coS2IZSVdhIlHyzR75mK,Botnek,32,28874,1,edm
+1081,537KNo7PHzbkHiv5SGQ0eT,Jenna Doe,32,28860,0,
+1082,73IRHBhotETMmgvRCEyTCS,CFCF,35,28783,4,ambient | electronic | house | techno
+1083,49ttCh41vxv6R4r8S2YwXv,The Crew Cuts,44,28711,0,
+1084,0YkjOpIntNmlG1PNF2dqSy,Dear Rouge,35,28710,1,alternative rock
+1085,0bsMtDo959mzEhgTOMeQSd,Panicland,41,28708,0,
+1086,4jd8Wp3Os5tXFV0NYm1570,maxime.,38,28707,0,
+1087,1lqUG84SVLPoSJlOPvqkDN,Lelê,14,28679,0,
+1088,0F8GZ29QxpnfOZvM25l7tJ,Lindi Ortega,30,28673,5,alternative country | alternative rock | folk rock | folk music | country music
+1089,2gPc1tLX8gG0uZcMboVIEa,Ilyas Mao,44,28630,0,
+1090,3aKoUd44IrrqOa6Rzn9Ybq,Angèle Dubeau,48,28601,0,
+1091,66j659Hro81qoa1vgG75Ae,Myles Erlick,41,28547,0,
+1092,2VMxEtyyo7Jg3jmVDQPHwx,Craig Cardiff,37,28523,1,singer-songwriter
+1093,4JNWNjB0AE0aLIuG5GNdiR,Noir Silence,39,28513,0,
+1094,6HyT9nfsNKEtu76UKQBD5g,Abigail Lapell,43,28474,1,folk
+1095,5hCqDsqqIaYbJhWoZ0JhaE,Manu Militari,41,28382,3,hip hop | hip-hop | french hip-hop
+1096,3QvuHlyW42Ei3AyGOO4AMT,Ria Mae,37,28368,0,
+1097,44oG7Li01TfhbvFKS2cc5B,Abie Rotenberg,34,28353,1,hasidic music
+1098,1N3288tnOcOQQgfhpBqFsX,Holly Cole,31,28300,5,jazz | vocal jazz | pop | post-bop | pop music
+1099,1POwuKLQ9xhMZzIYElNtWp,Will Butler,32,28136,1,indie rock
+1100,6CarTAUaWnQb6bp7yjP0Zz,Nostalgix,39,28091,0,
+1101,5EbZ3EVGLkAoDJfn89PDXW,Aaron Goodvin,41,27998,1,country
+1102,44DUgsrbRUlhwfLyj4ySUB,Edwin Raphael,47,27995,2,folk | indie pop
+1103,7krh6ZjG7i7jvLGiG3YNJF,Kate & Anna McGarrigle,34,27949,3,folk | singer-songwriter | folk rock
+1104,1KCSUZBJy1bAsIz7wUYkd8,Cola,38,27873,1,post-punk
+1105,3tpxZOPwm3IFQo00wq6hNd,Lyle Kam,36,27852,0,
+1106,3q2AjYY7FmiMh29bKki4EE,Gino Soccio,36,27757,1,disco
+1107,3x0LgZSPgNh91O6NBMtqTs,The Sadies,35,27705,2,alternative country | indie rock
+1108,53msUMObYuyAsfh4IUsO9P,Scizzie,48,27679,5,ambient | chillout | electronic | instrumental | new age
+1109,6lhr0nzsM2U8LzazhOvZAj,Eric Godlow,42,27639,1,lo-fi
+1110,6hYrBYtoVGArYJcqvYxN4r,SoulDecision,35,27606,1,pop
+1111,4eNWAiPUXRaPmyWSc9glM3,Hollerado,31,27559,2,indie rock | power pop
+1112,2e6falDLi6bveZl8dHtaY8,Tej Gill,40,27504,0,
+1113,0NznnEmGCRqungT5a57GG3,Simon Doty,41,27502,0,
+1114,3KjkcT0s7a7JDlzsXffnDo,Ion Dissonance,21,27457,4,mathcore | metal | metalcore | grindcore
+1115,34ESFFvfP5f465MC2V6E64,Shadow Wizard Money Gang,40,27401,5,brostep | cloud rap | digital hardcore | dubstep | neo-grime
+1116,78thf0BLz9PJlwnjRAl5e3,Daniel Ingram,13,27383,0,
+1117,5LRNWnDWFkMtRmlxtYdW3I,Prism,34,27376,5,aor | hard rock | rock | rock music | album-oriented rock
+1118,4ll7UpFe9fDtA0g16Vgf5L,Jenn Grant,35,27358,1,pop music
+1119,0PruFnhaNaqZRPJO1s73Em,Olivier Dion,31,27357,0,
+1120,69zPIMRgsZieOHFtHtvnj0,Yu Su,34,27031,6,ambient | dub | electronic | experimental | krautrock | pop
+1121,597FEAQwddF3kZJ3u9gKFC,9tails,36,27017,2,emo | trap
+1122,0TfABr1qhx6v684iWSBdob,No Warning,28,26770,5,alternative metal | crossover thrash | hardcore punk | melodic hardcore | tough guy hardcore
+1123,3OgXv5i2hFt93vxZ8iVLcc,Myles Lloyd,41,26739,0,
+1124,0aBEiafPqEJ3o0yp6gFsHg,Anthony Gomes,36,26703,1,blues rock
+1125,4azg4dtpH6PiewGHFzQEj0,Sara Diamond,40,26690,3,electronic | pop | singer-songwriter
+1126,4xTRZ0A9NyJ8f1Nzm01vRU,Maul,47,26662,0,
+1127,53kxfycKPtWuSFpIuEHlGi,BrxkenBxy,43,26650,0,
+1128,13yy1c4aDXIWu2zfvtvGLn,Brad Sucks,34,26642,1,experimental music
+1129,20UltlhZa5iKdeQeEpdiX9,Ian Tyson,39,26576,2,contemporary folk | singer-songwriter
+1130,7xoTSPGUr9u8FWR4G8AWoS,Joseph Shabason,36,26562,2,experimental | jazz
+1131,74tb4BL2gQ28BJicVAWsdb,LES ANTICIPATEURS,38,26541,2,hip hop | hip-hop
+1132,761R6TmYhSbPNOFfEf80pw,Top5,41,26509,0,
+1133,47bokO26f4LIt4zaAlCQwo,Elephant Stone,31,26450,4,indie rock | neo-psychedelia | psychedelic rock | psychedelic pop
+1134,7itwELrXfDuINywbgrNm6b,Alex Coles,38,26443,0,
+1135,5JgxqXmh1TrVDZn7gAgqLw,Sean Dagher,52,26375,3,video game music | sea shanty | traditional folk music
+1136,6EAWDYcvaCSV43LMeRELDm,Dany Bédar,38,26361,3,folk pop | folk rock | pop rock
+1137,2FW1jqwbJgwWT8hTWHgBrq,Single Mothers,28,26353,1,punk
+1138,0zO2Xuo7PZ47P46q2Gu3s7,Minor Empire,24,26316,0,
+1139,5giSQAxJBRmRI6RpjDza9I,The Irish Descendants,41,26271,4,celtic rock | folk | hard rock | rock
+1140,7cNFKrfpcki19y2chlWqFn,Sir Pathétik,40,26203,1,hip hop
+1141,5nlpqhz47LYv7KvarJdh44,BIG|BRAVE,26,26185,6,noise rock | doomgaze | drone metal | metal | post-metal | post-rock
+1142,3ByS6WHuxmY7mMp7HsVn3u,Hooks,40,26183,0,
+1143,18DaTNmWI7nYhXkXQZEZev,Mortality Rate,31,26181,0,
+1144,0IbD9X6mgxyaIKT3aqzioT,Harrison,44,26132,0,
+1145,2qljmykdCfgGy9zUw7UqkX,The Dears,30,26107,2,indie rock | rock
+1146,1GmAM5JVjFw5ESEh3xoqPP,CottontailVA,45,26052,1,spoken word
+1147,4BTJnYa0TMqVLjAJ0yFoOE,Ayria,25,26003,4,electro-industrial | futurepop | electronic | synth-pop
+1148,5eTTS3YDf54li8yguyoP14,Wormwitch,27,25991,2,black metal | atmospheric black metal
+1149,2exudSjTjUksRJhnF5JZYn,Pusher,37,25965,0,
+1150,2msAsizgFUJio7s8sgme16,Alec Holowka,42,25840,0,
+1151,1WA3tuuJI10x4j7SB1XXf7,Gabriella,36,25832,1,folk pop
+1152,1k0BkkbwTGZGBqrNWwuucL,LOSTBOYJAY,58,25762,0,
+1153,1u7ZDxgqAscimD05E5OLSV,Wolfie's Just Fine,33,25762,1,alternative folk
+1154,1RprcCfY08k2trEW0m3aHg,Jim Cuddy,30,25727,1,rock
+1155,24So69aoNPdwcKrYkT1wJ2,Cursed,24,25673,4,crust punk | hardcore punk | metalcore | punk
+1156,5sXPLn0XElTS3Aq0STgm4H,CaRter,30,25617,0,
+1157,78Td89Pkz5ApoiIolOTyYA,I Am Robot And Proud,31,25557,2,idm | electronica
+1158,4Srmiz0gDReqDQegmNizNo,Charle$,17,25557,0,
+1159,35BsDVEPHGqz4fPhlRJHB1,Mononc' Serge,34,25519,1,comedy rock
+1160,6bp17u6Ya0RGnEobNVGvwS,Sue Foley,33,25515,4,electric blues | blues | american roots music | flamenco
+1161,2uFC1dAj5b0YU7vulKNZ0p,Banx & Ranx,51,25500,5,edm | pop | pop music | dancehall | electronic dance music
+1162,0lfD4Ye7RAbP8FQiuE6aFs,Defqwop,32,25468,0,
+1163,0fVqst4UD6o7SKW6SsWPfU,NXSTY,46,25462,0,
+1164,5dsEqJbJ3ZC5A77Yaqwnu3,LIL TAY,27,25375,2,hip hop | pop
+1165,1TlmLsx42aT281z8NWrKef,DillanPonders,43,25357,2,hip hop | trap
+1166,4LKB1IkCINDDjEX8iS7glI,Young Bombs,44,25348,0,
+1167,3hOdLrtKdSs3AEuwcR7ses,DYLYN,38,25320,0,
+1168,3eGAOzOuxjhxwi9MeQ7knd,Patrick Norman,40,25313,2,country | country music
+1169,5y65nQvIt9ABZ2Dkv5191h,Diane Tell,36,25305,1,pop music
+1170,2PBvv7vrSx0SVp3Fz0loqL,Alan Doyle,44,25256,2,celtic | rock
+1171,1MVQ4bbrG5VdRyozjajZQp,Odds,36,25222,1,alternative rock
+1172,660PvqDaksGwQPFLbAy7pb,Sylvain Cossette,35,25065,2,pop | pop rock
+1173,5pHUdo5THDtmE9yu3iC2hA,Kara-Lis Coverdale,31,24907,1,experimental music
+1174,5LhPiEhAnNvzlwx6cWYxiL,Dubmatix,31,24762,1,reggae
+1175,3ORXfLCNfO785thdsmtM8X,Constantinople,41,24745,0,
+1176,20biSVcaiwFyvcseOzYKo8,Elise LeGrow,43,24720,0,
+1177,5O3mC3GDjydHEuDOT9TMuO,Reel Wolf,29,24692,0,
+1178,10yNnmMFF3U0MW7oeG3bFr,France Joli,40,24684,5,boogie | disco | electro-disco | hi-nrg | r&b
+1179,1BK4rRbvgkgYoOpPweuSJS,Cayouche,41,24628,3,country | singer-songwriter | country music
+1180,7Ho9ldCZU5NDAvEvWU56Wv,Andrei Krylov,44,24605,0,
+1181,13dsmcZVkb1XlhT6RQYh1n,DirtySnatcha,31,24596,1,dubstep
+1182,3oOylXJSSKnZt9xZIjikTJ,John K. Samson,28,24581,5,indie folk | alternative rock | folk rock | indie rock | rock
+1183,7MCpoKftSxsTCS8UBu1GFa,Caity Gyorgy,42,24556,2,jazz | vocal jazz
+1184,2Z5SG2tCCESeGEZA8awtlq,Bto,21,24543,7,rock | aor | boogie rock | classic rock | hard rock | rock music | blues rock
+1185,39THyu7mxjdqTKk4zHGjrb,Panzerfaust,29,24448,1,black metal
+1186,0W03t1E2FUo9WAMBwhntuL,Ngyn,44,24410,0,
+1187,3e69LorE0YSsEaYY6x9XuG,Seoul,34,24394,1,electronic
+1188,3ZwhWiGw3XTJThOjEmuFAT,Winona Forever,28,24394,0,
+1189,0iixcMKSp0LCSlrTbI5Rav,Cauldron,28,24315,1,speed metal
+1190,7kpAW7boBJFRFCMydZpjUd,SadBoi,54,24283,4,alternative r&b | dancehall | reggae | soca
+1191,6TXT0xgAes45U8vyHeCIZJ,Hawksley Workman,28,24232,5,indie rock | rock | cabaret | pop rock | glam rock
+1192,0b6qCdAWpAMUYdLQLbmOip,Pokelawls,28,24205,2,hip-hop | rapping
+1193,1oFTFxi0QwrD1xr3sg5S3l,Laurence Jalbert,35,24190,1,pop music
+1194,4wEVY6Zz9STrspLNOmyz50,Jim Guthrie,39,24174,1,indie rock
+1195,67Dpp3kDh6tqv9TcIzOi38,Kira Isabella,23,24158,3,country | folk music | country music
+1196,4fSVQmDwflpzhHjrSs0qlp,Burial Etiquette,40,24109,0,
+1197,0IC1NWkemYHVzpF7gISLku,Tire Le Coyote,35,24029,0,
+1198,4BYJjT7sfnTdGzNrjL31D7,The Payolas,31,24021,1,alternative rock
+1199,5etSlakQQSnA1F7fqXUBTi,XO-IQ,31,24009,4,children's music | edm | k-pop | pop
+1200,69fOAbSc6FEOFmvvMzlNgY,Jeremie Albino,41,23990,3,country | country folk | folk
+1201,0eu5ptO2xQT6A8p6FBWJ6C,OBESØN,30,23989,1,ambient music
+1202,2WqOMwQLdZ5txM8U9lvZGR,Michael McCann,42,23780,1,electronic music
+1203,4C0z0Z6pwnWUkEeG9a5Y02,DEATHPHONK,32,23763,3,deathcore | metalcore | phonk
+1204,5qKCgbxBDmDc9Ckgmt4EaN,Sinjin Hawke,27,23616,0,
+1205,4WXIF211lYZfYEn0d13Ac0,Ryland James,36,23539,1,pop
+1206,5rQt28kugM2JTzkJtgNovi,Mik,46,23505,0,
+1207,0rd7M5S6AdFkideaBtseOo,Deadbeat,28,23495,0,
+1208,2fshYb8TCzSwt9m8NC4Ttu,Damien Robitaille,31,23488,1,pop music
+1209,0lwL1Cu96Wvy1hMwfLqHHC,Striker,28,23466,3,heavy metal | power metal | heavy metal music
+1210,6EFNRnIRbAh7pHV1FgCQaB,Capri Everitt,46,23436,0,
+1211,0e5WyCWPCJT91whT3lFT4v,René LaVice,42,23398,12,drum and bass | electronic | liquid funk | breakbeat | breaks | dance | deep house | electronica | future bass | house | pop | trap
+1212,5o4gKYJ99ROV1yye1v9Sh4,Nate Husser,35,23334,1,hip hop
+1213,4KRGjXEJ1yed7F3ALFOAEO,Milosh,26,23310,3,electronic | electronic dance music | electronic music
+1214,7csjnVvI7V4mm9e7fvqRdC,Phiso,20,23273,2,dubstep | electronic
+1215,14XqctcPu0lzQjrUZ06Tsn,Going Quantum,33,23269,0,
+1216,6i3sYlO1zUHf5IWHpXt4Sl,KALLITECHNIS,37,23183,0,
+1217,5FXcHIUubTQhOvzOFT8k7v,Luce Dufault,37,23178,1,pop rock
+1218,09h1qqfmcxxwPgy9JBCO9r,Dawud Wharnsby,31,23151,1,traditional folk music
+1219,3IWocno46hRzkJKbDvcuxn,Sixthells,35,23134,0,
+1220,2xiHxT5QkkxHVhljrRGbW9,Four80East,44,23120,3,acid jazz | jazz | smooth jazz
+1221,48Y29W02kklBxTtxFHJitX,Daniel Boucher,33,23094,3,alternative rock | folk | pop rock
+1222,2EJpeCmBlwSNpb1GcTj1xp,Hayden,31,23029,7,acoustic rock | alternative country | folk rock | indie folk | indie rock | lo-fi | singer-songwriter
+1223,007nYTXRhZJUZGH7ct5Y3v,Tails,36,23027,0,
+1224,3p7y4jD6cIfONGyx6xaFik,Dezza,39,23020,0,
+1225,2pkpqIb8x2VvL9NFeche19,Koven Wei,36,23013,0,
+1226,5ILOB9Q4xiPUxzo2tYwxQy,Alexandre Poulin,43,22993,1,folk
+1227,2lnn5H36McBxbyhPYg10oj,Wake Owl,32,22985,1,folk music
+1228,4imuw38jkxPpTDqeMZDZD6,Begonia,28,22855,7,art pop | chamber pop | folk pop | indie pop | pop | pop soul | synth-pop
+1229,4kGt8nIQNBkCRusp4sJ3RX,Max Graham,32,22853,6,electronica | electronic | house | progressive house | techno | trance
+1230,0fdKgNnfYBXuLEwoSdIf76,The Stills,28,22703,4,indie rock | post-punk revival | rock | rock music
+1231,5MW08rvyz59mdceF4urxXO,Steven Lee Olsen,40,22647,2,country | country music
+1232,4WnK1atCqqiU7DRaOChhKP,Sea Oleena,36,22612,0,
+1233,3SIjUKYSRchIKIoFO9vBjm,Kaia Kater,28,22572,2,contemporary folk | singer-songwriter
+1234,7542b5kIvrKX0Zvp5iNpl9,Olivia Lunny,41,22566,0,
+1235,68Tu5kmhurThXqZeRgsKi1,Ewan Dobson,26,22543,2,acoustic blues | bluegrass
+1236,4C5vpOIsgmfm8q59XMwvt6,Liferuiner,23,22468,5,beatdown hardcore | deathcore | downtempo deathcore | melodic hardcore | metalcore
+1237,0ChUTSO3tfQSVKMOpWkCJy,Le Couleur,30,22445,0,
+1238,0NAWq4CW7DxGwgIm1Ock5C,Tizzo,39,22385,1,hip hop
+1239,57J4DccKLul7z7kqfRPiER,Pinchas Zukerman,48,22327,1,classical music
+1240,08G2YWw73h9tgNN1CcqTOZ,Drezus,34,22268,0,
+1241,2VXLfW2EYO5KtZHCFQolnt,Elijah Blond,50,22257,0,
+1242,4Nxx63T070kMjhofTSeALV,Golden Bsp,41,22177,0,
+1243,79OsU8JudFdMQxQTnyOJcF,Defunk,33,22151,0,
+1244,0iTQJBlivrGR1a0BxovZWy,Victoria Carbol,37,22076,3,orchestral | pop | singer-songwriter
+1245,7kBSIXnl2HuGLcA0RZ8T9Z,ari hicks,40,22061,2,alternative pop | pop
+1246,11hR4oPRwSDzaUMTPzYuoe,Dru Bex,31,22053,0,
+1247,3MJ2o2vTovueQARKmOzHls,Lowell,39,22015,0,
+1248,51NwQz5MA32kigUGYjdA3z,Carlo Lio,26,22000,2,tech house | techno
+1249,51RfVK8q11xKW7bi7bcMpJ,Elliott BROOD,31,21960,3,alternative country | bluegrass | folk
+1250,3aBVrqnDvvbflFG4UaEvYC,Mystery,41,21953,4,progressive rock | aor | hard rock | symphonic rock
+1251,1jUEqf1F3oW4JGoMfYxCvN,The Velveteins,31,21913,0,
+1252,4G8qsHO0ipAGtyto79fWjo,Ruru,40,21882,0,
+1253,0ESNhgydzd5W6GRmFq9Jd0,Paul Daraîche,38,21838,4,country | folk | pop | country music
+1254,3Qg69CFtPUh3Uu14OfjV2t,Martin Kerr,34,21821,1,folk
+1255,04QcyYLTjG43lmp2ETdMB8,J-Soul,32,21820,3,contemporary r&b | r&b | soul
+1256,1QVg0x2DyGzhhDmBqXFtYr,Afrotronix,19,21711,2,electro | desert blues
+1257,0iZW6hAah0wPk6gOZCGcmy,Jan Lisiecki,51,21632,0,
+1258,2wLjuls619sr3fihBDQigt,Pkew Pkew Pkew,29,21622,1,punk
+1259,3MSqVr13Lkb9iCiigUOm4S,Sara Dufour,42,21573,5,alternative country | bluegrass | country | folk | rock
+1260,7lS2jO7gRXSOtMYlhfjtbi,Vilain Pingouin,33,21505,2,rock | alternative rock
+1261,2v1aABncTZrtkXA84ZqtyU,MB,39,21496,1,hip hop
+1262,4TzUcfMmDAPfGU8rRM5QqS,Fabienne Thibeault,36,21481,1,chanson française
+1263,3F8zBQBtVl3lb2bEQHBFou,LocoCity,36,21438,0,
+1264,2xGbY9iFLZqd9BK0YV1aKW,Noeline Hofmann,50,21421,2,americana | country
+1265,5Tomvwat8AxMGd2ewkDNPs,NOBRO,29,21415,1,garage punk
+1266,0Fk3xExGqwbRwLyWUjUl8V,Yann Perreau,27,21415,1,electronic rock
+1267,3vvIH5V5MjAhLrQgfQvlhX,Jennarie,28,21402,0,
+1268,31Jtwuc3XU8MypjID0ZuIm,Andrew Baena,41,21398,0,
+1269,5d2GoeFBcyrsxU6T9eKNzd,Babbulicious,33,21363,0,
+1270,5huyg7SMILhRUxe3KHoJiA,Nyce,53,21346,0,
+1271,7HK83pzwHsZqiGchCqtMuD,Dumas,32,21323,2,pop | indie rock
+1272,5g40u1MQUx691VciJIh3jI,France D'Amour,33,21269,3,pop | pop rock | rock
+1273,4UIM7xyslKU8ufDGXcRDpa,Annie Villeneuve,33,21253,2,pop | middle of the road
+1274,1n5S81eeVtaFs2vvo7p234,Joey Landreth,27,21242,0,
+1275,1LJuYVYyKSm7Tw9xGuulhS,Enter The Haggis,34,21063,2,celtic rock | folk
+1276,0cv8lN7deJS8xeHJqPf4Ay,Ludovick Bourgeois,31,20977,0,
+1277,6KdGtfP7YDHgFdpdo0lc9g,Da Crook,32,20967,0,
+1278,2DMHBCdboDAYJWzt2lDSP5,Cold Specks,27,20932,1,soul
+1279,19Jsb6i9xKolWGXZznN93N,Giorgia Fumanti,34,20918,0,
+1280,67am061EFRyeszhdobeuuB,Maggie Blanchard,31,20907,0,
+1281,4MB9CqgEa0TtpVSEkoSlW1,Blake McGrath,32,20904,0,
+1282,6kf69CwzgodrETRgzcjX95,BAMBII,43,20872,1,electronic
+1283,17LWRPvDAiIUUPECIakeBu,Booggz,26,20803,1,hip hop
+1284,3m8lmJWxlk9SPTFFCdxJVz,Field Guide,39,20790,0,
+1285,3hK7zrlyCSC3oKnpVL6g5L,Bernache,27,20777,2,dream pop | indie pop
+1286,1f9suOMh8g32gAfMAHoNCI,LB SPIFFY,29,20765,0,
+1287,1bgWqGp78w6C8CNPvD6Qlo,FWLR,36,20753,0,
+1288,3aWgkNNdnS6xPXW34Feysu,Zach B,38,20742,0,
+1289,1ysOXSDpupZ5RBQ9PNFZU7,Nap Eyes,27,20689,0,
+1290,7rznn3BVOuA5jyPB275jmS,AVIRA,48,20682,1,melodic techno
+1291,44RV4NtG7667JQNtX6iDZc,LŪN,35,20659,0,
+1292,6AXXiSvB6R7MpYsXW1inOx,Jackie Shane,27,20652,2,r&b | soul
+1293,2YNMriUgByyX15x93cwh4e,Maisy Stella,38,20644,0,
+1294,0lVGx5D7ylaycWxIdGXMt0,The Pursuit Of Happiness,28,20608,1,power pop
+1295,2GIms8u3bruipn5MOR5wcs,Kenny Wheeler,28,20581,5,jazz | avant-garde jazz | free improvisation | free jazz | post-bop
+1296,0bonINZ3DoCiYoXtLWwQTG,Pitfall,34,20541,0,
+1297,4V5SMPpyCIxr6VpvJ5cWpp,Moneen,29,20485,5,emo | indie rock | rock | post-hardcore | punk
+1298,6Lw31HQJ9LI6AeGBe8bnen,tofû,23,20469,0,
+1299,785y6F5AHHafGaFaRdpMtz,Amaal Nuux,34,20458,0,
+1300,3FQVWA8Owd6lje2nMg1qcl,Marco Polo,37,20412,1,hip hop
+1301,6wSoQBJtmwMzGBYjF2tOPs,Ludic,21,20395,1,art pop
+1302,02DBFa1jp5WLRo71ttC5Q8,Kylof Söze,36,20363,0,
+1303,1uPcEitVTkNP5QpUtTbxqq,Sea of Lettuce,40,20341,0,
+1304,5XG2NyvMVgff8ZAeKWX8yS,Mathew V,42,20309,0,
+1305,0lfVICBd5hDKhuTZJwj6br,Exmiranda,15,20213,0,
+1306,2IAG8mcBKZoIc5VbcPgNNc,Marie-Pierre Arthur,33,20153,1,rock
+1307,08RVkVEdLLoTgd5YbXHOIC,Raz Fresco,37,19982,1,hip hop
+1308,2d26AAG1FlIuOADoNDyq8F,Neuraxis,12,19907,3,death metal | technical death metal | metal
+1309,58nhaWrZa0dN2OxZ1Pr2Ph,Eryn Martin,35,19896,0,
+1310,2yMgp5XJfvhpTgAg7wZqRF,Victor Borba,43,19878,0,
+1311,0aoTIxQJvGyH2vLza8yOe5,Syndrome,41,19876,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1312,76FMyQJ8BGZA762QQc0X8Q,Luna Elle,41,19841,0,
+1313,6XUsxNud8j33iC6AS8iHbK,Versvs,33,19809,0,
+1314,3UROQ34SGxV7h71Z3Gqp8u,Haviah Mighty,51,19796,0,
+1315,0EdsvtaOf72jQy9LoQ8QqF,Stickybuds,35,19788,0,
+1316,2PfwtnCHCC0iezSoJHtzfs,Orloge Simard,41,19739,4,blues | country | folk | rock
+1317,4jTnkOwrJvTSJokhx3guJH,Keshia Chanté,27,19689,2,pop | r&b
+1318,7z2SH3eQbWeFdzQZcHQQ3O,Rezonate,27,19676,1,electronic
+1319,2nWS0foFZts25bZ6sxfP9x,Pompey,34,19642,0,
+1320,5iewRwJ5wPnA2sj6QDRXsn,Ruth Moody,39,19610,0,
+1321,5aAJhXtrFlRSDzZmCktcXQ,Prince Paris,26,19594,0,
+1322,0QldGXwclr0chJkP91RRWX,A.C. Newman,28,19556,5,indie pop | pop | indie rock | power pop | rock
+1323,1hHhlYmo4C03IoCJ7RnpS2,Eminence,28,19549,2,downtempo | electronic
+1324,7JIDretlR52LyL3yvqr2kX,Harry Manx,29,19540,2,folk | blues
+1325,2nmWcAqQtfgNp8Kpixa2CG,Finn Wolfhard,35,19498,2,indie rock | rock
+1326,4b3MzzOReTrle64Pxc1r9g,ROMES,38,19491,0,
+1327,4PUbhYyuHOrbVt6SIA4QPG,NIVEK FFORHS,57,19469,0,
+1328,1NJUWqbiNAk1BPOyQhb2qe,fanclubwallet,33,19452,0,
+1329,5ArmvYVqg6FfX5Wmo8lBG3,Taktika,37,19426,2,hip hop | hip-hop
+1330,7iymigONRODGl6XJIprcuF,Jocelyn Alice,37,19409,0,
+1331,1q5vdeaANN9uxk1na1WXek,Ezra Glatt,34,19393,0,
+1332,4ybzO54FX2pbiKx209CB0t,Natalie MacMaster,32,19389,3,celtic | folk | cape breton fiddling
+1333,0Dt97GvTO4dxdBYqyxLwLY,Lilianna Wilde,40,19369,0,
+1334,1ZgzpPiODfKa4B9Fkw1dWm,PACKS,32,19353,2,lo-fi music | indie rock
+1335,0hG95VUGURuOHoxgts6Br3,Ben Cantelon,29,19294,0,
+1336,2NaTjGw60CSAEKY0tQTCYv,Young Empires,28,19252,0,
+1337,0zZHy0tQvwi4L5HNvNq0QY,Ora Cogan,45,19227,5,americana | blues | country | lo-fi | psychedelic
+1338,49fBZHMEYaw2OCJFo7saeV,Pépé et sa guitare,32,19198,0,
+1339,0xJDpKj8NVkSRawbaxRF6q,Prozzak,31,19174,3,dance-pop | pop | pop rock
+1340,3ONUI6Gh4s7kcv3h0EuG2K,Anna Sofia,30,19133,0,
+1341,50gZGkC4xYd5vJUBEnXwXP,Pigeon Hole,29,19111,1,hip hop
+1342,2muMdTToIY0P9819HvSYyu,TEKE::TEKE,29,19103,1,psychedelic rock
+1343,6PypZhdlKno9oouYu6roMG,Ducks Ltd.,36,19056,2,indie rock | jangle pop
+1344,6bswxXQ3qgvkMQCRu0DKuz,Retrofile,52,18984,0,
+1345,5f3XEqM6vNrETqlzCMufGK,Faunts,31,18984,4,electronic | dream pop | indietronica | post-rock
+1346,68FnSiPe0TzZLtTFfDKwFo,Projekt Melody,35,18978,0,
+1347,00190FC20vIUv0wXpeTf8S,KRNFX,26,18969,2,beatboxing | hip-hop
+1348,69Pm1OWlxk1tbYphlkcKHR,Laurell,47,18935,1,pop
+1349,0qNrNX9FKJM0ZJFbcbMlMp,Shreez,43,18904,1,hip hop
+1350,5LHCf9wryyVtX15hTQzkoV,Irvin Blais,37,18754,1,country
+1351,0OsZ6gIVCVR1ssJ4dePlIJ,George Nozuka,29,18743,1,contemporary r&b
+1352,5NTEVDdw1KuWN3cUX3kZ1y,Michael Brook,38,18741,4,ambient | downtempo | qawwali | minimalist music
+1353,6RNuNpxyKhqaGRQTboO3Kf,Sword,39,18701,2,heavy metal | heavy metal music
+1354,0SPvCvZvk7XDx8tGtGQhiE,"Sharon, Lois & Bram",41,18686,0,
+1355,4YOL2g6AwphwsB1dOZZSOr,The Free Label,39,18656,0,
+1356,7cEaR3OwxOjKvgUHDsk1Rr,SYN,34,18646,0,
+1357,4CcK0osWoMqaT4GkQZrr13,Spoons,28,18644,2,new wave | pop rock
+1358,1YXlZ3SpoxIziajB17MhoN,Lendemain de veille,39,18613,4,pop | quebec chanson | country music | traditional folk song
+1359,3o7cN4B2dPVXUONgxTZWWx,Arrogant Worms,31,18585,2,comedy | contemporary folk
+1360,2wwArB2zsZyIIThkewLBaZ,Envy Of None,32,18581,2,progressive rock | rock
+1361,4fq1mvRMw3uj6YixUCDauv,crxw,44,18571,2,electronic | experimental
+1362,5KfqHG8bhfI18ZuTzZSdSM,Distinct Motive,37,18568,3,dub | dubstep | riddim dubstep
+1363,2ap0VHaEzqmw4tIMmIV7S6,Into Eternity,21,18554,2,melodic death metal | progressive metal
+1364,2YXSkQ0ZcXbIttcvsnbKQ5,Elise Estrada,25,18474,2,pop | r&b
+1365,6ytGxUYeXamODJwiXuZvjO,Olivia Penalva,38,18448,2,indie pop | pop
+1366,4UKAN8YgrM7EZkAW4NbH9F,Gilles Vigneault,24,18446,3,folk | pop | traditional folk song
+1367,44rKmAQvosSyJ2MEOjEisf,Merlyn,63,18370,0,
+1368,13Qw23XBRFmgTsU6hI8uVK,The New Deal,23,18300,3,electronica | house | livetronica
+1369,2hMif9QK1Knz7gD5XIUsER,The Besnard Lakes,19,18277,4,post-rock | dream pop | indie rock | shoegaze
+1370,0HIiXblDOFPXxkuI35wOMx,A Shell In The Pit,37,18267,0,
+1371,2rC2vtci4S1g3irfTDyi9s,Aeternam,23,18262,4,melodic death metal | death metal | folk metal | symphonic death metal
+1372,1cRqb8cQsGX8pgAceSWI7d,Tigers in the Sky,31,18241,0,
+1373,2Zvn8gcaucDuMsjgw9o7SY,Tavi Castro,17,18233,0,
+1374,1tiIe8ooCqcQ9bZXNSxOWJ,nia,16,18229,0,
+1375,6Mi73JugAPIs069hJzI0rI,Jeune Loup,35,18180,3,alternative hip hop | trap | underground hip hop
+1376,2iUZ7aGjaOQ1aXVfkK4lfl,Konrad OldMoney,45,18175,0,
+1377,58EhqkLf0O4vTU5hSTxOqk,AURAS,24,18166,3,djent | groove metal | metalcore
+1378,4b2FejUQCLbLbalnwPyLQc,BROS,32,18157,0,
+1379,2trvlbfMS5zVozEmrFNDTJ,Young Lungs,35,18132,0,
+1380,1IjR6vXhUSKVCUmd8H6VTi,DIZZYISDEAD,49,18103,0,
+1381,2peeSULgQ6AFn3kHzvWQTq,Tim Baker,32,18091,0,
+1382,4HCwj3Nt6DTTmJCpHuQOeM,Paul Bley,30,18079,5,jazz | avant-garde jazz | free jazz | post-bop | bebop
+1383,76DXtaWMXZQbRZUHkQEdDQ,Izzy-S,31,18042,1,hip hop
+1384,3VXMcHmS4xk3cacv4oXWKI,Gab Rhome,40,18034,0,
+1385,2ulEOi17CGvnTNd9RpY9AR,Saad Ayub,24,18024,0,
+1386,3daREed4KlrtvohgJjSkJr,Hashir,31,17990,1,lo-fi hip hop
+1387,4OE85dwKyG26dprccJEV27,Shally Rehal,33,17906,0,
+1388,1FJqaYsjZNZapSp9NcOIfE,Inepsy,23,17880,0,
+1389,5h1hhJNC7zE9yzuC7NzlAP,Robert Haig Coxon,47,17874,0,
+1390,1RP8z21bodEXHqdJOx2VZ9,Susie Arioli,46,17852,2,jazz | vocal jazz
+1391,7CBR3nH5wFYRbmNAuxZdcU,Emi Choi,48,17793,1,singer-songwriter
+1392,540RtWfpQokIlaRgMDjU9v,TDJ,37,17768,3,trance | balearic trance | electronic music
+1393,4kDQYukbdCKTyUsJXDTfEc,Bvlly,34,17745,0,
+1394,3VhSmnMJZUf7lQJDuIzvfc,I Know Leopard,25,17735,0,
+1395,3fVaQSX4WX520bPc3Dq0CH,Riot City,24,17683,2,heavy metal | speed metal
+1396,7LWdcPFBFcRaamGjIJbPV7,Laffey,58,17644,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1397,3SR0KKxXYspg7mJwSUsGBb,World of Pleasure,29,17620,3,hardcore punk | metalcore | powerviolence
+1398,5nw4wMgfImhoebM0e2MzSR,Carol Welsman,39,17596,2,jazz | vocal jazz
+1399,5orrbIGHCzPwO47xqdX2BQ,Raymond Salgado,23,17571,0,
+1400,6N29twfYpFP41MiqaJuCDW,Druidess,42,17535,1,grunge
+1401,1eTRTFyUNxGHlG9heF6YUF,Jonathan Painchaud,36,17511,0,
+1402,6NXk2pLFocS2OkNdT7ncBt,Trevor Guthrie,59,17507,1,pop
+1403,64RGS9OBGsUWkopEtO5Cz7,Kevin Drew,24,17492,1,indie rock
+1404,4nn9uUq4K1vStqxe8t1CD4,Corridor,26,17491,0,
+1405,7G9ZUoEjbi5Z2bR5w60S0h,Moka Only,39,17488,8,abstract hip hop | boom bap | experimental hip hop | hip hop | underground hip hop | instrumental hip-hop | hip-hop | jazz
+1406,4IXAxCHuarvDtv7K0NS6x6,Jojo Mason,32,17487,1,country
+1407,6r2WWT5OW7Xwev9B0qfAW0,Newfound Interest in Connecticut,29,17484,4,emo | math rock | midwest emo | post-rock
+1408,6J2Mlo8s6JMsJQr35ulpvI,Victoria Duffield,29,17459,1,pop
+1409,5ryQZJpg6hSgRjMO5Jh5I1,Fred Fortin,29,17438,9,blues rock | country | folk rock | garage rock | indie folk | indie rock | lo-fi | stoner rock | rock music
+1410,41gxyJbzbAaChEyrZ9j3rv,Ouri,42,17400,6,electronic | club | ambient | house | pop | r&b
+1411,2B8PoAfMwmcONoQTgiLzgn,Avec pas d'casque,34,17394,2,folk | alternative country
+1412,0OE65qjIKHqSyU7YWpOQrv,Olivia Ridgely,54,17388,0,
+1413,1x1MfkVjf8yEzwKhAYZtPY,Ada Rook,38,17356,12,electro-industrial | grindcore | industrial | experimental | noise pop | witch house | ambient | glitch pop | hardcore punk | indietronica | post-industrial | punk
+1414,3wW4s7QuPnmqVUhwkLSTkj,Valaire,29,17345,1,electropop
+1415,1jbEBKJhX4rRmHD6xW6ve5,Aysanabee,33,17325,2,alternative folk | folk
+1416,1uSWLbPUzvd16crwnRr8X0,Phemiec,33,17319,0,
+1417,0l5SpsbElFWLrDdMXWieNp,Das Mörtal,34,17314,9,synthwave | dark wave | breakbeat | breaks | dance | electronic | electronica | pop | vaporwave
+1418,6h9lS66Ib3dOiz3Gg6PpI1,MEL GRANDA,28,17311,3,latin music | reggaeton | urban contemporary
+1419,2VzNhLa3iGSwWttS4n1kbB,Joel Nielsen,40,17261,0,
+1420,3TQ2taKTip3uFICbu5aIJq,Jesse Bru,38,17248,1,house
+1421,3fMA5LH56qpFdPxW1kQe4A,Shub,29,17233,2,noise | rock
+1422,4CMdLKWNEoNSLpaJ6QMWYy,Kiwi jr.,22,17203,0,
+1423,0Jdd6HvNahUOi9SyDFq4Le,Download,19,17161,2,industrial | electronic
+1424,6neEhK0FxJha78nD9giAjW,Mike Shabb,38,17128,1,hip hop
+1425,4ghdLjdXY6AMFSQhik0XDX,Luc De Larochellière,35,17100,3,pop | rock | ballad
+1426,3faWjSGISqopPb4VqxHWaZ,Natsumiii,25,17012,0,
+1427,7yNndyXadKRvmkmK1reF3F,Teeth,27,16983,4,death metal | electronic | metalcore | punk
+1428,1Yj7SsIEP9k7SsE1HcMBrq,EQRIC,51,16944,0,
+1429,6sI7SYupv4f5Jh6RD2nJlw,Charlie Hope,56,16923,0,
+1430,3F1UUl8aL6qADrbAYw5VHY,The Duhks,27,16910,2,folk | american folk music
+1431,0a96CUiXF9vbsj39cxpKzE,The Rockyts,30,16909,0,
+1432,3sE8O47mEFWR6pL0rwnAHy,Ada Lea,32,16900,0,
+1433,5fLcxlU1oDJrMNOZsewCpK,Royal Canoe,22,16853,1,indie pop
+1434,5FDIxEGRvg8QrMoNr9BoFl,Midsplit,28,16845,0,
+1435,0CyB1ZUexbBDoyHb15UJrU,Home Front,30,16821,2,post-punk | punk
+1436,2PUqSBJmeZme23xXXP7mVU,The Northern,17,16820,4,djent | metalcore | progressive | progressive metalcore
+1437,1sKo8LpXbhcTHtd9moNCMk,Adam Cohen,33,16753,3,rock | rock music | pop music
+1438,3dhwxSLiJOSyuQI5hSI6yV,André Gagnon,40,16743,1,classical crossover
+1439,4WRTfy1amcikjn8lvpd5pS,Sans Pression,33,16690,2,hip hop | hip-hop
+1440,4jMGAL2SLFl8ZAEWhwORjT,CHRIS YONGE,30,16678,0,
+1441,5IANPR8N81Cyeynp9HPSfY,The Tear Garden,23,16637,4,electronic | experimental electronic | psychedelic | space rock
+1442,4M8mza6R01rQKdEANjic9O,Shokk,37,16630,0,
+1443,1mAp4DKDRBkEn272c014zU,Andrew Allen,31,16613,1,singer-songwriter
+1444,10O3YJY6k3LaDGDto7ek1C,Aviva,13,16612,0,
+1445,3rhivgG1mgIegzWpmhphFF,Aruvn,33,16574,0,
+1446,5F462TaDD6zu9c21NYVtl9,The Neighbourhood Watch,32,16570,0,
+1447,3jvyO2jDkfBe2vuI6euFny,Maneli Jamal,45,16546,1,folk
+1448,0he5qSKLuYoGL223KSWjXJ,Stilz,37,16546,11,synthwave | chillwave | cyberpunk | dance | darksynth | electronic | electronica | house | pop | spacesynth | vaporwave
+1449,7stwxqlCn51u4VR5XVgZTE,Harm & Ease,32,16528,0,
+1450,3QpNnKSjUIIMwFei8h3eOj,Petal Supply,27,16520,1,electronic
+1451,0lMsSW9R8prEif6Q3aVnEH,Zach Zoya,32,16479,0,
+1452,3YmywXnB2RxQ9IvUzZqvo9,Aaron Lines,20,16467,6,alternative country | americana | country | country pop | folk rock | roots rock
+1453,3F44NFkOhpksx7b2JXMo3G,Weaves,17,16442,0,
+1454,6Hrq57am01Bxyp89bUWqFF,Daniel Son,36,16441,0,
+1455,4XdrSXGCK9KeWzLbz5Qqhl,747,27,16436,2,acid techno | techno
+1456,7JfGGDKGTmy0JyjawXv0F6,Seventh Soul,36,16391,0,
+1457,04B6sMoIopTgUAQM3dcSxP,Pierre Kwenders,34,16376,1,pop music
+1458,7Mt6u0GfDpAzQnWYGMCIQJ,Erik Mongrain,21,16353,1,jazz
+1459,6Tf86ViwgpVvILk7o877SY,Le Vent du Nord,26,16342,5,folk | néo-trad | traditional québécois music | traditional folk music | celtic folk music
+1460,5ttkgHyn4qW2qktFws8IlD,Chixdiggit!,25,16290,1,punk
+1461,3hh35eWuRs5ZqIUIKyne5S,Good Lovelies,37,16252,0,
+1462,2CbeYAeoh6tWJhlJU3fI9c,Sandro Perri,21,16250,0,
+1463,50uXDrPUyPgJOn4wmd6N7N,Depths of Hatred,15,16241,0,
+1464,7DcSKG8ruWMgHsUh1rqZFh,Thantifaxath,16,16176,1,black metal
+1465,1D9XQXqh4YQfJwX7hyLWwr,Sleepy Tom,49,16150,0,
+1466,4jZA2jnUB8cz6EgOto9sMS,Yes*,28,16132,1,hip hop
+1467,0smlyqP3mf1sK1HFUTqQxk,elybeatmaker,33,16122,0,
+1468,6wa7dPevlc6bLCib8us6iM,Daniel Hanson,42,16107,0,
+1469,5JBif5ahOKFFVuEpHhrp8Y,Jane Child,37,16067,6,contemporary r&b | dance-pop | new jack swing | pop | synth-pop | freestyle music
+1470,0kGGkgl2qYgVzrMKw2KjY2,JYDN HILL,21,16008,1,r&b
+1471,7ircrxU9ilF88T3dfIP6yc,Aswell,45,15944,6,emo rap | folk | hip hop | pop | hip-hop | rapping
+1472,3PiClMYSnMYHCc2T11m9cd,Sinoia Caves,30,15931,3,ambient | electronic | space rock
+1473,7C3agcqFXnteDagiWhaZdU,Terrell Morris,37,15914,4,contemporary r&b | funk | hip hop | r&b
+1474,4AcXapei4U7xnWecv9AEBd,Orchestre Symphonique de Montréal,53,15852,2,classical | classical music
+1475,7LLohXFeep6w0G0MkIgf0s,The Box,30,15845,7,new wave | aor | art pop | crossover prog | pop rock | progressive pop | progressive rock
+1476,5AIM76YeoaHOzyUHbg4UKl,Jack J,43,15795,0,
+1477,5hBst02JynfzaF2PFF0MJa,Shah,17,15794,1,hip hop
+1478,3eI8VStKilt8Wb2R4AD4vh,Wake,13,15775,8,black metal | death metal | grindcore | crust punk | deathgrind | post-rock | powerviolence | sludge metal
+1479,1Mnw1xS9MvW7sgitmlqnCM,P'tit Belliveau,32,15769,4,lo-fi music | vaporwave | pop music | country music
+1480,1M8BgMq8VcOlovA92xpxKt,Lou-Adriane Cassidy,42,15737,0,
+1481,6UbKjDmDWrGKZdHNYxjveJ,RUMPUS,28,15735,0,
+1482,5lofelrRCFBwzTF616hSx4,DEBBY FRIDAY,36,15657,2,electro-industrial | industrial hip hop
+1483,0D1e2Smpu1rzrXFSyEE9Ta,This Is A Standoff,21,15608,2,melodic hardcore | skate punk
+1484,0Sz1krj2D5y5upaR2d0kbR,Alex Unknown,35,15573,0,
+1485,7mupgmN5rkDNGrqQt1tjcf,kerri,36,15563,0,
+1486,2RSjOH1tYnTgkpkz81WICb,Sickboi,58,15531,0,
+1487,5ZX240kHNQyr3jC7JphHIH,Kandle,17,15502,2,rock | indie rock
+1488,1OpyZDaOsvR1SAYU4RXB5y,Psyche,30,15490,5,dark wave | electronic | industrial | ebm | synth-pop
+1489,0ahtSggrsy1v2oJuKfmzGm,Bria Skonberg,36,15481,2,vocal jazz | jazz
+1490,6QZsje9QjfKHObQDmX6k0y,Vera Sola,32,15475,0,
+1491,7wifMhiQRkNVGDL3habHha,illScarlett,28,15418,5,pop rock | reggae | rock | ska | ska punk
+1492,7twmPMJL7zIWU2MLkdQpqs,Diane Dufresne,31,15394,2,chanson française | pop
+1493,1kmnMzV27S3bXALqYnoGwH,The Darcys,33,15357,0,
+1494,1COjjFgtQEz2oxPHF6XIuu,Navz-47,40,15314,0,
+1495,0v4Z3oeoImzlsCniDL7em5,Joshua Leventhal,43,15277,0,
+1496,50tAgTpmBnYekhXfeK0Qho,Kevv,26,15261,5,alternative hip hop | contemporary r&b | hip hop | r&b | underground hip hop
+1497,18kqY0obPXyo3oXtuzrS7k,Mama's Broke,27,15226,1,folk
+1498,2gr04t4Xhz9UgUQglEAiMC,Skip The Foreplay,20,15181,0,
+1499,5JQT7pvJY4ojWOl2QuzdvG,Jane Siberry,30,15175,3,alternative rock | indie rock | pop music
+1500,4WXRgGZYYvSqxGziW90kjw,NoteBlock,45,15166,0,
+1501,5RC6gtSdMierMrsHaCn9eL,GrimSkunk,30,15143,0,
+1502,1c1um4ivH5WbdAtg1y6IFe,Mobina Galore,28,15135,3,punk | punk rock | rock
+1503,6TMtMBhcyfl7kY8eocOmpo,Stereos,28,15133,1,pop rock
+1504,4LQCWMBhE1888kPXrl55Gc,Frontières,28,15108,2,metalcore | hardcore punk
+1505,0Iuhto6zolchevPI47mKdD,Guylaine Tanguay,36,15104,0,
+1506,6ff5fjy6XyY5WSWCanPgZS,Chase Noseworthy,44,15084,0,
+1507,2LkqJ1VL9V9CQU1EZxcGyM,Moxy,32,15079,3,hard rock | classic rock | rock
+1508,4a88oLYeDp88PT1XCAxGXd,Stoned Level,34,15043,0,
+1509,7Iy3W9Pe1ivZzIM3jZvW59,Augury,10,15034,1,technical death metal
+1510,5w4hQ68s8m7mLTlpnub62B,Haywire,31,15018,1,hard rock
+1511,1ILw92gHiMm0JBJoImXgft,what is your name?,34,14910,5,dream pop | indie rock | math rock | alternative rock | emo
+1512,3mEgLhTVxuUG4n1ezLNY5l,Izzy Vadim,35,14808,0,
+1513,73YIx2qlVBlhjmFLSu9oB9,Crispin Earl,34,14804,0,
+1514,1rf7mhYS4XdsOEQHXhlpbs,Stuart Chatwood,44,14803,10,industrial | rock | art rock | blues | gothic | hard rock | new wave | pop | post-punk | rock music
+1515,2lMbnMWwgAxvVHXVDlF3ZV,Prince Innocence,33,14793,2,pop | synth-pop
+1516,0NPcTqtChsRP52BHjPGJLC,Tia Wood,33,14732,0,
+1517,0IsYDDLNbwwyLbkl2kzdF3,Ljones,43,14578,0,
+1518,3dLvESWiG5LWozJmdvk6D0,Shantel May,31,14555,0,
+1519,0pm0LWiklLtNXUP2GVwdqY,Marc-André Hamelin,35,14518,2,classical | western classical
+1520,2h6LBe1v9fSvc62fYum0CA,Arnej,37,14376,4,ambient | progressive house | tech trance | trance
+1521,3l92Uh3rqMSv8blPDWNTZx,Love Inc.,43,14365,2,dance-pop | eurodance
+1522,7uCAdx7vj3t6T1ZSq25WIa,PVLN,46,14363,1,pop
+1523,5Pqfj0BtkBBdvxrAhfOdIt,THEHONESTGUY,45,14264,1,alternative r&b
+1524,4H9N7llvyhoddyD2oIrXWt,DijahSB,38,14228,0,
+1525,3nwKi37CnuKq5BcPr267h3,Cartel Madras,35,14198,0,
+1526,1UPSZ2WuhDQc3Y6TBT8bFf,Roi Heenok,39,14187,2,hip hop | hip-hop
+1527,2qhBqNQlHE3Lq5VbUI4UHA,Charlene Nash,34,14152,0,
+1528,3GMPZX0AZo90KkPjFpgPT9,Bruce Liu,46,14121,0,
+1529,2YVjMQPHJLrs0zA0ILNoEs,JRDN,33,13996,2,r&b | rhythm and blues
+1530,2Csf1qoijHi5nMt2mMJcjd,Andrea Botez,45,13958,0,
+1531,6RPLfI95V4juSTtpBumiWk,Isaac Zale,33,13956,0,
+1532,0nx9ai3o3Ba6bE3WHkEoQg,DJ Planet Express,40,13938,0,
+1533,2kzcxYyQIRbwtkwVtj48mG,Nick Gilder,35,13894,2,rock | rock music
+1534,0GABmJRgNaIyOYzpslzG2W,Outwild,32,13881,0,
+1535,5U1eJDpMKZiQustw16e0g2,Wasiu,51,13841,0,
+1536,7Cm84tcv4znPwVFtFyIdBB,Andréanne A. Malette,32,13772,2,folk pop | pop
+1537,2nRa4MTDbaywCvODRKBbW1,Noble Oak,31,13746,0,
+1538,1MDlZmN8IgqV4AYZChlWPM,Ariane Roy,42,13734,1,pop music
+1539,3n6sDQ5wLfb9GpJaKcEaPB,Farfadet,36,13675,1,hip hop
+1540,19h4y2F9duQ776bv1YhQYt,Yves Jarvis,36,13578,0,
+1541,7CINZTW4RTKs0n2fAvIoqq,Xtha,35,13442,0,
+1542,3wBPUdIKGpmOpm6EvuLKMj,André Laplante,48,13387,0,
+1543,76UMzIcqhjgf2Xr8gPdKO1,Priori,35,13379,1,dub techno
+1544,0KbjHtyDafF97wNvyx9VaW,Lucy Ellis,31,13378,0,
+1545,5eYDJJfPXinVZq2mXleOSW,Fito Blanko,46,13364,2,merengue | reggaeton
+1546,0i1Qvyl514tYAXRoFoVtPm,Kholby Wardell,50,13359,0,
+1547,2IbTNNAFD6QU0y9N1HRrxz,Neverending White Lights,33,13339,1,indie rock
+1548,1QA3mUn9XkVeSoNgWdqZ40,glitterpop!,38,13338,0,
+1549,23Vu6ClvSnmNSbz3ODd3iJ,Clinton Shorter,43,13293,0,
+1550,3aEHKmYKru5l6OkG9IOIPb,The Damn Truth,32,13287,0,
+1551,1RSalo3q49NotNwKB2jtjO,Priyanka,34,13242,0,
+1552,7uA2p3333eiW9Cknf1twtU,invention_,41,13213,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1553,5SEUHl3YJL3a5aQGuMDETE,Joey Stylez,32,13146,0,
+1554,29v1NWROhbx8Zfjh2DuWW5,Étienne Drapeau,34,12972,3,pop | pop music | folk music
+1555,1YsM3PBHRzAPjdDhj5d6As,Slow Attack Ensemble,41,12938,0,
+1556,3ZtRAJvBArlocyjPbm4Lvr,Birds of Bellwoods,37,12935,4,folk | progressive | alternative rock | indie folk
+1557,6Xk78EyrGe8jXw4JuxbQVx,Give My Remains to Broadway,34,12918,1,dark wave
+1558,1iXLcpr2SlUwrU2oCP8nI9,Afternoon Bike Ride,34,12911,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1559,0V9SOqHRWOifVZQLFyDfG9,Choses Sauvages,33,12847,2,rock music | funk
+1560,5MMYyIswgbRp8vdcKi1txE,Winnipeg's Most,32,12814,1,hip hop
+1561,7bhcf6U7Lu1Ra9u0oWLM5x,DiRTY RADiO,37,12738,0,
+1562,6PE8wWhRb5kaxl1zXHuFTr,KID E$s,38,12729,0,
+1563,4UUDpbs7gikfzHz0CRvdnv,j ember,33,12708,0,
+1564,2LMaARRMktW5O2umBFaQUu,D. Tiffany,31,12688,5,lo-fi music | techno | outsider house | house music | electronic music
+1565,0yhBSeYTMKkaNhf3ZyIxDs,Eddiefrb,38,12663,0,
+1566,0tE5uhIK2tSierQTyLi9ci,Weska,37,12650,3,techno | edm | electronic
+1567,2OtFCgbE4en8rwbFsxOFFz,Marc Antoine,36,12597,3,contemporary jazz | jazz | smooth jazz
+1568,6zWCrZExrSgGtBjCO1jkjY,Sam Drysdale,41,12570,0,
+1569,07jJQhIBd8ZqVUdgiwPqdQ,Alias,38,12566,4,hard rock | pop | pop rock | glam metal
+1570,6pqww89mdTNMrYjqcCzi1x,$LOTHBOI,37,12559,0,
+1571,4UNuTQWECmTPW31kCHmn3l,KIL KROOK,41,12550,0,
+1572,4yscD4NQlCKXEpUvBV3nj8,Tafelmusik Baroque Orchestra,43,12541,2,baroque | western classical
+1573,2mhqgf0GxdfXpO6gwLohyX,Matthew Barber,31,12528,0,
+1574,6555ocN2C4hPD1wntJtEZK,The Kings,31,12479,1,rock and roll
+1575,2B5kQmKOjo8La5e2LRCe9m,Exco Levi,34,12429,0,
+1576,2bMw6rIx4S9uymqxxQ1vkh,Dana Jean Phoenix,31,12359,4,synthwave | dreamwave | electro | electronic
+1577,6Khtg7KAJoWt4mTccR2Lqw,Nylist,31,12319,0,
+1578,6K47OYDcLTBRebTJGDtedF,OBLVYN,31,12295,0,
+1579,3PiPx0tAJVVmdwScvelkq3,Die-On,40,12281,2,hip hop | gangsta rap
+1580,2HOE9Wdk42ki6rFOCTcLWS,Tapps,44,12267,0,
+1581,2scnOsuExko5GJdIYZdEnC,Rachel Bobbitt,33,12242,0,
+1582,4fjVBrdMkkYdfJ3bL6lhKX,Zenesoul,32,12223,0,
+1583,5DkVuI87mfB0mNCCUxj3CF,The Harpoonist & the Axe Murderer,32,12218,2,blues | rock
+1584,03Tk5nZMEoqaWZOXoiN7Km,Sleepy Tom,61,12213,0,
+1585,5jllns7VtBfhF3AyjvZP8d,Sheriff,36,12139,3,hard rock | pop | pop rock
+1586,05ElmDRcpwbAIRmLqRw1Bv,Flore Laurentienne,31,12132,0,
+1587,1Lw0UGcF4UaDqqtyPQq7wI,Blue Material,32,12107,0,
+1588,6WedqgL53vbco33SU3sVAX,Pilotpriest,32,12077,0,
+1589,5wZea2jH6qM1cRkKLPZ3S1,Kirsten Collins,34,11992,0,
+1590,7iSrZnlJ40zaqjWSIgWdvV,J.Pool,40,11983,0,
+1591,6XM5SrUaWM5XJwV55eHW2s,5sang14,34,11975,1,hip hop
+1592,5jYKOT6F4yFRxLripcUnRu,Adham Shaikh,34,11943,5,ambient | dub | electronic | jazz | tech house
+1593,6y98wK2RN9CyNuuN1l2icf,Amero,53,11909,2,jazz fusion | progressive metal
+1594,3NaqR0cf5IwAY1b1AaPAtB,borne,45,11902,0,
+1595,5ZGyCOrODWwaVtLSDjayl5,Yannick Nézet-Séguin,56,11867,3,classical | western classical | classical music
+1596,5Zrsjw80yCENGwI7YJaT4d,The Color,34,11804,1,christian music
+1597,2tcdf8FUEBD6SEiJgaVeAT,Émile Proulx-Cloutier,31,11789,0,
+1598,6Wt2zqLZOrA36sooqmAvFH,La Force,36,11777,0,
+1599,1497VRGLDSi0Tb1sPill0K,Somna,37,11750,0,
+1600,1GSmsJITQDQPCWswHKyjJp,Sons of Arrakis,34,11727,7,stoner rock | doom metal | stoner metal | desert rock | rock | rock music | power metal
+1601,7m8WHbipF4Y3BpIiMeiUiY,Midnight City Music,42,11664,0,
+1602,35dP7ddpwy7mkanF1WnM2g,Krale,46,11589,0,
+1603,58Oe01uYw1nODV5DwGO14z,Oliver Michael,41,11585,0,
+1604,1ziop6MvACsEsogEf7Qqd4,Dweeb,39,11550,2,hip hop | instrumental
+1605,1vgsGsdx1AT6W2j5Y6GIis,Renée Martel,35,11444,4,country | yé-yé | folk music | country music
+1606,147cJWfJ6XKAh9T8ohr7Ts,6 Senz,36,11363,0,
+1607,6vNrD9n6lmYcHQ9269HH2B,Lemon,35,11321,1,pop
+1608,5Q0xO4AeNtPKPqWcpCygD2,Nigel Good,31,11269,5,progressive house | chillout | downtempo | drum and bass | glitch
+1609,76y8Or7IQGZcKZZ4B8ypw0,DACEY,33,11180,0,
+1610,2OOLZKc1j4FoOCHOgGbtRl,jungle bobby,42,11174,0,
+1611,3GZnHeuKd1IwmgTyqQdZqY,Dated,33,11161,0,
+1612,4WpXr474F2fTdlgWL0034N,Caissie Levy,41,11149,0,
+1613,0PntH6KEsLj7PxFaJsrrh7,JP « Le Pad » Tremblay,39,11108,0,
+1614,3yHcgChNW7jVTvgBfgrTeT,BRDGS,36,11087,1,uk garage
+1615,0tmHRvtQDDUUdbNN1KcRYS,Ché Aimee Dorval,31,11086,0,
+1616,1CNJPN4ay8t8CNNKxnPJiV,Max LL,46,11049,0,
+1617,1sJbXvN5tJwsn9JQuM8fTo,Haus of Panda,32,11049,0,
+1618,0b7df8SeNFCgnJj5Wjg5c8,James Ehnes,39,10935,2,classical | classical music
+1619,5wzk9261aP0OGmpxLAgYfL,POESY,57,10901,2,alternative rock | pop rock
+1620,6BkSTbIWZrLZZK0sa2GehR,Charlie Houston,45,10879,1,indie pop
+1621,60OcSkDXUznixDpkykCnx1,Sun,31,10877,0,
+1622,5OC3ZSef1PDix2FZaXLial,MYTHM,32,10786,1,dubstep
+1623,1sJoi3cOOQf2J21k7K8FjV,Pelch,36,10745,1,folk music
+1624,1rP2X9nvJrBjsO3umLS7Vb,C-Dot 416,36,10743,0,
+1625,1MmpCgmJymS8Etwm9RxuxM,Tyler Joe Miller,41,10701,1,country
+1626,0eWRTAqa2LtWcunkLFL4sS,Return Of The Jaded,37,10692,0,
+1627,7nqFxQyTig69xBWTpo2Zt6,Keeva Mak,32,10606,0,
+1628,63xoDp7jjgyzogVPxmVgjX,Delachute,33,10540,0,
+1629,6ZLcdPSxw1fTYJlz3DLrSZ,Lindsay Schoolcraft,42,10498,3,gothic metal | deathcore | symphonic metal
+1630,36w05i5hz4ktQ9sWnmKgtK,Kalisway,36,10489,0,
+1631,2sb1FcIeDcKtv7UC03gRr8,Mark Korven,32,10454,3,ambient | dark ambient | electronic
+1632,2uEreYoQc89UcxvADYQY2u,Sacha,39,10442,0,
+1633,5FTkkcSCHksqiJqQMPYoH6,bronclair,37,10439,0,
+1634,1ect1Z6G04KAAxe3Jcb9Kg,Liu Fang,32,10396,0,
+1635,4YSDDaE2O3teRp9ZPR9DUc,Ellen McIlwaine,31,10354,3,singer-songwriter | blues rock | folk rock
+1636,22bUAcy8T810uVtM7IUzkV,Michel Pagliaro,35,10320,7,rock | hard rock | new wave | pop | pop rock | yé-yé | rock music
+1637,2H8M8TXbgq7ZF676K4Zm2C,Jesse Mac Cormack,31,10295,7,dance | deep house | edm | house | melodic house | melodic techno | pop
+1638,0sK0i9UQeU4aPaxgGTFTcC,Andrew Lockington,37,10275,0,
+1639,4OvLy4oD9IFQ8YCbbMDVRD,Astrocolor,35,10271,4,jazz | ambient | dub | instrumental
+1640,4Yg38CnYMoN09sMLf6KDdW,R. Dean Taylor,33,10267,3,soul | rockabilly | pop music
+1641,3c3TkQZsvssE3bcJcU5AjG,Kid Kenzi,37,10254,0,
+1642,2LCeCCDzbmCOqnV33eB3q8,Casey MQ,40,10249,1,pop
+1643,4oNZapwLKDfR92AX7LbRk1,Boy Golden,32,10183,3,psychedelic folk | alternative music | classic country
+1644,0fFGKVDkpfpTWeX6Eg2rAm,Harry Mack,45,10167,0,
+1645,2I2GpkVOATiTrXSXCafxvO,Quake Matthews,39,10154,0,
+1646,6rQCqpJwXe2ucpnXh85NJV,Glenn Morrison,37,10130,3,electronic | progressive house | progressive trance
+1647,0f1BcubFYDkGOTA0bJ0u1w,Emily Rowed,37,10084,0,
+1648,3nI698C0lc7EpVCIDShUgD,Dj Cinéma Quartier Latin,38,10082,3,house | lo-fi | lo-fi house
+1649,3ibZ40zQBPva1PoxXe8bdR,Sarah Blackwood,42,10058,0,
+1650,0y6KR72CWZyrsYZr8iAq4G,Miquel Brown,39,10035,4,disco | hi-nrg | r&b | soul
+1651,6loZG94eB7myZSCyFCHm5X,Michael Jones,32,10016,3,new age | easy listening | jazz
+1652,0aap0g0NB08EJrS6FMDrdB,Glitter Party,36,10015,0,
+1653,0J0nIuBa8qMlDnlS5QrkiP,Gab Bouchard,35,9991,0,
+1654,71tnaVVl10fbxBHN5Rcd4y,Maara,31,9973,0,
+1655,6rC45dneYNC1ulqOz12cyK,Mike Demero,34,9877,0,
+1656,2xYer1rBUB1ci3oLZUqNcC,Evelyne Brochu,31,9868,0,
+1657,6JwRFnmMxmWcYribpIJbcS,llwll,35,9861,0,
+1658,4Qv9cmrt7qbn04iMQN7o5W,SVRGE,31,9852,0,
+1659,4amcdwiQHHj0QWiWt7DzDt,Supaveen,42,9842,0,
+1660,7gGjxniWt0ovSoAY7440o1,Group Project,33,9832,0,
+1661,6Yf66b8yGM70EPGmoPvN0s,Bailey Pelkman,36,9825,0,
+1662,6Y3GYermT3jkAuq3A5vLXn,Saturna,41,9798,15,downtempo | bass house | bassline | breakbeat | breaks | deep house | dubstep | electronic | electronica | future bass | grime | house | riddim dubstep | trap | uk garage
+1663,7d143d171ut6oHKSXv1ztS,Pharis & Jason Romero,32,9780,1,old-time
+1664,5DzbLrOUJEiT6kx68Dnqxr,Yarah,50,9708,0,
+1665,20JaTdfk3frqSwaYIf0ko8,Random,32,9639,1,hip hop
+1666,3SdiTECGpryAOC4TKsA2ij,GUS,34,9604,0,
+1667,6WJnpSVDynCWGrhJcSQIm6,Sophia Bel,46,9590,3,alternative pop | dream pop | pop
+1668,4hFc1FC8qA7XFF1XrTwlsJ,Aria Ohlsson,36,9541,0,
+1669,59aqTTQGnvttJ4BCThaABZ,Charlotte Cornfield,33,9467,0,
+1670,55GkrWxCOER93qGLMiX2cj,Texas King,34,9399,0,
+1671,3KtQFp8FUbQMx3bLNKCw3R,Angela Hewitt,44,9370,3,classical | western classical | classical music
+1672,0XPSOhKsMhkMtCJN2zdLJb,memyself&vi,37,9367,0,
+1673,5x5J9Y35Gn0dWeP0zxCpjW,Perkulat0r,34,9346,0,
+1674,7fucM325lXZs0cfgV9dpS3,Eddie C,38,9327,0,
+1675,6RJbFqgnnHvQcq8TGdCIn2,James Mercy,36,9303,0,
+1676,1GwaxTjfs68wbHRYtmtW11,CMD,40,9270,1,electronic
+1677,0a2CSknxVwcDWdXR3QfO4x,RET TRO,32,9253,0,
+1678,6PqIHmHPCKrZoyLMf98era,Rarity,51,9203,4,punk | melodic hardcore | pop punk | post-hardcore
+1679,35k2toFgs8gru6GMPChzo6,Julian Taylor,35,9163,1,rock music
+1680,3Lc7WiR6p26xEQsoV8QZDa,Francesca Wexler,33,9135,0,
+1681,7kjwuPH9RX2FaR1R0Tde4W,ARTEMIS,33,9096,1,jazz
+1682,3ORse2pnaM7OvXoqIgS1pN,Spite House,32,9030,0,
+1683,57fp8oZ2P90tIcOpmAtZEi,Demuir,31,8903,5,afro house | deep house | disco | house | jackin house
+1684,3THVKP4s1BecXQ4oSK3IMM,Chantal Pary,31,8878,2,chanson québécoise | pop
+1685,5IpvS5ea4bymk3HpP1jVU4,Poirier,39,8867,3,electronic | reggae | electronic music
+1686,3E0d6yF8knEtWluzLbxCVA,Endless Summer,54,8859,0,
+1687,7CHyTolf8RTuUaW4yYV52d,Lorne Greene,34,8670,2,folk | western
+1688,4bfOiCE7XrhrTa94KTwXxt,Fionn,32,8663,4,folk | folk pop | indie pop | pop
+1689,4etFFWEsaFOkYCmPKHgVxn,Mae Martin,40,8641,0,
+1690,4gmndqcVVyxmzgOunTiuAD,Mougleta,53,8629,0,
+1691,2uE23RLfCmZurbJzYgjKMm,Ty Wild,39,8618,0,
+1692,5hXPnS34O3Kq3O8dkaE9FM,Famba,31,8570,0,
+1693,3R0yz9xgTmCOLQMPcJ6MuU,HNTR,55,8513,0,
+1694,1GDKz5zXC9NCTA2ViXPv02,nothhingspecial,36,8493,0,
+1695,78l6ObjQIOw8H56CFAHbQn,Deadly Apples,32,8406,1,industrial metal
+1696,0B0XXiGxIzdpQAvf3otjUb,ROUSSO,42,8399,0,
+1697,6defgaFYnHND3Zy5CZf8Ix,Isabelle Pierre,48,8382,0,
+1698,1V5IVmwHG2veT0CUw3kb48,Maggie Szabo,48,8365,1,soul
+1699,7DQ8fX4Fbi43HaesfrVYpO,Hatiras,33,8334,5,house | dance | french house | jackin house | electronic music
+1700,07Owzhi4WDxi731LiJ2tG0,Freak Heat Waves,34,8308,0,
+1701,6zXrh1uRnN78Wz55OMYV3O,insyt.,35,8276,3,alternative hip hop | hip hop | underground hip hop
+1702,1O7R4iOxefdwFUaWb7kNLJ,Sterling Grove,41,8256,0,
+1703,1bw6YSsiWwa4h2wp9D2RIX,girl_dm_,34,8225,0,
+1704,0QxmfaZ2M3gLqL3f7Tap8r,Music Within,41,8183,0,
+1705,5eeXcEsflXi3q0GiIw1mCL,Southpacific,38,8175,4,post-rock | shoegaze | instrumental | space rock
+1706,0YB9WHBn7xTEQsvcFZRUdy,Cory Weeds,42,8138,1,jazz
+1707,6IRnIHHQ6Fj5bEsGkHH2Ce,Nathan Allen,36,8129,0,
+1708,12OZHc5dwkNzjQ1trfG4Ml,Luvleelou,31,8127,4,bedroom pop | dream pop | indie pop | indie rock
+1709,3YEsNNbHlb88K9QCog4R0Y,NPC,35,8126,3,dance | dark electro | edm
+1710,5pHwJakVgh9gOqUEoT9ZYz,falcxne,37,8106,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1711,4unjY2cWa4org4JmrS0GES,GreenWoodz,39,8078,0,
+1712,5W9bmjm0mv5XitfBGynVN1,Charlotte Diamond,43,8058,0,
+1713,08vqoIPzUKFbYWJLfwiz8a,James Wyatt Crosby,33,8050,0,
+1714,2AQF1jj79zuIK0HFMSPn91,King Melrose,32,8050,0,
+1715,0DgTGEWTk0pHJ3SB0tDzzf,Sparkee,36,8044,2,electronic | house
+1716,2VSBr2zu3GbXc2qMR4J4MX,KROY,37,7994,0,
+1717,1SJSnoggDVPSbOqpIn2yAg,Jafu,32,7993,2,dubstep | leftfield
+1718,3aAo0qwTvgRwURTzzQ3frr,Zorza,33,7987,0,
+1719,3xJcQ2MhRmBDpyFTR9EyGF,Scriptz,38,7940,0,
+1720,22LLgS9VdydAJSBQXUr8r2,Francis Degrandpré,39,7877,0,
+1721,7w7g3NoDd7yITLuPp8kmfg,The Royal Foundry,33,7870,1,alternative pop
+1722,6PnzwaATnHONRc26Zs81XO,Anthony Kavanagh,49,7821,0,
+1723,2clUjxvyf90rQi8Rz7absT,Marc Jordan,32,7820,3,jazz fusion | rock music | dub music
+1724,2UV0xpXyJukSl1LErTk4Fo,Rau_Ze,35,7766,0,
+1725,0O8f8ea4d3UvxzrJxkYIb0,Glass Petals,31,7724,0,
+1726,3aswb2tJV8Qys1Xufxn59P,Rhys Fulber,40,7720,5,electro-industrial | electronic | industrial techno | techno | nu metal
+1727,4NbXgsVateteD9AoPrOj85,An April March,36,7670,3,dream pop | indie rock | shoegaze
+1728,4pSblOY5JbkH00p2q8VQYL,1969 Collective,34,7646,0,
+1729,6jdST36R49wOl2Xgy5TOjv,PETiTOM,47,7566,0,
+1730,7uRYXdN5CZeHV5nYOGol9x,Mon Doux Saigneur,31,7562,0,
+1731,0OnVUhC12ynNpOuQsRgXLl,Junia-T,31,7530,0,
+1732,4sL9uMYCk8NDAhimqhVSlB,Pacific Coliseum,32,7500,0,
+1733,0yA6zmKmNXjUPSZyfDZji7,Black Bear,39,7494,0,
+1734,5kXJshJjcsTBy1ZiDOQBWE,Half Asleep Games,35,7491,0,
+1735,2UKtH8VoQ4nJl77F9pBf9U,Raygun Cowboys,31,7446,0,
+1736,0TT7iBNHgH8NGc6vX5Vodo,Nimus,53,7431,0,
+1737,39Igqv4O9OUd0De2mCdB9K,The Arcturians,36,7344,0,
+1738,4OyTM2zSEE5t9D9bghE0iS,William Cloutier,39,7318,0,
+1739,79kloYBe4FaMHh6lG7VaG6,Mike Reno,37,7247,3,rock | rock music | hard rock
+1740,5lHb57DpHI6R6pp81EyvPP,Chris Murray,32,7191,2,reggae | ska
+1741,0KA6hGOfI1cXBiRikEXwoa,Pealeaf,45,7134,0,
+1742,3yg2vJlvkadhe8wLeLlzxt,Thierry Larose,35,7124,0,
+1743,1IzmTWOBk33eqWZmWpxUqp,Cité,53,7098,0,
+1744,3RuKMixE6jnuXqEx1Jy1om,Steve Kroeger,42,7033,2,dance | electronic
+1745,77tfrMyPTZhylacDaqY8SQ,Clara Smallman,40,7008,0,
+1746,4BxJYbvCLVAO73rMZ6yTKJ,Memorecks,37,6998,0,
+1747,6ukap43wMqP6mHC8SNB0Bj,The Noble Six,33,6965,1,trance
+1748,7H4OVhyKr2lE5XWyLJa6Gs,jed and the valentine,32,6956,0,
+1749,7KgcPkeaO1Rpa4MFl2sLOm,Kubla,37,6858,4,blue-eyed soul | funk | rock | soul
+1750,7p24SkpCc94fUK8rPK3JHm,Black Pontiac,40,6856,3,garage rock | indie pop | rock
+1751,3lj7jldByrrpUgW5Je8o1p,Amy Millan,39,6821,1,indie rock
+1752,2mNOoqXYY177q7TtuqJL9q,Nathan C,42,6819,0,
+1753,0iSzKDOBxXcsprOEpEFw9B,Division Street,35,6796,2,synth-pop | synthwave
+1754,64SLcw5gWgSlsdXNQfEs44,Valence,33,6767,3,baroque pop | indie pop | pop
+1755,1KV1BqrUpebQPqVU2r89xc,Aleesia,45,6697,0,
+1756,7yMAFCnx0clryFBMwaQI3Y,Domeno,34,6666,0,
+1757,4zxMVHfIt3uZ5e5PTgl0ax,Jakkyboí,33,6663,0,
+1758,781516XewTgtGAnpg6dlmd,Jully Black,32,6632,1,contemporary r&b
+1759,4Hbu64CrdG7DMOmKl57S0Y,Shirlvin Desir,31,6601,0,
+1760,0z5Sp5kPFConDlXjb0V9vJ,VANISHING GIRL,36,6546,0,
+1761,4i9PacC5mAjVi8DzWcpmxz,Futurewave,34,6465,0,
+1762,3w3WvgJIJUULlh54GymlLR,Teo Laza,33,6457,0,
+1763,7H1SOFqIfsJbHGTHC6TGjH,Johnny Farago,32,6454,2,rock | rock and roll
+1764,20Jboo9DFLN2MlZPtXQt2u,Darren Rahn,35,6438,0,
+1765,2RBJhPBOr8mI5evwaL4HR3,Ghostnaut,42,6428,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1766,4Ek6o0wAOWVwVIiiFghzkA,shamlo,42,6393,0,
+1767,74vomhFyEN8f0BWalnRmJc,Travis Savoie,39,6364,0,
+1768,6T9kdEIYDzBGxqO6X1Fl63,zensei ゼンセー,33,6342,0,
+1769,7jzorVHG8H92WNFGhpYjeI,Hert Leblanc,31,6332,1,country
+1770,5dWiBOsD2jLvYWUSR9XdaZ,Matt Storm,45,6327,0,
+1771,06xgwbbr9uaPpoGsCf9NC4,Dana Vicci,36,6318,0,
+1772,7oYdrlz2ZllyvCmCZ4c0MK,Ian Wong,43,6292,0,
+1773,6Z7e35747Ty7EmmcOaKa8o,Connaisseur Ticaso,31,6290,2,gangsta rap | hip hop
+1774,419YiM0RHQExEtnMTMaIID,Lukas Rossi,37,6274,1,rock
+1775,0yxqzeTXKE8mrIG2PCxyf6,Classik,37,6222,6,alternative hip hop | boom bap | conscious hip hop | hip hop | jazz rap | hip-hop
+1776,07icU8dCi2MTeBGuvN8NyL,Mathieu Fiset,34,6203,0,
+1777,0qPfO5FCAsfqK3pgqBSAJR,Fred Mollin,60,6194,0,
+1778,0QtcpCL4tNjrrviSwZpuyy,Francisco Casarotti,33,6185,0,
+1779,5ou3jxRm9LFgxvuZij5LBT,Jesse Brown,48,6180,0,
+1780,71GvXWXg9NgdanmMg9XWHo,Viviane Audet,45,6102,0,
+1781,3OkT1SRceq0PfwGWmTvFab,4Korners,46,6086,0,
+1782,3kGb6rbzho9vMGCFbL9taq,amped,44,6048,0,
+1783,4731oj3P4TxYAtySgdYYHl,Kan Gao,35,6017,0,
+1784,7MkglOKmkE2iIJOZngg3Kj,Lia Kuri,38,6000,0,
+1785,5MOQAMudR22V5K5P9rDF32,Polaris,34,5991,1,drum and bass
+1786,7xX39IyguhWsTIg4eU2reH,Seth Rogen,48,5985,0,
+1787,45tIGuLKx3RA70cm4rnSLH,HAMRO,31,5961,0,
+1788,6m7YfL6SLo94WxTEXHVaFN,The Fables,42,5938,0,
+1789,4pQUdw4cZ8T8P8Lsysqzle,Rageminer,42,5937,0,
+1790,1pT5N4DANkbWPnrXQuDJPM,Tel Kel,40,5894,1,hip hop
+1791,4KM2fWVoNDDdgrKmk41Ygy,Nanette Workman,43,5869,1,pop
+1792,2YQJdQtHgTYz4u9vvf3DgJ,Forrest Mortifee,41,5867,0,
+1793,3C98MKP4oHJRxdNCnbRZIf,Rum Ragged,34,5824,0,
+1794,3lF1gW0El7u8ChPBgl7v8r,Peter Jackson,34,5796,0,
+1795,7KF4feJQfiUhHtMrguWdi8,Ernest Monias,31,5795,0,
+1796,0P6soo9LS5O854DcUpEtSc,Elliot Page,37,5774,0,
+1797,23IfCri6gBm5rpDuu6hWeN,Michel F. April,31,5738,0,
+1798,1oP33Qef6w5SeTOfyoKoTu,Les Gars Du Nord,33,5683,0,
+1799,3eqhnCIai0Lp8F1qi8NFiS,Huis,32,5663,2,neo-progressive rock | progressive rock
+1800,4PKHlnz8cQ79kQ6kd3GufJ,Da-P,33,5634,0,
+1801,0WgGNGfn5nr4B1d5nhn4r0,Lofty,41,5571,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1802,25JtC3l1STnE2GptoHKXdD,Alex Crichton,40,5522,0,
+1803,6rTFfPwNNFIpBOdBShd47e,Hahlweg,34,5499,0,
+1804,3jUCC3z6XfyxBbGir9OcHK,matt mcwaters,42,5494,1,lo-fi hip hop
+1805,61c8McUZCtrU9WOjvFkyiL,MEDZ,37,5461,1,electronic
+1806,7mj0ykOd4nU43TFvJobbyq,Martine St Clair,32,5455,2,ballad | soft rock
+1807,512N8AirvONRHLLZg5cjC0,Mark Sparling,38,5437,5,chillout | contemporary folk | folk | folk pop | instrumental
+1808,44lrOzL1Wn0nzt5nhWzkfG,Kale Joseph,42,5392,2,r&b | soul
+1809,0XkKzWXudWJloK6SWsH8B8,Mike Clay,36,5391,0,
+1810,1bZhxzq9mhYkPf0wdxGko9,Danyka Nadeau,43,5361,0,
+1811,3o4GlelHWI6tlB04MACpS6,Spitty,31,5356,0,
+1812,4v7z4d0nyIY3mWGz1AXoK1,Jeff Danna,41,5353,0,
+1813,4JNaMxBxA6eqY6QYRj5jDK,Star Académie,34,5343,0,
+1814,2UP3E5PuFYs6mRpeuXJUq4,Takis,31,5299,0,
+1815,3BwAAR1uCuMrml0o8WnjNu,EB3N,31,5275,2,contemporary r&b | r&b
+1816,49gu1QHXBPcWoeT5cyAGqG,Laura Anglade,33,5268,2,vocal jazz | jazz
+1817,2B3DdwYxUSSrYdda9V2UL0,STORRY,37,5257,0,
+1818,6PelNgdyZOM6atJKx5YoQX,ZORZA,55,5234,0,
+1819,574kdGr9fdC7k7ZUOpbNb5,Marc Hervieux,33,5173,2,opera | pop
+1820,3aXox59c2JVDCGYgB16WmT,Ruffneck,31,5151,1,hip hop
+1821,0Th7ebqyWRIwNfNDIkEpNX,Aloma Steele,35,5120,0,
+1822,7axjaaukpvCevGVNWKpYL2,Rhyan Douglas,31,5116,0,
+1823,5fLp7OniH3WILGy9DBSPNC,FION,44,5102,0,
+1824,5eu335GvCPHQ1hTJiH0zJt,Neighborhood Libraries,34,5069,0,
+1825,5XmuPCMjLwYLKWvOCyh6jK,Joyia,33,5055,0,
+1826,7vanGeJe2e33ZvOhzD1bC3,Marie-Nicole Lemieux,34,5023,3,classical | baroque | opera
+1827,3ZiiIxwcdE60xHzCQ35ewj,La Pietà,47,5008,0,
+1828,3KMkQ4hHVUXhx7TKLhgBxT,Natalie Di Luccio,44,4991,0,
+1829,7nzgBxjw2Co88MGWjMnl4c,Raccoon,32,4978,2,hip hop | hip-hop
+1830,77wQMkmWWxX7UjLHH6nVK6,Boule Noire,31,4952,6,dance | disco | funk | r&b | reggae | soul
+1831,5nAWMdNNuSpUNxzwqaBQQr,Nate Haller,33,4936,1,country
+1832,563dtu7YhG2vW5KPAwMgC4,Ari Posner,42,4928,0,
+1833,23l9JLbR4HKMyJLY2WuiNw,Katrine Sansregret,40,4895,2,pop | singer-songwriter
+1834,4pJ8HL3kT31Gc3fqXQBG9c,RMS,37,4883,1,drum and bass
+1835,1FP4heXvLvszOmtLlzOWqa,Arsx,32,4866,0,
+1836,0KDbBK1pnCWEL33tRNwDhD,Catherine O'Hara,40,4860,0,
+1837,2v7q6g8FLhc74i4gBBdruy,Skye Holland,38,4845,1,electronic
+1838,3HhrftnwBRRopMc07FopkK,Statzz,36,4809,0,
+1839,0M93Gh9vPXf1XKa3CqchZF,Anne Bisson,32,4783,1,smooth jazz
+1840,3WPVCzLStWkPPaGQKJMVkr,Alstad,50,4734,0,
+1841,0hVqrbvEPj0tPpkOj9zFyD,Joseph Edgar,31,4733,0,
+1842,3mApY9rTsyOMlwOSU6Ks16,Vienna,34,4717,0,
+1843,2RK3yBP8NFH1CLOEj0BIAM,charlie dreaming,32,4696,0,
+1844,66MHOWX8McW33r6RTu49ZY,Ourson,57,4640,1,ambient
+1845,2rjQ9QqeJOXxYbTzvbP8BF,Rick Moranis,39,4637,0,
+1846,0Jjl71AwTHhQlvhSeugY8k,The Martin Boys,32,4604,0,
+1847,3gpDegDcUdkEFX0EGWus2x,Kimezaa,32,4575,0,
+1848,0XQ7VqBPyDUAb0pcPLZZ0O,So Loki,32,4567,0,
+1849,0YjUXIuubffRMoxE6jvosS,Caleb Chan,45,4566,0,
+1850,776UugG4CdQlYfsEUVCRqb,Nina Carr,54,4487,0,
+1851,50lWb5uxbtFDb7Dkh2BNVu,Norbert Kraft,37,4478,0,
+1852,0westTqzCnTkVzfHwEsoUy,Deep Dhaliwal,33,4465,0,
+1853,24qlcGFRlSIGVpvWmWkCFN,Adrien de la Salle,55,4462,1,classical
+1854,77vbRLApUtIjEvFLDdL7dg,TWINNS,43,4459,0,
+1855,0uKimyi4W5pyq4bNKqWANI,Grade,41,4418,2,emo | melodic hardcore
+1856,3LYl9B0Gfmz00OwCTKCkCh,Fuso,32,4416,2,reggae | reggae-pop
+1857,7FIxmez8QvEKSOROoCqoPQ,Steve Barakatt,40,4375,0,
+1858,6Hyd8L8cnUxrMhN89nlgAb,Rachael Schroeder,52,4326,0,
+1859,1fMQutD7EmZamY65WftFWm,Rico 56,38,4323,0,
+1860,33lm6MIpEXiHzv06MUIUBu,Liona Boyd,32,4303,1,classical music
+1861,1g9j6GF1jyjrhixt3Vurzs,Courtney LaPlante,43,4282,3,metal | metalcore | progressive metalcore
+1862,3zBlhaQIMQtlpUEwYQoOoM,frown line,32,4266,2,alternative rock | indie rock
+1863,0uLoiIx5FHquutLKMM93bY,Jowee Omicil,39,4247,2,jazz | post-bop
+1864,2I2mBsrn9VipdyXtAwFHE1,86LOVE,44,4242,0,
+1865,35OJ5CJ1uS9gUas2RlDxmF,Jaida Dreyer,32,4227,2,folk music | country music
+1866,4Ybj0IqmuPWSp023XnJpCD,ANGEL CANNON,38,4092,0,
+1867,68XL9b5CHwRP50KMcVGl33,Factor Chandelier,31,4066,1,hip hop
+1868,1cdXZUfRhXZ8DnwMV4CcS5,Sugar Jesus,50,4005,0,
+1869,1LgEmkIWxBhh25V06pRGl2,XYSM,54,4004,0,
+1870,7pmekO18BaEQ7xy8RlZeAT,Sarah Jeffrey,43,3978,0,
+1871,7hQoq2b8yKBufTrGbxCvt0,The Town Pants,41,3978,0,
+1872,2RQnTQM6OQd8dTUDF7UsT7,Boi-1da,41,3956,1,hip hop
+1873,13RFyNCsEY0Id5LqM9Fxup,Karter Zaher,33,3922,0,
+1874,6qNTW3XIYFh6xV9V6Ymcgo,Consilium,53,3875,0,
+1875,2uLLmndNOXyB4XqMH3auYK,Louis Lortie,34,3846,0,
+1876,2yxcToDb2FZV2tPnEt3cUl,SØLYS,32,3834,0,
+1877,4uIS04jAnN9jbFGTcLL9UP,[SEBELL],34,3812,1,soul
+1878,2UlXIWBLOjskz5esa7ec2j,FAANGS,40,3811,2,pop | pop music
+1879,3GT4IGstVcYnCkbxKsHAuj,Annapantsu,51,3799,1,pop
+1880,4MStgkjCDOLFVmyMMmUo9v,Classe Moyenne,38,3799,0,
+1881,489bascphvFqA0IvtYhc3y,Jt5k,46,3776,0,
+1882,0RXO2ozd11vyo8ehxYGnZ6,Trevor McNevan,37,3742,0,
+1883,4F6d5pVnChKy8CcMBaZ1Ja,Lhasa Petik,37,3714,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1884,2CIdibKYdqFN9ivfLFA7hj,Cab'Ral,32,3677,0,
+1885,1peMLUHoO3t6DsuIGMP2vQ,Aaron Marshall,33,3653,0,
+1886,4gTJ4MkZcCantFX5zlRRI8,Toronto Symphony Orchestra,38,3645,2,western classical | classical music
+1887,3V1CgXZe3cFkJ9VDSeFKkl,Attila Fias,40,3639,0,
+1888,6yNer6qvaSzSUpOezir835,Veronica,37,3624,0,
+1889,1lQ4MIAHlKeAEKEJXfOZN3,Forrest,40,3621,14,deep house | electronica | house | melodic house | progressive house | tech house | techno | afro house | dance | deep tech | edm | melodic techno | organic house | pop
+1890,3WaxIOxGHCCrhx840jEGuL,Jordan Officer,45,3604,0,
+1891,75VPGcVJ0CLIYJr6fDZ5IV,Francesca Gagnon,34,3602,1,world music
+1892,3JVVGMRtCA1lsynAOn8AU6,Ivan Hartle,42,3598,0,
+1893,5bCjjNx0wXytkKko9jlaLl,Belle Plaine,47,3596,3,alternative country | americana | country
+1894,4W6v3SkHwSbsdCkJrzQLXl,Moka,34,3591,0,
+1895,6n4qDgsuoohAN5Q7HebLvU,Naliya,43,3557,0,
+1896,5jpgPXIFQ0RzKw2IHyS8JC,Jake Antonio,43,3547,0,
+1897,20D5XV4MYVeOl23idQan4B,Josiane,36,3538,0,
+1898,2KgIhGBEJK4W6Uw5WVeoaV,Michiel Schrey,50,3512,0,
+1899,3lV9hq2ucA2hYlq4OmhhFR,Masahiro Takahashi,33,3465,0,
+1900,5p00nwfrUcZvA9WbXZeQOk,moondoggy,38,3450,0,
+1901,2Z2GPhrq7UG7AMuOYjcn4m,JordinLaine,31,3443,0,
+1902,1j6koOpTHnrf3MMIn9cKHm,Mili,34,3438,0,
+1903,39KOW7xbNWdI7SBMcXlo9d,JF Pauzé,32,3401,2,alternative rock | néo-trad
+1904,5biCyT4MF6VeO67WW5t4sv,Eadsé,35,3359,1,pop music
+1905,3pyGXjDKAt3czGsh7vxkT0,Sarah Watson,52,3353,0,
+1906,6X0xLOYFVNmRVbKM7t46X3,Marie-Annick Lepine,34,3346,2,alternative rock | néo-trad
+1907,1DXXGN22iihmr6gKcYwuWg,Velours Velours,31,3331,2,pop | pop music
+1908,1OOqRDxjjXJZaHjgliZaHc,O.Z,31,3316,1,hip hop
+1909,50w3lD1tVFon2IBD8jRBOO,Harmonic Pathways,58,3311,3,ambient | neoclassical new age | new age
+1910,7tYNQF6fww1VELqVD0TBeb,Lostboy Carlos,40,3289,0,
+1911,7567HDjus3OchzVOdkLnDX,Johnny Ciardullo,32,3256,0,
+1912,5TjfRHDPGSphgwJaiGauqT,Sinca,34,3224,1,melodic techno
+1913,6AAhs4ooZ8UUIuuhWj1ZjM,flowanastasia,42,3165,1,drum and bass
+1914,6wrD0NOeNUdjXAOJdA2J38,Zara Taylor,40,3162,2,edm | electronic
+1915,1J2o6jzPivBLb9QmtJ1DZH,Matthew Chalmers,50,3083,0,
+1916,5MGKryqtJfI7dlfJMTBQM0,Dillin Hoox,40,3055,0,
+1917,65taSIk8y1qNzK8ddRewQe,Tania Zygar,38,3045,2,electronic | trance
+1918,4pS3AwZi3Nd0klW5yEE1Le,Laurence Manning,41,2987,0,
+1919,0AJWI2oTTVSHbaE6tpzCJB,Damhnait Doyle,35,2949,1,country
+1920,6RhsmFAR4zGvbXwABZZIRp,Countdown Singers,31,2939,0,
+1921,2PuVXcb4GciJANBoS1mbuA,Marc Robillard,34,2855,0,
+1922,3OktdsskNPl1C0BhqZABKM,Mahéja,35,2823,0,
+1923,2QrdUUBPUaXYejNXrifrko,Logan Pettipas,35,2741,0,
+1924,7Ee7rIUB6OkmfxeqCKiGPu,Sabrina Gomes,48,2729,0,
+1925,1WbvLPPRx9AHgPt2OwUbi3,Omar Raafat,37,2718,6,ambient | contemporary classical | electronic | instrumental | pop | post-rock
+1926,5ImELkd8OgfpnIKfvCSmX8,Jeremy Vancaulart,31,2712,0,
+1927,3GFFvgdcY4wSg6dbtIc3pH,Grimm,33,2701,2,drum and bass | liquid funk
+1928,4Xjxonsw8YU2tX5MR7n0r8,Ron Korb,33,2687,0,
+1929,7JslHxRm7ssgevJMtYUfCL,Big Al,31,2647,0,
+1930,64lYrmxOvVvuiNyENyf3m3,Nick Wisdom,31,2646,0,
+1931,2RgfDvNnwJPMLSUu6H3kuq,Tilsen,35,2641,0,
+1932,2j6jDlTTN4EW5HVEOn25p2,Ellyn Woods,41,2621,0,
+1933,26fsavNxrXVdRK7wL3jZKb,Imanos,39,2558,0,
+1934,14F3jEeosuaJHvcu2el861,Oleksa Lozowchuk,37,2542,0,
+1935,37tqE9Ue451lRMSdcy8BA5,Lvst,33,2540,0,
+1936,1RuyU38m8bFrOef3EeRHM8,Jacob Tremblay,34,2527,0,
+1937,2dvThKiNFqpd5CVFCtJuFf,Baby Nova,44,2509,2,pop rock | indie pop
+1938,1FVbng9WjrAw3kLWaLLFhM,Lindsay Munroe,38,2492,0,
+1939,08vjahfL3l3XIIUYgCTLY6,sixteen,42,2458,0,
+1940,2Q3fzVtVkaXyktus2z6TtD,Steven Beddall,33,2458,0,
+1941,23hMSJlSk68cUMqC9tzJv7,Bobs & Lolo,33,2455,0,
+1942,4816tiO0G1Zn52kd5J2KYn,Will Arnett,40,2437,0,
+1943,7nK4YiFHZPLKM4moUWZleH,Ron Allen,39,2418,0,
+1944,77ZyDi3WOcyp4Yxa9HFV62,Ashley Slater,36,2413,0,
+1945,0eDNDJ6p75kQRD2dYx6qL5,Francis Skyes,45,2407,0,
+1946,6zxsn8XiVwz1Xs6uUvJ45U,Raj Ramayya,33,2402,0,
+1947,7IF7emaerV9vIoAjey6IHe,Colin Munroe,37,2384,0,
+1948,6cGxRgjUNOdLJ1dJby1GmS,Amity Fall,42,2377,0,
+1949,0v4es8yvR06oDJWG57Fxi8,Barry Harris,40,2265,0,
+1950,4kaKtscY9uw3TitaJYWOyd,Jeremy Lim,31,2261,2,chillstep | electronic
+1951,6tLB3u0PouAAwQXDRFuiSk,Howiewonder,48,2250,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1952,5eXoCTlZLghzUNQB3xTAuC,Moonlight Echoes,51,2233,0,
+1953,2yKV4NC2QGvQEPdSAkVfkY,Richard Darbois,43,2205,0,
+1954,4jS4FtPkA8eOSeXKlRz2dl,Los Audio Kimikos,35,2192,0,
+1955,2vOgNb4LPrGHnEiyt1VdkU,Dabu,37,2178,0,
+1956,01qiJfvXOvrFjFcwwmZ6yc,Darianna Everett,51,2132,0,
+1957,3tTrvuZL6yAhHb1x2iWlBY,Liinks,31,2102,0,
+1958,2hE6W430BpJRCFBNgZE3jB,Devan,32,2066,0,
+1959,0JjlFfPu43HSIHEUP3zKvP,Les Violons du Roy,33,2049,0,
+1960,2ichvOEY8OwpGaodYoOELd,Sarah Spring,44,2033,0,
+1961,1b83QsnZFe3kwjmaExNMAM,Alex D,42,2023,0,
+1962,2bB5sgX0lJUBtcrA03fXCa,Adrian Talens,31,1996,0,
+1963,4xDHG9X8YzLa2CYMotaig3,Nora Kelly Band,32,1994,0,
+1964,7GMYzNA0bRpY22DBSOVw65,French Class,31,1964,1,electro
+1965,5iksvBurqxFh3zWac6GZGs,Simone Denny,44,1947,0,
+1966,0p9ozwnqaVgVFSLMJAST4O,Neighbour Andy,31,1941,0,
+1967,37htsUluyrHWgAiiLankOK,Matthew Zeitler,32,1915,0,
+1968,6TkolBM4MZMH9ed7Vln8Tq,Constance,37,1901,0,
+1969,2KmSiDpQnAbEw4JTVFGJxH,Keris,31,1901,0,
+1970,2Lpa0mc3Ab7kpdM0WrypVF,drug bug,31,1873,3,art pop | art rock | emo
+1971,0gEyux9kfm4eISIsEtLu4w,Kilometre Club,37,1832,0,
+1972,69ftfICho7bWPjTg6EgHr4,Andrew Austin,34,1821,2,alternative rock | indie pop
+1973,0JcaREL6qQ9aJa8LNnDOJC,Lofi Cody,38,1818,0,
+1974,6CEtNCfXfEPpei0YBb0ZCh,Mint Simon,32,1813,0,
+1975,3SPEuHo0MHKNRYCZfPiij9,Avry,31,1808,0,
+1976,012xNfNlm7MiRwB2DuLaAu,Peter Belec,41,1758,0,
+1977,29eVvwQJ6dwSiykc8RtlpG,Jenna Pemkowski,32,1722,0,
+1978,1Nb0Hhq6PIvqZNDAXr34zW,J.J. Ipsen,37,1713,0,
+1979,5RxgxGNZIXJc48ZGWTi3rJ,A Girl Named Sue,34,1710,0,
+1980,5GlnTa5AGHo9hhKuon69KB,Janet Tung,46,1669,0,
+1981,3GvnGpA4bEqkq9FDeA2NEv,Amin Bhatia,42,1664,0,
+1982,3XrRt4tc8xQk7ANDbJjZsv,Berezy,47,1653,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1983,2KXYFI4KgMpIDpkHisArTk,Aradia Ensemble,44,1653,0,
+1984,24snO5m4Z01DjKf5gtl14T,Fred Paci,51,1635,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+1985,2tGi3flDueKAWtThOESXo5,Stéphane Tétreault,42,1634,0,
+1986,4weid71nei8BXt61GNFZiQ,earth2zoe,36,1620,0,
+1987,0FMs8jdi8ZDytPlwRKWFDC,SaxAndViolin,42,1612,0,
+1988,3yyKN1U17S9ckFgX24PCmL,Andrew Lampa,38,1584,0,
+1989,15y9zAEE8UaiSmdmbG6gja,Bahrambient,38,1581,2,ambient | new age
+1990,6XGtiM0L6sf7QoLpm9K782,Jonathan Steingard,39,1555,0,
+1991,1VbP2VbyU1Ht1wtIAMn4Gc,Darryl Kissick,43,1482,0,
+1992,3LzSjgXJnvwHq4w9aN2uwA,Jack Lenz,32,1482,0,
+1993,3xkWDJty3mvBD37vL278WG,Milana Zilnik,33,1460,0,
+1994,5TmnMc1b7SgD5It8z1tc8u,Dj Ace,34,1443,0,
+1995,4jhzzWw1hUD1WeZT73WW4D,Sun Echo,49,1441,3,ambient | neoclassical new age | new age
+1996,7BVtVkTHELo9MhYm6Jjo9a,Don Gillis,32,1436,0,
+1997,7tHMZIoL7q0wWasr0vku1K,Andrea Macasaet,37,1416,0,
+1998,00MWO9aNCxqV0zfezWZ5j6,Sarah Dugas,32,1400,0,
+1999,0Rrz0CY0wBXcRWsen048FH,Emilia McCarthy,45,1366,0,
+2000,6IeBUOW8MyihZUBtYRdKYv,Setou & Senyo,31,1324,0,
+2001,3bmpMHIiXjoOP4KORU9bCL,Bryan Finlay,33,1320,0,
+2002,3GtCcIcc1IRvztdGiKBCZL,Zachary Gibson,43,1314,0,
+2003,11PwmjAI0MyeST8BA7ipB4,Gabriel Fredette,38,1307,0,
+2004,0QFetakbVZD86mLaPGJy9Z,Anna Cathcart,47,1282,0,
+2005,1rIUs5FD6pwDvRkti98lNr,Craig Smart,36,1273,0,
+2006,2yi9c8OXkt7PrwbBFOMgjP,Simon Ward,37,1265,0,
+2007,3ZC5p9tAVLeSRmABaBiVCQ,Orchestre Symphonique De Québec,43,1249,0,
+2008,52wdnYQYvInaR4rU1xy3AI,Anne Crosby Gaudet,43,1205,0,
+2009,38cD8Rgj90SnDQFCmBGwUS,Victor Garber,31,1200,0,
+2010,2YfbBP050Xr7rbtPl1Iypg,Charlotte Day Wilson,53,1165,1,alternative r&b
+2011,5laMomQR4uO3PR7cNNkWQy,Henri Bentley,39,1151,0,
+2012,2aZII4u5vhdDD2aCKvPfnU,Myztiko,39,1131,1,reggaeton
+2013,6fYDXDg4v9pB9iWld6khVZ,Rabbi B,32,1125,0,
+2014,6qFnkXKWazlAU0OPb4Q4a1,Gray Hawken,36,1054,0,
+2015,3lW2TwaDaPy2SglivFG9Wj,Scott St. John,41,1029,0,
+2016,2U5ydXYaZswFOmkgcHlcld,rvnti,34,974,0,
+2017,21FQhyoIhJ33J5hLcHhLbf,Sarah Houston,40,962,0,
+2018,2B1WDQaYQOXpRi5TH1rUCk,Kristina Helene,37,947,0,
+2019,59y6xFfVvHz8wtzEWMPtvC,DaleoDaVinci,56,886,0,
+2020,2qAHim7arWxVIhri5JpBry,Jack August,55,867,0,
+2021,6mQq1t85KvruwNqNfU8sPL,Isaac Alstad,44,854,4,ambient | classical | modern classical | neoclassicism
+2022,0z0mhVbOyxSwlRl0970gYj,Lucy Maud Montgomery,42,842,0,
+2023,3bNuWq0M8RfS3YzVOWcgWY,Marlin,31,835,0,
+2024,6VWF2yvImHN0qwgLPzeJm1,Sweet Rush,49,819,0,
+2025,0CRbBSZqPI9g9oNTSYNjCO,Brian Chan,45,791,0,
+2026,4taljiOosjIdeX91ScbQj2,Merseh,32,771,0,
+2027,3H1AhCg1QoUO8Hnl10Ze3E,Lilianne Coeverden,32,765,0,
+2028,7lafkBbFAB9lj55YzCzKqW,Annika Catharina,33,764,0,
+2029,4jO3BZbmJcXOlIrIsWPSqo,Arbee,36,763,1,ambient
+2030,2Vx2Zfx7Gxu6A6xbwbbtFg,Michael Janzen,39,761,0,
+2031,7lyU0zKn0p7RDoXFoL7opK,Danielle Ryan,34,744,0,
+2032,017LB7BYpa2Bmvzbkg0fHE,Tiborg,31,744,0,
+2033,3LoO7TNHi4wqe78tsBMMv5,Brxvs,39,742,6,lo-fi hip hop | chillwave | downtempo | instrumental | instrumental hip hop | lo-fi
+2034,5kUWsq1pHpuv9l40ceqNvY,Jeanne Lamon,40,732,0,
+2035,26QKf6FL7JcSuAkoos1WW5,Savannah Jade,36,729,0,
+2036,2KETNse3N25ZwsHhq2iQnt,Aileron,60,678,0,
+2037,0zlZCydBni2a9pDgdNMoYy,Michael Schade,40,666,1,classical
+2038,0wAro1sUpzB0UDbBAER6ek,LIKWID,43,631,0,
+2039,0z1Xm1EDwfBTBpsMQlBFOD,Bernard Labadie,34,628,0,
+2040,6uyugtkUnBNsMZNGmkj9oX,Rose Motion,33,611,0,
+2041,3y8M1ang4ROGAaGylWXlk2,The Pink Noise,48,603,0,
+2042,0GwP2VFRGAt7RaZwjDQHN6,Racasse,32,591,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+2043,3vBQx85S7A8c09r9FATr37,Zach Chico,39,585,0,
+2044,5CaP1iRqgYmjt1t9WSFHYG,Gabb.,42,579,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+2045,7oUY9jIWAyximHCUpXGS99,KAYTRANADA,52,531,19,hip hop | house | alternative r&b | electronic | afro house | bass house | bassline | club | contemporary r&b | dance | deep house | electronica | experimental | funk | future bass | pop | r&b | trap | uk garage
+2046,126P8vRqW1X8AOS0LfKbtA,Ron Lopata,42,512,0,

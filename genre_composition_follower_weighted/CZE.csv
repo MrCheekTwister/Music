@@ -1,0 +1,68 @@
+rank,genre,follower_count,artist_count,percentage
+1,classical,964396,16,23.1896
+2,big beat,900217,17,21.6464
+3,orchestra,838136,8,20.1536
+4,chamber music,711551,6,17.1098
+5,folk,526708,5,12.6651
+6,horrorcore,399908,7,9.6161
+7,schlager,373754,1,8.9872
+8,schlagerparty,373754,1,8.9872
+9,dark trap,248756,1,5.9815
+10,punk,233697,12,5.6194
+11,death metal,181572,3,4.366
+12,grindcore,181572,3,4.366
+13,thrash metal,126443,2,3.0404
+14,ska,93465,2,2.2474
+15,deathcore,84199,3,2.0246
+16,children's music,51574,4,1.2401
+17,black metal,44776,2,1.0767
+18,djent,44376,1,1.0671
+19,progressive metal,44376,1,1.0671
+20,melodic house,42907,2,1.0317
+21,medieval,41550,3,0.9991
+22,chillwave,39607,1,0.9524
+23,synthwave,39607,1,0.9524
+24,vaporwave,39607,1,0.9524
+25,progressive trance,38432,2,0.9241
+26,trance,38432,2,0.9241
+27,melodic techno,32516,1,0.7819
+28,tropical house,32516,1,0.7819
+29,celtic,32209,1,0.7745
+30,folk metal,32209,1,0.7745
+31,neofolk,32209,1,0.7745
+32,drum and bass,30196,3,0.7261
+33,metalcore,30061,1,0.7228
+34,folk punk,28016,1,0.6737
+35,ska punk,28016,1,0.6737
+36,idm,27708,1,0.6663
+37,nu jazz,27708,1,0.6663
+38,drift phonk,19889,2,0.4782
+39,phonk,19889,2,0.4782
+40,ambient,19216,1,0.4621
+41,opera,18684,3,0.4493
+42,deathstep,16477,1,0.3962
+43,drumstep,16477,1,0.3962
+44,turkish hip hop,15177,1,0.3649
+45,turkish pop,15177,1,0.3649
+46,deep house,12935,3,0.311
+47,cold wave,12048,1,0.2897
+48,darkwave,12048,1,0.2897
+49,deathrock,12048,1,0.2897
+50,gothic metal,12048,1,0.2897
+51,organic house,10391,1,0.2499
+52,progressive house,10391,1,0.2499
+53,musicals,9319,1,0.2241
+54,bluegrass,8733,1,0.21
+55,slap house,8641,1,0.2078
+56,neoclassical,8636,1,0.2077
+57,emo rap,8472,1,0.2037
+58,classical piano,7382,2,0.1775
+59,bassline,7266,1,0.1747
+60,dark ambient,5828,1,0.1401
+61,latin house,3593,1,0.0864
+62,tech house,3593,1,0.0864
+63,tribal house,3593,1,0.0864
+64,lo-fi,2870,2,0.069
+65,jazz beats,2293,1,0.0551
+66,requiem,2038,1,0.049
+67,christmas,965,1,0.0232

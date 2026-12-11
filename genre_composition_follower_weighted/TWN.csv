@@ -1,0 +1,54 @@
+rank,genre,follower_count,artist_count,percentage
+1,taiwanese pop,51756321,381,93.5808
+2,mandopop,50459041,320,91.2352
+3,c-pop,46343372,247,83.7937
+4,chinese r&b,18728465,100,33.863
+5,chinese indie,15003338,189,27.1276
+6,taiwanese indie,14789129,173,26.7403
+7,chinese rock,12429066,93,22.473
+8,cantopop,11437817,31,20.6808
+9,gufeng,10282142,18,18.5912
+10,chinese hip hop,5111699,65,9.2425
+11,enka,994441,10,1.7981
+12,k-pop,951505,3,1.7204
+13,kayokyoku,598324,3,1.0818
+14,bedroom pop,507497,1,0.9176
+15,post-rock,368393,5,0.6661
+16,jazz rap,233291,2,0.4218
+17,math rock,210417,3,0.3805
+18,worship,180744,3,0.3268
+19,midwest emo,160815,1,0.2908
+20,folk metal,155117,3,0.2805
+21,malaysian pop,87936,1,0.159
+22,christian,86938,1,0.1572
+23,black metal,55472,1,0.1003
+24,melodic death metal,55472,1,0.1003
+25,symphonic metal,55472,1,0.1003
+26,t-pop,51071,2,0.0923
+27,j-pop,35624,1,0.0644
+28,dream pop,34998,1,0.0633
+29,shoegaze,34998,1,0.0633
+30,k-ballad,28955,1,0.0524
+31,k-rap,28955,1,0.0524
+32,future house,23120,1,0.0418
+33,progressive house,23120,1,0.0418
+34,bass house,23101,1,0.0418
+35,g-house,23101,1,0.0418
+36,vinahouse,23101,1,0.0418
+37,tribal house,20288,1,0.0367
+38,speedcore,19799,2,0.0358
+39,death metal,19668,1,0.0356
+40,deathcore,19668,1,0.0356
+41,grindcore,19668,1,0.0356
+42,happy hardcore,17520,1,0.0317
+43,j-dance,17520,1,0.0317
+44,amapiano,15684,1,0.0284
+45,private school piano,15684,1,0.0284
+46,brazilian trap,5553,1,0.01
+47,funk consciente,5553,1,0.01
+48,hardstyle,4761,2,0.0086
+49,retro soul,4183,1,0.0076
+50,breakcore,2279,1,0.0041
+51,big room,2265,1,0.0041
+52,classical,977,1,0.0018
+53,classical piano,977,1,0.0018

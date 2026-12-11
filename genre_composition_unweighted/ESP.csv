@@ -1,0 +1,260 @@
+rank,genre,artist_count,percentage
+1,flamenco,197,21.2284
+2,flamenco pop,145,15.625
+3,flamenco urbano,74,7.9741
+4,ska punk,49,5.2802
+5,singer-songwriter,44,4.7414
+6,ska,40,4.3103
+7,neoperreo,35,3.7716
+8,punk,32,3.4483
+9,tech house,32,3.4483
+10,rock en español,31,3.3405
+11,techno,31,3.3405
+12,bolero,25,2.694
+13,latin house,25,2.694
+14,folk metal,24,2.5862
+15,classical,24,2.5862
+16,latin hip hop,23,2.4784
+17,trova,22,2.3707
+18,spanish-language reggae,22,2.3707
+19,tribal house,21,2.2629
+20,power metal,20,2.1552
+21,rock urbano,19,2.0474
+22,indie,19,2.0474
+23,hyperpop,19,2.0474
+24,tekno,17,1.8319
+25,acid techno,15,1.6164
+26,latin pop,14,1.5086
+27,nueva trova,14,1.5086
+28,reggae,14,1.5086
+29,hard techno,14,1.5086
+30,latin rock,13,1.4009
+31,latin r&b,13,1.4009
+32,minimal techno,13,1.4009
+33,medieval,12,1.2931
+34,argentine trap,11,1.1853
+35,latin jazz,11,1.1853
+36,celtic,11,1.1853
+37,latin indie,11,1.1853
+38,afro house,11,1.1853
+39,organic house,11,1.1853
+40,lounge,10,1.0776
+41,celtic rock,9,0.9698
+42,drill,9,0.9698
+43,heavy metal,9,0.9698
+44,bachata,9,0.9698
+45,hardcore techno,9,0.9698
+46,hardstyle,9,0.9698
+47,post-punk,8,0.8621
+48,melodic house,8,0.8621
+49,melodic techno,8,0.8621
+50,frenchcore,8,0.8621
+51,darkwave,8,0.8621
+52,ranchera,7,0.7543
+53,dembow,7,0.7543
+54,children's music,7,0.7543
+55,lullaby,7,0.7543
+56,hardcore,7,0.7543
+57,jazz,7,0.7543
+58,neofolk,7,0.7543
+59,cold wave,7,0.7543
+60,deep house,7,0.7543
+61,lo-fi,7,0.7543
+62,lo-fi beats,7,0.7543
+63,latin alternative,6,0.6466
+64,opera,6,0.6466
+65,symphonic metal,6,0.6466
+66,rap metal,6,0.6466
+67,pirate metal,6,0.6466
+68,bachata pop,6,0.6466
+69,slap house,6,0.6466
+70,ambient,6,0.6466
+71,mariachi,5,0.5388
+72,trap,5,0.5388
+73,dub,5,0.5388
+74,jazz blues,5,0.5388
+75,speed metal,5,0.5388
+76,melodic metal,5,0.5388
+77,rocksteady,5,0.5388
+78,classical piano,5,0.5388
+79,bossa nova,5,0.5388
+80,orchestra,5,0.5388
+81,dark ambient,5,0.5388
+82,mexican rock,4,0.431
+83,reggaeton,4,0.431
+84,mexican ska,4,0.431
+85,experimental,4,0.431
+86,fado,4,0.431
+87,dubstep,4,0.431
+88,gothic metal,4,0.431
+89,folk rock,4,0.431
+90,neoclassical,4,0.431
+91,groove metal,4,0.431
+92,hardcore punk,4,0.431
+93,gabber,4,0.431
+94,speedcore,4,0.431
+95,gregorian chant,4,0.431
+96,eurodance,4,0.431
+97,boom bap,4,0.431
+98,dub techno,4,0.431
+99,traditional music,4,0.431
+100,death metal,4,0.431
+101,indie punk,4,0.431
+102,synthpop,4,0.431
+103,bass house,4,0.431
+104,italo disco,4,0.431
+105,drift phonk,4,0.431
+106,jazz beats,4,0.431
+107,hypertechno,4,0.431
+108,downtempo,4,0.431
+109,drone,4,0.431
+110,latin,3,0.3233
+111,trap latino,3,0.3233
+112,anime rap,3,0.3233
+113,christian,3,0.3233
+114,folk,3,0.3233
+115,anime,3,0.3233
+116,art pop,3,0.3233
+117,ragga,3,0.3233
+118,tango,3,0.3233
+119,son cubano,3,0.3233
+120,acid house,3,0.3233
+121,electro corridos,3,0.3233
+122,latin folk,3,0.3233
+123,salsa,3,0.3233
+124,vocal jazz,3,0.3233
+125,lo-fi house,3,0.3233
+126,progressive house,3,0.3233
+127,deathrock,3,0.3233
+128,big band,3,0.3233
+129,grindcore,3,0.3233
+130,disco house,3,0.3233
+131,tropical house,3,0.3233
+132,medieval metal,3,0.3233
+133,melodic death metal,3,0.3233
+134,chamber music,3,0.3233
+135,future house,3,0.3233
+136,symphonic rock,3,0.3233
+137,industrial,3,0.3233
+138,chillwave,3,0.3233
+139,hi-nrg,3,0.3233
+140,phonk,3,0.3233
+141,synthwave,3,0.3233
+142,hard house,3,0.3233
+143,worship,2,0.2155
+144,argentine rock,2,0.2155
+145,deathstep,2,0.2155
+146,riddim,2,0.2155
+147,moombahton,2,0.2155
+148,cha cha cha,2,0.2155
+149,mambo,2,0.2155
+150,thrash metal,2,0.2155
+151,mexican hip hop,2,0.2155
+152,metalcore,2,0.2155
+153,cloud rap,2,0.2155
+154,corrido,2,0.2155
+155,house,2,0.2155
+156,post-rock,2,0.2155
+157,space rock,2,0.2155
+158,electroclash,2,0.2155
+159,funky house,2,0.2155
+160,brazilian jazz,2,0.2155
+161,swing music,2,0.2155
+162,new age,2,0.2155
+163,variété française,2,0.2155
+164,german hip hop,2,0.2155
+165,chanson,2,0.2155
+166,italo dance,2,0.2155
+167,ebm,2,0.2155
+168,nu disco,2,0.2155
+169,breakbeat,2,0.2155
+170,choral,2,0.2155
+171,requiem,2,0.2155
+172,space music,2,0.2155
+173,indie dance,2,0.2155
+174,witch house,2,0.2155
+175,chillstep,2,0.2155
+176,jersey club,2,0.2155
+177,jazz house,2,0.2155
+178,urbano latino,1,0.1078
+179,indie folk,1,0.1078
+180,nerdcore,1,0.1078
+181,rap,1,0.1078
+182,christian pop,1,0.1078
+183,christian rock,1,0.1078
+184,reggaeton mexa,1,0.1078
+185,disco,1,0.1078
+186,chicha,1,0.1078
+187,psytrance,1,0.1078
+188,bass music,1,0.1078
+189,drumstep,1,0.1078
+190,dancehall,1,0.1078
+191,rockabilly,1,0.1078
+192,kizomba,1,0.1078
+193,metal,1,0.1078
+194,grime,1,0.1078
+195,uk drill,1,0.1078
+196,banda,1,0.1078
+197,norteño,1,0.1078
+198,stoner rock,1,0.1078
+199,german pop,1,0.1078
+200,nu metal,1,0.1078
+201,funk rock,1,0.1078
+202,pop urbano,1,0.1078
+203,salsa romantica,1,0.1078
+204,cool jazz,1,0.1078
+205,smooth jazz,1,0.1078
+206,melodic hardcore,1,0.1078
+207,post-hardcore,1,0.1078
+208,screamo,1,0.1078
+209,timba,1,0.1078
+210,corridos bélicos,1,0.1078
+211,corridos tumbados,1,0.1078
+212,electro swing,1,0.1078
+213,tamil indie,1,0.1078
+214,christmas,1,0.1078
+215,black metal,1,0.1078
+216,chicago house,1,0.1078
+217,exotica,1,0.1078
+218,bassline,1,0.1078
+219,dream pop,1,0.1078
+220,comedy,1,0.1078
+221,acoustic pop,1,0.1078
+222,emo,1,0.1078
+223,cumbia,1,0.1078
+224,math rock,1,0.1078
+225,blues,1,0.1078
+226,blues rock,1,0.1078
+227,modern blues,1,0.1078
+228,japanese vgm,1,0.1078
+229,french pop,1,0.1078
+230,calypso,1,0.1078
+231,drum and bass,1,0.1078
+232,bongo flava,1,0.1078
+233,pop urbaine,1,0.1078
+234,soundtrack,1,0.1078
+235,big room,1,0.1078
+236,punto guajiro,1,0.1078
+237,big beat,1,0.1078
+238,nu jazz,1,0.1078
+239,french jazz,1,0.1078
+240,sea shanties,1,0.1078
+241,guaracha,1,0.1078
+242,progressive trance,1,0.1078
+243,trance,1,0.1078
+244,g-house,1,0.1078
+245,nightcore,1,0.1078
+246,budots,1,0.1078
+247,funkot,1,0.1078
+248,jangle pop,1,0.1078
+249,sexy drill,1,0.1078
+250,vinahouse,1,0.1078
+251,melbourne bounce,1,0.1078
+252,melodic bass,1,0.1078
+253,industrial metal,1,0.1078
+254,industrial rock,1,0.1078
+255,vaporwave,1,0.1078
+256,vallenato,1,0.1078
+257,g-funk,1,0.1078
+258,latin afrobeat,1,0.1078
+259,3 step,1,0.1078

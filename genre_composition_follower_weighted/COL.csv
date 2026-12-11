@@ -1,0 +1,117 @@
+rank,genre,follower_count,artist_count,percentage
+1,reggaeton,232650074,43,51.8766
+2,latin,213215585,10,47.5431
+3,colombian pop,143326174,84,31.9591
+4,urbano latino,123053271,11,27.4386
+5,latin pop,75406347,24,16.8142
+6,vallenato,70081534,148,15.6269
+7,popular colombian music,22665708,48,5.054
+8,pop urbano,20223162,3,4.5094
+9,ranchera,17331060,40,3.8645
+10,trap latino,12135017,4,2.7059
+11,salsa,10968216,44,2.4457
+12,salsa romantica,8753396,28,1.9518
+13,rock en español,8074526,17,1.8005
+14,merengue,7619570,16,1.699
+15,latin hip hop,7110920,29,1.5856
+16,tropical music,5471974,44,1.2201
+17,latin alternative,5303529,18,1.1826
+18,christian,4236613,13,0.9447
+19,champeta,3988660,56,0.8894
+20,cumbia,3952021,42,0.8812
+21,worship,3775824,5,0.8419
+22,banda,3398156,3,0.7577
+23,mexican hip hop,3104739,2,0.6923
+24,spanish-language reggae,2592343,5,0.578
+25,cumbia sonidera,2065594,12,0.4606
+26,bolero,2003888,18,0.4468
+27,latin rock,1914215,7,0.4268
+28,latin indie,1784589,18,0.3979
+29,corrido,1628306,3,0.3631
+30,trova,1294533,2,0.2887
+31,latin afrobeat,1194713,14,0.2664
+32,latin folk,1074596,7,0.2396
+33,guaracha,959203,12,0.2139
+34,dembow,795027,1,0.1773
+35,norteño,667423,3,0.1488
+36,rap,555943,2,0.124
+37,dancehall,550357,14,0.1227
+38,mexican indie,522942,1,0.1166
+39,chicha,491120,9,0.1095
+40,latin afrobeats,384239,7,0.0857
+41,downtempo,383040,2,0.0854
+42,acid jazz,376056,1,0.0839
+43,nu jazz,376056,1,0.0839
+44,trip hop,376056,1,0.0839
+45,christian rock,360047,2,0.0803
+46,afrobeat,322150,7,0.0718
+47,bachata,316259,2,0.0705
+48,lullaby,275145,2,0.0614
+49,christian pop,263056,6,0.0587
+50,ska,248001,3,0.0553
+51,latin r&b,238618,10,0.0532
+52,son cubano,230305,9,0.0514
+53,mambo,174363,1,0.0389
+54,electronica,169118,3,0.0377
+55,children's music,167217,1,0.0373
+56,phonk,150173,2,0.0335
+57,pentecostal,149766,3,0.0334
+58,nueva trova,136145,3,0.0304
+59,cha cha cha,126925,3,0.0283
+60,mexican ska,124406,2,0.0277
+61,timba,122253,4,0.0273
+62,brazilian evangelical music,111670,1,0.0249
+63,traditional music,95073,2,0.0212
+64,latin jazz,92399,2,0.0206
+65,afro house,92000,6,0.0205
+66,latin house,91317,8,0.0204
+67,cuarteto,89836,2,0.02
+68,neoperreo,88472,5,0.0197
+69,brazilian phonk,80125,1,0.0179
+70,reggaeton mexa,75897,5,0.0169
+71,ska punk,66502,3,0.0148
+72,reggae,55664,2,0.0124
+73,tech house,50744,4,0.0113
+74,cold wave,47003,1,0.0105
+75,darkwave,47003,1,0.0105
+76,ebm,47003,1,0.0105
+77,industrial,47003,1,0.0105
+78,witch house,47003,1,0.0105
+79,christian hip hop,43048,1,0.0096
+80,tribal house,41783,5,0.0093
+81,chilean trap,41212,1,0.0092
+82,reggaeton chileno,41212,1,0.0092
+83,moombahton,37740,1,0.0084
+84,shatta,37740,1,0.0084
+85,minimal techno,31616,1,0.007
+86,techno,31616,1,0.007
+87,progressive trance,30270,1,0.0067
+88,trance,30270,1,0.0067
+89,organic house,28407,3,0.0063
+90,punk,22938,1,0.0051
+91,synthwave,22388,1,0.005
+92,black metal,22043,1,0.0049
+93,speed metal,22043,1,0.0049
+94,thrash metal,22043,1,0.0049
+95,progressive house,21423,2,0.0048
+96,jazz house,20908,1,0.0047
+97,lo-fi house,20908,1,0.0047
+98,melodic house,20805,1,0.0046
+99,melodic techno,20805,1,0.0046
+100,italo dance,20441,1,0.0046
+101,freestyle,19283,1,0.0043
+102,edm trap,15427,1,0.0034
+103,cloud rap,12352,1,0.0028
+104,hyperpop,12352,1,0.0028
+105,midwest emo,10391,1,0.0023
+106,screamo,10391,1,0.0023
+107,uk funky,9436,1,0.0021
+108,rkt,8727,1,0.0019
+109,kuduro,7964,1,0.0018
+110,christmas,7719,1,0.0017
+111,breakcore,5242,1,0.0012
+112,lo-fi,4817,2,0.0011
+113,lo-fi beats,2585,1,0.0006
+114,classical,2023,1,0.0005
+115,zouk,1354,1,0.0003
+116,corridos tumbados,1051,1,0.0002

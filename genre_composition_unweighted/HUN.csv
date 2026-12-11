@@ -1,0 +1,94 @@
+rank,genre,artist_count,percentage
+1,classical,26,29.5455
+2,classical piano,13,14.7727
+3,lo-fi,8,9.0909
+4,opera,6,6.8182
+5,jazz beats,5,5.6818
+6,lo-fi beats,5,5.6818
+7,orchestra,5,5.6818
+8,techno,4,4.5455
+9,minimal techno,4,4.5455
+10,trance,4,4.5455
+11,future house,3,3.4091
+12,progressive house,3,3.4091
+13,celtic rock,3,3.4091
+14,folk metal,3,3.4091
+15,folk rock,3,3.4091
+16,medieval metal,3,3.4091
+17,pirate metal,3,3.4091
+18,synthwave,3,3.4091
+19,melbourne bounce,2,2.2727
+20,avant-garde,2,2.2727
+21,neoclassical,2,2.2727
+22,edm,2,2.2727
+23,celtic,2,2.2727
+24,folk punk,2,2.2727
+25,sea shanties,2,2.2727
+26,nu jazz,2,2.2727
+27,acid techno,2,2.2727
+28,tech house,2,2.2727
+29,neofolk,2,2.2727
+30,post-rock,2,2.2727
+31,progressive trance,2,2.2727
+32,darkwave,2,2.2727
+33,underground hip hop,2,2.2727
+34,children's music,2,2.2727
+35,chamber music,2,2.2727
+36,deep house,2,2.2727
+37,requiem,2,2.2727
+38,manele,1,1.1364
+39,bhangra,1,1.1364
+40,punjabi hip hop,1,1.1364
+41,punjabi pop,1,1.1364
+42,drift phonk,1,1.1364
+43,phonk,1,1.1364
+44,k-rap,1,1.1364
+45,psytrance,1,1.1364
+46,groove metal,1,1.1364
+47,metal,1,1.1364
+48,nu metal,1,1.1364
+49,rap metal,1,1.1364
+50,thrash metal,1,1.1364
+51,anime,1,1.1364
+52,bass house,1,1.1364
+53,bounce,1,1.1364
+54,black metal,1,1.1364
+55,progressive metal,1,1.1364
+56,downtempo,1,1.1364
+57,trip hop,1,1.1364
+58,jazz house,1,1.1364
+59,jazz rap,1,1.1364
+60,brazilian bass,1,1.1364
+61,folk,1,1.1364
+62,power metal,1,1.1364
+63,disco house,1,1.1364
+64,funky house,1,1.1364
+65,latin house,1,1.1364
+66,nu disco,1,1.1364
+67,big room,1,1.1364
+68,deathstep,1,1.1364
+69,dubstep,1,1.1364
+70,riddim,1,1.1364
+71,hard techno,1,1.1364
+72,tekno,1,1.1364
+73,g-house,1,1.1364
+74,vinahouse,1,1.1364
+75,punk,1,1.1364
+76,lounge,1,1.1364
+77,melodic techno,1,1.1364
+78,punk rap,1,1.1364
+79,stutter house,1,1.1364
+80,chillstep,1,1.1364
+81,dancehall,1,1.1364
+82,moombahton,1,1.1364
+83,shatta,1,1.1364
+84,drum and bass,1,1.1364
+85,synthpop,1,1.1364
+86,organic house,1,1.1364
+87,fado,1,1.1364
+88,indie jazz,1,1.1364
+89,hardstyle,1,1.1364
+90,eurodance,1,1.1364
+91,choral,1,1.1364
+92,gregorian chant,1,1.1364
+93,afro house,1,1.1364

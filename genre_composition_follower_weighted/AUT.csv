@@ -1,0 +1,145 @@
+rank,genre,follower_count,artist_count,percentage
+1,classical,9279294,45,34.8955
+2,chamber music,7652126,16,28.7764
+3,classical piano,7035731,10,26.4584
+4,requiem,6251641,13,23.5098
+5,opera,6237465,19,23.4565
+6,schlager,5105195,52,19.1985
+7,schlagerparty,4271487,42,16.0633
+8,german hip hop,3650695,21,13.7287
+9,german pop,2819383,27,10.6025
+10,neue deutsche welle,2205892,16,8.2954
+11,nu jazz,1814973,9,6.8253
+12,electro swing,1258087,4,4.7311
+13,swing music,1258087,4,4.7311
+14,orchestra,784906,7,2.9517
+15,trip hop,731906,8,2.7524
+16,downtempo,731692,9,2.7516
+17,cloud rap,705952,4,2.6548
+18,acid jazz,567205,8,2.133
+19,black metal,557087,6,2.095
+20,metal,407976,3,1.5342
+21,pirate metal,369786,5,1.3906
+22,tropical house,357849,10,1.3457
+23,drum and bass,350363,5,1.3176
+24,polka,349806,11,1.3155
+25,melodic metal,335708,7,1.2625
+26,power metal,335708,7,1.2625
+27,gothic metal,329569,6,1.2394
+28,drumstep,310526,2,1.1678
+29,folk metal,303192,4,1.1402
+30,slap house,293743,7,1.1046
+31,symphonic metal,286134,6,1.076
+32,death metal,266867,2,1.0036
+33,singer-songwriter,260943,3,0.9813
+34,liquid funk,260675,2,0.9803
+35,lo-fi,244495,19,0.9194
+36,dubstep,237761,1,0.8941
+37,hardstyle,229169,2,0.8618
+38,lo-fi beats,224934,15,0.8459
+39,lounge,215350,3,0.8098
+40,melbourne bounce,213450,2,0.8027
+41,symphonic rock,199578,2,0.7505
+42,hypertechno,185696,4,0.6983
+43,3 step,177276,1,0.6667
+44,amapiano,177276,1,0.6667
+45,gqom,177276,1,0.6667
+46,private school piano,177276,1,0.6667
+47,darkwave,164903,4,0.6201
+48,industrial,153138,4,0.5759
+49,ebm,140739,3,0.5293
+50,melodic death metal,134473,2,0.5057
+51,dark ambient,132756,3,0.4992
+52,ska,130525,1,0.4908
+53,ska punk,130525,1,0.4908
+54,industrial metal,124056,3,0.4665
+55,medieval metal,101041,2,0.38
+56,progressive metal,81647,2,0.307
+57,jazz beats,78367,11,0.2947
+58,jazz,73934,3,0.278
+59,ambient,71123,2,0.2675
+60,stutter house,69656,1,0.2619
+61,drone,67650,1,0.2544
+62,experimental,67650,1,0.2544
+63,glitch,67650,1,0.2544
+64,idm,67650,1,0.2544
+65,minimalism,67650,1,0.2544
+66,industrial rock,65532,2,0.2464
+67,choral,62391,6,0.2346
+68,house,60910,1,0.2291
+69,latin house,60910,1,0.2291
+70,tech house,60910,1,0.2291
+71,free jazz,52159,1,0.1961
+72,jazz fusion,52159,1,0.1961
+73,grindcore,49935,1,0.1878
+74,funky house,49332,2,0.1855
+75,heavy metal,47908,1,0.1802
+76,djent,46599,1,0.1752
+77,math rock,46599,1,0.1752
+78,progressive rock,46599,1,0.1752
+79,disco house,45540,1,0.1713
+80,jazz house,45540,1,0.1713
+81,lo-fi house,45540,1,0.1713
+82,deathrock,45490,2,0.1711
+83,synthwave,42134,2,0.1584
+84,vaporwave,42134,2,0.1584
+85,funk rock,41138,1,0.1547
+86,stoner rock,41138,1,0.1547
+87,acid techno,40002,2,0.1504
+88,hard techno,40002,2,0.1504
+89,techno,40002,2,0.1504
+90,christmas,39106,2,0.1471
+91,medieval,37084,2,0.1395
+92,jazz rap,34646,3,0.1303
+93,deep house,34067,1,0.1281
+94,chillwave,33639,1,0.1265
+95,synthpop,29082,1,0.1094
+96,speed metal,28905,1,0.1087
+97,smooth jazz,27303,2,0.1027
+98,drift phonk,25629,4,0.0964
+99,cold wave,24164,1,0.0909
+100,post-punk,24164,1,0.0909
+101,tekno,22263,1,0.0837
+102,ragga,22029,2,0.0828
+103,reggae,22029,2,0.0828
+104,avant-garde,21725,1,0.0817
+105,psychobilly,21326,1,0.0802
+106,rockabilly,21326,1,0.0802
+107,minimal techno,17739,1,0.0667
+108,doom metal,17646,1,0.0664
+109,neofolk,17646,1,0.0664
+110,italo dance,17585,1,0.0661
+111,italo disco,17585,1,0.0661
+112,new wave,17585,1,0.0661
+113,phonk,17328,2,0.0652
+114,indie punk,16776,1,0.0631
+115,vocal jazz,16412,1,0.0617
+116,hyperpop,15791,1,0.0594
+117,french jazz,15519,1,0.0584
+118,g-house,15333,2,0.0577
+119,jazz funk,15183,2,0.0571
+120,big room,14259,1,0.0536
+121,progressive house,14259,1,0.0536
+122,breakcore,13662,2,0.0514
+123,celtic,12995,1,0.0489
+124,new age,12995,1,0.0489
+125,bass house,12757,2,0.048
+126,boom bap,12715,1,0.0478
+127,freestyle,11572,1,0.0435
+128,eurodance,11329,2,0.0426
+129,anime,11139,1,0.0419
+130,nu disco,10682,1,0.0402
+131,tribal house,10483,1,0.0394
+132,jungle,10189,1,0.0383
+133,rally house,10189,1,0.0383
+134,electroclash,8493,2,0.0319
+135,witch house,8493,2,0.0319
+136,comedy,7763,1,0.0292
+137,vinahouse,5962,1,0.0224
+138,arena rock,4957,1,0.0186
+139,organic house,2756,1,0.0104
+140,dancehall,2669,1,0.01
+141,roots reggae,2669,1,0.01
+142,haryanvi pop,2518,1,0.0095
+143,soundtrack,2249,1,0.0085
+144,brazilian phonk,1572,1,0.0059

@@ -1,0 +1,716 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,2iDVt6mFbtbDEZG5ax0dTi,Tulus,74,17790193,2,pop music | jazz
+2,3wOsYKZM0zcKNasi3I7fP4,Mahalini,74,16701533,1,pop music
+3,1v1khTmozNfxB2ET1Ep288,Last Child,73,11751984,0,
+4,48bKH1ugFBhERC1rdojP9d,Dewa 19,70,9380186,4,alternative rock | hard rock | pop rock | rock
+5,0kPb52ySN2k9P6wEZPTUzm,Tiara Andini,71,8935585,1,pop
+6,6q87vizIEdEN4NvlR6mjfT,Sheila On 7,73,8728220,3,alternative rock | pop rock | rock
+7,20zafXaLhm5IcXnSU93rNn,Nadin Amizah,76,8135377,3,folk | pop | pop music
+8,28DdkLhrzQNizZ0ExQpyku,Rizky Febian,64,7036785,0,
+9,6Sv2jkzH9sWQjwghW5ArMG,Lyodra,72,6619948,1,pop
+10,6IDsZZ4IHgs9VblBgQQSmt,Andmesh,71,6426660,0,
+11,7d86ERlvO5UG44j7Va0Y0C,Pamungkas,69,6335814,3,alternative pop | indie pop | singer-songwriter
+12,51kyrUsAVqUBcoDEMFkX12,Hindia,79,6301877,0,
+13,5fS7aONqrIhiw6YzgKVOsd,Judika,68,6251867,0,
+14,3Gr3opnAGpJiTowsTyJFWG,Denny Caknan,70,6141840,1,java-pop
+15,7LkkXDrBNVODZKIJlWGwbX,Iwan Fals,68,5869850,10,contemporary folk | folk pop | folk rock | singer-songwriter | ballad | traditional folk music | pop music | folk music | protest song | country music
+16,0ygQsC5td2maGmglpzd7tp,Rossa,67,5760403,6,pop | rock music | soul | pop music | rhythm and blues | electronic dance music
+17,2kxP07DLgs4xlWz8YHlvfh,NIKI,81,5758605,4,alternative r&b | r&b | pop music | contemporary r&b
+18,47z98pKd71yIbgXwe9LPVC,Bernadya,75,5554659,0,
+19,06QVnTCdjs4jPKO0487EGV,Fiersa Besari,68,5441087,0,
+20,5423rMdVbchY2cgu0GgH5X,Happy Asmara,59,5066375,0,
+21,31aMmlq8isIAgojvmIwiS4,Noah,69,4913038,1,pop rock
+22,5CROBjCskHMjRlerJor7Gx,Guyon Waton,69,4742820,0,
+23,1IDBhlpDyKr53UKKxXRHXD,NDX A.K.A.,75,4651306,3,dangdut | pop koplo | rapping
+24,2l8I5pWUnfF7bMK1z6EJRk,JKT48,64,4524159,2,j-pop | indo pop
+25,5OZXWMwDhlYBRvoOfcX0sk,Raisa,63,4065314,2,pop | popular music
+26,66NmU5epI0ONGmdCRbLpmW,Feby Putri,70,3877561,3,pop music | folk music | indie pop
+27,2Ooa3TrmlskyBftzenv6xQ,Payung Teduh,67,3848210,3,indie rock | kroncong | traditional folk music
+28,4EiSzlOeMnJcp2U8ayCQ3a,Keisya Levronka,61,3847277,1,pop music
+29,02Tq76MwpeoRu3BHIAiaio,Yura Yunita,65,3508166,0,
+30,29vPfjqj8X5ri4AJRt8wVM,Peterpan,66,3438032,0,
+31,4HHdjvdn30koo54zQ6QeF5,Ungu,68,3202403,2,alternative rock | pop rock
+32,4rUYk0fV0Z4pOtwVbEAyK9,Glenn Fredly,63,3139730,2,contemporary r&b | rhythm and blues
+33,4cgBCGxtlfap2g6jveB7du,Afgan,70,3103370,1,pop
+34,46cVq2dwPgzPE3X1VR9TMj,Fourtwnty,68,2800690,4,folk pop | indie pop | folk-pop | traditional folk music
+35,2wZWkw5jo8P4NVonVanxYd,Ziva Magnolya,64,2691844,1,pop
+36,3tMTXQyRrPmMyHv5SoC0TV,Juicy Luicy,77,2465464,0,
+37,4ubEZ6sMsrrbQChueyouCC,Hivi!,69,2457249,1,pop music
+38,7FD5lGpmOvZeKY0Ziw0hf9,Slank,60,2452309,1,hard rock
+39,1sqYIwXAmhrcSTsYmsTFAr,Ari Lasso,62,2419350,3,pop | pop rock | rock
+40,6Ifk2cbxyVzT41jLexYCas,Budi Doremi,63,2410289,0,
+41,6PL8FkAt5nOZwYpPIhuAJg,Padi,60,2345268,1,pop rock
+42,5pnSNZZRyYViu2n58Zlw1J,Wali,65,2267016,0,
+43,2NteKKMj3takKR3ABTd279,Chrisye,62,2246941,5,pop | singer-songwriter | pop music | progressive rock | classical music
+44,4sEWznAKWWNcicTuLxzb6d,Nidji,67,2215536,1,rock
+45,0f6TyESD8E1mD2oLJ4TGv1,For Revenge,75,2202505,3,alternative rock | emo | rock
+46,7pFWMC2E7h8eL3SZyHRsRq,Idgitaf,62,2145962,0,
+47,3qL7BzwJOXq3EzAio36aLX,Ghea Indrawari,62,2145620,1,bossa nova
+48,2IDLDx25HU1nQMKde4n61a,Rich Brian,68,2132998,3,pop rap | trap | trap music
+49,3DHOtJqv0Bw65ENlK4FiSF,Yovie & Nuno,70,2109253,0,
+50,4ucwey7FxkHXkLK7jSfevU,Andra & The Backbone,61,2047623,1,rock
+51,2owBL6a90fnWufVtP70K8f,Ada Band,62,1992366,0,
+52,17Wt0hzZb6fAEVfIHffQFB,Maudy Ayunda,61,1972460,1,pop
+53,1hioeMAsVwJ3bvcb9lxBpB,D’MASIV,64,1901676,3,alternative rock | pop rock | pop music
+54,1WX2v0BiEW19Vw7xmznLdZ,Vierra,69,1891231,2,pop rock | power pop
+55,2UHBgxDvOBaIY7hQ8CEAmW,Anneth,47,1815687,1,popular music
+56,09toGEEhpusLyZ6Nk9AmRf,ST12,66,1810854,1,pop
+57,2GwILMQr37VYZiTgC5fXUq,Nella Kharisma,49,1805711,1,dangdut
+58,5Ag6luL11YrL1Znq0xsVuh,Mahen,62,1796600,0,
+59,6vnVPM49Yl9LSGqhnLAh1f,Via Vallen,45,1679700,4,dangdut | koplo | pop | pop music
+60,6oMp2cGzP3Bw86ssV7hjyu,Kotak,52,1673274,1,rock
+61,6Ta7YcldiJgmh6zy2HQJsd,Tipe-X,63,1651015,3,ska | rock music | pop music
+62,73OtDyghUEJ9QfGtu1pkaJ,Kerispatih,65,1628577,0,
+63,05CRzFTp7TouOXPuH6Tapu,Isyana Sarasvati,52,1601571,2,pop music | jazz
+64,6FTLayBxjkQeanFdUusk1I,Fabio Asher,67,1582482,0,
+65,0Pk4JEXgC64RBmovnQDZ27,Jogja Hip Hop Foundation,54,1580950,2,hip-hop | java-pop
+66,1ryXwlpQNzkSCfU685Ftx5,NaFF,67,1503171,0,
+67,0GxxkBLH2uLa4b3URWudGb,Brisia Jodie,54,1468423,0,
+68,6oM1PyiV3LidEUIHKubg3W,Melly Goeslaw,60,1447025,0,
+69,7Gy1PxqrgsiqWF6JNYPHeB,.Feast,74,1434296,3,alternative rock | rock | stoner rock
+70,18PmEN8ZiHBQlDpxrgR2xs,MALIQ & D'Essentials,63,1406933,1,jazz
+71,3rfoqUCU1swxeUghdDj3lt,Superman Is Dead,59,1402855,0,
+72,1JvbNeV9zG9Sew1JyaWsyx,Anggi Marito,64,1365283,0,
+73,3txNoNUfBAHT1ZSGT2R30y,Geisha,66,1344369,0,
+74,374NOHOFF57pYs9QOhuKJq,Sammy Simorangkir,53,1323987,1,pop music
+75,3Fw8q9sZ1t7diLxoQFS8hW,Hanin Dhiya,53,1316513,1,pop music
+76,2I3STBPK1DymMXPCjg3UIT,Kangen Band,61,1304701,0,
+77,3YwAgafEWJCd6Haotq7Qd2,Stand Here Alone,64,1288456,0,
+78,6UgERnTHmjk3qXM9x5vzyO,Nadhif Basalamah,64,1280354,0,
+79,6HHje5tfmzWK8PsSaoJ9Xp,SAMSONS,60,1235110,1,pop music
+80,3f49JTIdjQTVVx2Y6ifVLc,Banda Neira,57,1234068,2,folk | indie folk
+81,1NjxFrpEGZTV2Ny0OJxeWu,Sal Priadi,70,1220496,0,
+82,6pZzHAdfBLIEkQVRUhB8ps,Cakra Khan,59,1196308,0,
+83,7dfFM5cBUOBmOH08sGNDcy,Kunto Aji,56,1160993,1,pop
+84,2vRToyl7mxoVbwwSsRBXAM,Letto,60,1155335,0,
+85,3TkSKriI4EZmTxSFyzs0fd,Ardhito Pramono,60,1153743,0,
+86,7FHGSpmUoIkL2hG6T0qvrJ,Ndarboy Genk,52,1147108,0,
+87,11k3Y6uyixbyGfgPl8qZTZ,raissa anggiani,64,1146109,0,
+88,78ED3zmePoZzEzeBUg0evm,Jaz,58,1134958,0,
+89,2WhoMc7XqIzVXWbQqSoqe7,Kahitna,66,1134181,1,pop
+90,5LcNPa8f8bRmZqELgoRFkN,Raim Laode,60,1066627,0,
+91,5C8I8tTLdvuS4SlNoFS9dg,Gilga Sahid,49,1061339,0,
+92,6IVfG2b4I86tYdigTdpWUa,D'Bagindas,58,1049650,0,
+93,5DSVjHy2YWufmRUHBM3PLX,RAN,58,1045102,0,
+94,79cB6hoLLTE9sPKYyJ8W64,Hijau Daun,51,1037226,2,pop rock | pop music
+95,7b4mucf6X53D3pEaY1jWl6,Bondan Prakoso,58,998956,1,rock
+96,3coxJnIe9n8Uz82x5eSTrv,Yeni Inka,55,994662,2,dangdut | koplo
+97,7j5PGC0BF48rRtcmgbVvOT,Arsy Widianto,63,944896,1,pop
+98,6g7rgHXRnw8trLFXSnhue4,Lavora,63,940319,0,
+99,50l3hdnSiYODINDYhyP0QA,Ebiet G. Ade,58,928151,2,singer-songwriter | pop music
+100,1JuelnhfAFnrPRqGk2wH2j,Nike Ardilla,58,883905,6,pop | rock | pop rock | soft rock | rock music | blues
+101,6RoZip1Hn7ahR6MjzBKKLK,Mawar de Jongh,59,862921,1,pop music
+102,2f1AZeW1r6TUVLagZaRXO5,Radja,54,862392,2,rock | rock music
+103,4BsA6GhmnkTRZJrLa8LMo8,Killing Me Inside,49,857524,1,post-hardcore
+104,2Gp3RWqEXPEV38Oqv5ZiNf,Gigi,53,854029,1,pop rock
+105,5iHfwaDNZ11Y0yAyQVYDmy,Virzha,53,850774,0,
+106,3FxQst3IlItxaNPGzjl17G,Tompi,49,848945,1,vocal jazz
+107,3uSvD31crYEsBLuiAFD02b,Efek Rumah Kaca,52,807852,2,rock | pop music
+108,2E41eUjiy7zLMmGReoBrww,Dhyo Haw,54,807457,0,
+109,1jpcciDZSo632cA34WIfTX,Five Minutes,52,803885,0,
+110,5Bh3L78YDNSWljRR1JO5C5,Marion Jola,50,796180,1,pop music
+111,4oAZA3aniPjL9XINSvj7VP,Utopia,60,792656,0,
+112,6daEl3JyMDgK52fKuqPelL,Aftershine,61,791519,0,
+113,5rQKEmDZVf5rbicQAWGEOp,Cokelat,49,791252,2,alternative rock | pop rock
+114,4Brw5KASFH1RpDEfdtzsJB,Lesti,53,786876,2,dangdut | singer-songwriter
+115,5nWpcynsaMBFgtGmJODhdi,Devano,48,754105,2,pop music | rhythm and blues
+116,4crs55NFrnArSpE78rohLS,VIDI,44,753793,2,pop | pop music
+117,0obaLCCWO42LOegAmHhEC4,Didi Kempot,50,753664,3,campursari | dangdut | keroncong
+118,3sMsWkApnc6yPyMUsNHQlb,Kaleb J,60,714471,2,soul | contemporary r&b
+119,4XnnBdCt9Cg5W2wBgtD7co,Nosstress,56,695307,0,
+120,7CSVCLVcIfpaNCQh7BxqKN,Jikustik,48,694125,0,
+121,1ZT1OfVAO3kpOEHVejBxV8,Meiska,62,693047,0,
+122,4GgexJxJZfH4pxYRIF4nBh,Masdddho,58,685256,0,
+123,0q3MCOdd2qGlN2TxJdr0SQ,The Jansen,56,683756,1,punk rock
+124,0LivMD6P6pi2yfZf1rIAat,Dygta,55,632980,0,
+125,3zkqzEu0nHPDeP93vvY49U,J-Rocks,52,632744,2,pop | rock
+126,2A7XpBQ8X227lVi5BphdPw,Awdella,56,632493,0,
+127,0AnwMwgg6y4Cv0h9nkKPIx,Rebellion Rose,58,627320,0,
+128,2XcOYJZRPtn0BASWE7R66J,Tangga,53,607604,0,
+129,0JvUFDnuWPbuyRa6ptVkLk,Marcell,54,600867,2,contemporary r&b | pop soul
+130,0sde8hCXe4RhPihKuFmxhk,Endank Soekamti,48,588050,0,
+131,1DjZI46mVZZZYmmmygRnTw,Reality Club,62,574663,3,indie pop | indie rock | post-punk revival
+132,5vTG3EyFrsARtIGDWZNRzu,Halstage,65,572468,0,
+133,4V1Io5SwSO4CwaUbgLMYvz,Gita Gutawa,52,562278,2,pop | operatic pop
+134,4AhHkaGz7W2bKKJK90IaV2,Batas Senja,63,542115,0,
+135,3EaScgA3zh2rORlbrAL8RI,Daun Jatuh,57,540077,0,
+136,3t4MHnVggiFLOuSSh4odBk,TheOvertunes,50,539371,1,pop music
+137,3IvlMYb5AvKRfNt7vR8PNP,Dere,54,537305,0,
+138,6ygKuZFz2sRggPZRaLHVHD,Aziz Hedra,67,534888,0,
+139,5puPe9ODwSfnmqy5cx90TC,Adera,55,530995,1,jazz
+140,5lk9qdr0u90LwpeyZH8ib0,Jamrud,53,526933,0,
+141,5Tl7XjM9Y7Q2D9eIHz5GTO,Ten2Five,45,524396,0,
+142,01qO0VcjpvkpAyrnYuz4bu,Koes Plus,47,517879,4,garage rock | rock | rock music | pop music
+143,053tL050frPJyo9lPXTUFb,Element,60,510079,0,
+144,3UUS2j9dYbI6MB5ee8d0jp,Sherina Munaf,48,507838,2,pop | pop music
+145,0HS00NN7MAfF59aJnfcxSO,Stephanie Poetri,56,502478,1,pop music
+146,4rlC2lgVD1tfilqgJxEPIW,Rhoma Irama,52,498354,1,dangdut
+147,3B5lpTyCi94AQaqrw1UvLs,Pas Band,47,495437,1,alternative rock
+148,1DZs8IjMvRQqB3i0uvgCc5,The Changcuters,51,490326,0,
+149,6GxmlugWFw4hmhUQ5uP93l,Astrid,56,488774,5,alternative rock | rock music | pop music | indie pop | electronic dance music
+150,2D3ztMHoKJOJs3HgQJPXf6,Project Pop,48,485750,0,
+151,6AjW1aE0OlIoRGdnwbHgP2,Kobo Kanaeru,52,454512,0,
+152,64Vp34MYbR0NRjkveSuZMY,Remember of Today,47,453433,0,
+153,7tohsn2AQCjic6ktgTbhU4,Repvblik,55,452129,0,
+154,3jAIDtaFDAHtuP5qU6Hgny,Danilla,55,451835,0,
+155,17d3zotBDOZtuWnZPxTf8v,Mario G klau,56,450110,0,
+156,4nd1IvFkUoQinjvYdUmOBI,GANGGA,57,449061,0,
+157,7Ln5yumFjHCkeZ8bAzHUcp,Yovie Widianto,64,442964,1,pop
+158,5IjwAAk3njAeiFY1InInsn,Misellia,58,438544,3,pop | pop music | popular music
+159,5B4kCOhcqTywB9YwXPfFtJ,Weird Genius,54,429726,4,synth-pop | electropop | future bass | electronic dance music
+160,3TKrakVauUGuCb4rqTvLSG,Ayu Ting Ting,46,429368,1,dangdut
+161,611ajYp7fMbkU5CYF08tje,Audy,62,425465,2,pop | pop music
+162,2XHFhl3jenckLAT8SWVegS,Titi DJ,44,424973,3,ballad | pop | pop music
+163,7uFoXSuGpa1zjda9SgmqFk,Siti Badriah,51,424243,1,dangdut
+164,27Edni6yuDfSh4bcS7wVV4,Tony Q Rastafara,57,414560,0,
+165,4L0t6db3fWWG07bh14TxUw,Gisel,58,410728,0,
+166,3OFUmiZcD0AWtjOYFJVpwM,Arash Buana,60,408667,0,
+167,4oKMJxfKAUkddjrPMPdk5k,Arief,56,392902,0,
+168,62USA8ccl2yj1sSVyqL2LR,Pee Wee Gaskins,50,391393,1,pop punk
+169,7IvfKO66wMWnKaZHh34IoU,Pasto,46,391137,0,
+170,4rLkBI8sdayXhNaGmfW3nC,Tri Suaka,53,389904,0,
+171,327ipGIr9bD3MkLb2eucqC,Suara Kayu,62,388989,0,
+172,4LyTIqOGH7OtKQtRTTuACE,Zivilia,53,382770,0,
+173,3k7qB8d47YeYcHlrqaLM4U,Rocket Rockers,49,379817,0,
+174,0azPQZGt11gedg5Le9hjC2,Pendarra,36,379659,0,
+175,3q3FakGkayPyaj7dV3luv9,Rio Febrian,41,376692,1,pop music
+176,6q7u2CQJKa5j7CpMNT66LD,Stars and Rabbit,44,372344,2,folk | rock
+177,6Pu9A4Pe31OK06u1GL8q4c,Betrand Putra Onsu,60,370190,1,pop music
+178,6iwGYa6SkkbWU3JjwLuTAQ,Maman Fvndy,64,369259,0,
+179,75FhU39jo2xmyiObiDGXAo,Andien,52,368149,2,jazz | jazz pop
+180,14kOlzXpWXGqpmhb05NcyU,Kla Project,48,365900,0,
+181,6x9pgf75qWhi1YKJH2a8Xv,Acha Septriasa,58,360187,1,pop music
+182,44XAmn8OQeCCeigsJuju7D,Ratu,46,359106,0,
+183,04u3fc37nHFKN7GJTSIwI8,Rendy Pandugo,43,357861,1,popular music
+184,3Al8UPsWIzZPMApZDU9Isp,Marcello Tahitoe,49,355266,1,pop music
+185,6gvsmDZKW5wRvjKCPnbHDh,Whisnu Santika,60,354790,0,
+186,2pgx5wRVYyEXLRDsRmQt4J,Threesixty Skatepunk,57,353719,0,
+187,5RbI1PF4n02wWKmgjk7hAE,Barasuara,47,345208,1,rock
+188,5ZLrUYtJDZYWQXicVVO8On,Putri Ariani,53,344142,0,
+189,2hvYOXDHHNaRlOUphokUgS,Fauzana,63,339411,8,rock music | slow-rock | dangdut | pop minang | minangkabau music | islamic music | pop melayu | pop music
+190,5TV9JhBjG6c2hHsoibBaIW,Petra Sihombing,51,334078,0,
+191,2OUT0ugpzUB1AD5PhKeztB,Souljah,55,323903,0,
+192,2MoFaFNb7uknA3GxKqpMYz,Ruth Sahanaya,42,321003,3,ballad | pop | contemporary r&b
+193,44byhimPc9Ir6XiIIcVoWb,Haddad Alwi,54,311615,0,
+194,4RLzLs2SHeyA0nLLlAJBg4,The SIGIT,48,310875,0,
+195,7uK1hDwCzfG6qyOlxxb8AD,Doel Sumbang,55,308269,0,
+196,1y46m0kIaKwnodL0ElvQIs,Salma Salsabil,65,304658,1,pop music
+197,1eblwVFP5H4whVZrYmXQLl,The Panturas,54,301624,0,
+198,6dUacMLypqTicVycAop5mE,Cita Citata,53,289169,4,dangdut | edm | house | pop
+199,0UeeHNkABFdBqfaQ9HseiD,Rita Sugiarto,47,288353,0,
+200,4Ad1vLhZo1fEqoXhmHb1n3,Sridevi,29,285113,2,dangdut | pop music
+201,1kxeDtvOP5c28ynNEtp3Qh,Kris Dayanti,48,281373,2,ballad | pop
+202,2M0JEUzgcRX62pMAVlhpxy,Iksan Skuter,47,280163,2,folk | indie folk
+203,7pv4pK2Q3iHVi0cfT1xlSQ,Pendhoza,40,276840,1,hip-hop
+204,77hI181qpBHYyQItXWNwom,Eclat Story,43,269464,0,
+205,07ghkzGGEQ7Luq905lZi4i,Inka Christie,47,268524,1,rock music
+206,13y29W8mEcA2gKqUr1SPLJ,Rony Parulian,70,268360,0,
+207,3DxLRI4vqNQ3jTJOVzOphL,Zaskia Gotik,46,265997,1,dangdut
+208,2RbLkzeXt1nlcW5JS7aBAD,Vina Panduwinata,48,263054,3,ballad | pop | pop music
+209,7hzltD6Z1nipi3asl645sh,Dialog Senja,44,256844,0,
+210,7vAiI188SHEmVcvPgqnzYO,Vadesta,54,251693,0,
+211,0OHDn1WKld6GimxNFyCR7I,Broery Marantika,47,251532,2,ballad | pop
+212,1xQXTnhREkLm14Wvrogo1g,Monita Tahalea,43,250973,0,
+213,2W9qDNyAyKujPYk6TrQmXc,Vagetoz,49,247335,0,
+214,6ppmK4pjgILHNMd3RLlNCM,Mulan Jameela,47,247113,4,rock music | dance music | pop music | rhythm and blues
+215,6reQVU3OFzQdP0NqZCwrCz,Tata Janeeta,47,243932,2,rock music | popular music
+216,0YpfUFtmzwNGWjowRwoGel,Soegi Bornean,51,243826,0,
+217,2gRPqdBXtPlMnD5yLzmq98,Garasi,41,239252,0,
+218,6X28gNASnalAWseUA8uI4X,Adrian Khalif,64,239047,0,
+219,7tvLVH9DBiCZxcvyXfcWm7,Papinka,52,238472,0,
+220,3FsNh5N2AxOGA1UU5IAnlG,Betharia Sonatha,49,235121,1,pop music
+221,5GlpZ7HnQxaNiHxPeE2bR3,Ipank,55,234711,3,rock music | pop minang | pop music
+222,0sfi4c54RwQVfvfq6yz8fc,The Panasdalam Bank,51,234629,0,
+223,0zuIBB0gRxp4i4E2gvrcoM,The Adams,54,231621,0,
+224,2pieisoq6uxh2mKqPyVNHl,Nicky Astria,41,231495,4,rock | sentimental ballad | rock music | soft rock
+225,6YPfs6tdZXvnlzgZNU3SYT,Dudy Oris,64,231394,0,
+226,16lxHZrzNfDoYGGfbWIdQF,Poppy Mercury,49,230969,1,rock music
+227,5KN9rEUWrzshrf0FU2n3Iz,Opick,62,229953,0,
+228,1cx2juvnWgqfbOoikFxCKS,The Paps,52,229238,0,
+229,4sbcrENSiVe3Yn9ftToC4b,Stevan Pasaribu,55,228911,0,
+230,6wD3vtAV0P3gWB9zLs7I4j,Lomba Sihir,59,226799,0,
+231,2oXCgnN1W8fMfNu2mHVgSz,Cherrybelle,47,225758,0,
+232,1fw9jZ1duJbRsYjugzA0TW,Coboy Junior,51,222741,0,
+233,7dOswEYzOtTMECumrZ3NHY,Teddy Adhitya,52,221050,0,
+234,2dyCbip3jAVmQNAs7Sg8Y9,Vionita,57,218317,0,
+235,77X41f0zoHXGhC3a3UvdJk,Burgerkill,39,217774,2,groove metal | death metal
+236,5zkv5DNu55fRGWGd7HGQka,Vita Alvia,48,217044,2,dangdut | koplo
+237,1Foqp2ngVCEaD2xKanB7QP,rumahsakit,54,216607,3,indie rock | britpop | indie pop
+238,4zqYFVYmFDGmQu4YZvYYMW,SUPERIOTS,48,204186,0,
+239,4HeEXMr62GWTKpnqEiFOkC,Fatin,49,202847,2,pop | pop music
+240,518KzpAUCquD9HcSLDklzd,Evie Tamala,43,198693,1,dangdut
+241,7rAznwfPGpE2vCR9kAVrns,Tinky Winky,51,198095,0,
+242,3dTzeO0QCd86cXSgQ04Y3r,Rainych,46,192826,0,
+243,16B3ICSQCPu4C6L5TEHXQe,Rio Clappy,64,190954,0,
+244,7CSdLmKke7VFyb0ZJfl3W1,Heiakim,42,187597,2,future bass | kawaii future bass
+245,037kNGtxYWI5F6UTvrwMNN,Yeni Inka Adella,39,186340,2,dangdut | koplo
+246,1cYy6SfKdpAPH83wIR7GBb,Panbers,46,184493,0,
+247,0uGUpFXAdhKMgiHwbueiuf,Mike Mohede,50,183063,0,
+248,7u6zt5ZVx1yiUWbCzCyD2l,Ashira Zamita,40,181503,0,
+249,1jWIP5sLhDZttQeR0mPffn,Citra Scholastika,50,181075,1,pop music
+250,4CrAgvXjMysuImxrwMqXSG,Kelompok Penerbang Roket,42,181050,0,
+251,7KWwccszhCF3f6pYeVWMTD,YoRI,28,180150,2,pop | pop music
+252,34YRIXmO3swb39eWgRCZXt,Edane,36,179262,1,hard rock
+253,6pMR8Zgot664613rAiLC2Z,AGNEZ MO,47,178801,7,pop | teen pop | r&b | hip-hop | soul | pop music | contemporary r&b
+254,3f0GZTXzBCmd5IBiMfsh1H,Skinnyfabs,47,177157,0,
+255,3tujwWgykut1qrxOukJczH,Raavfy,48,176160,0,
+256,2GP0U8IbD2C8CeVbtuyDaX,Young Lex,46,175802,1,hip hop
+257,1REvGGP2H7cFLGZgK2sStO,The Lantis,67,174198,1,indie pop
+258,7LFhIReriRnE2eobxCPMYE,Sisitipsi,41,174174,0,
+259,2zz1oe4mdF33wYffqFsRth,Pusakata,38,174097,0,
+260,0jcgtGZTWxoepAUgADwcHP,Sleman Receh,44,173409,0,
+261,1vhz9FJUh57QhAiRsB6fAM,Tiket,48,170963,0,
+262,5YrZrapAjJbpikrp3JEmMF,Ariel NOAH,51,169936,1,pop
+263,5E0ZEllVLvhodbjpK5k9s1,POTRET,48,166706,0,
+264,2EB26dHYlQMV3VhPWQEJ7p,Sisca Saras,35,166300,1,pop
+265,4uq6QLz8nA9LAj01MDk58W,Mansyur S,45,166199,0,
+266,175PwHedjMlt2ujXwfX64A,Sore,47,164046,2,indie rock | rock
+267,7uEP7CL6JdUpyNTYdEzfb4,Setia Band,56,163692,0,
+268,3JoyBiTkzGqZCWwq07no59,Morfem,47,162795,1,rock
+269,1o0T4QgqIGAMnxaoPN4qkW,God Bless,41,162704,1,rock
+270,2JKdtTV4ns7KHlZiAsaTdU,Tere,41,162190,0,
+271,57rIw0vk3eEuJlVblR4CrE,Once Mekel,53,161981,3,pop | pop rock | rock
+272,1VXrpcuRNWPy5Ev4PZTKlY,Dian Piesesha,51,161568,3,ballad | keroncong | pop
+273,1LUNypbU0AXcWNgrcyHzVN,Luthfi Aulia,44,159094,0,
+274,2VyXluaQ6KiQdNLecBtLXY,ANGGA DERMAWAN,53,159042,0,
+275,74gLVxOL0zRcLIpZfYS0nf,Java Jive,42,156866,0,
+276,1bycmYZBIFs1GndFBYtlSX,Shania Yan,49,152824,0,
+277,5slzK5PyXf1nxwlrlSj2La,Maulana Ardiansyah,47,151696,0,
+278,76FV2FPEhMQj3GZPIkAJP2,The Rain,52,151668,1,alternative rock
+279,3otKuB9BSPpgkfUkmLTAUi,Rayola,57,151561,4,malay music | minangkabau music | pop melayu | music of java
+280,7tXc4Tew6Bnr4moD7OeBfJ,The Virgin,43,150976,0,
+281,42BY4cYu4ZSj37CbSYjDgA,Coldiac,46,147992,0,
+282,4PUHVTv6waMpd1JUP7G6n2,Wizz Baker,56,147595,0,
+283,5wm369wshLgPTaW2TDwkus,White Shoes & The Couples Company,43,146653,2,pop | jazz
+284,63PbdDwARA6MC2VixhGkD0,Nagita Slavina,40,144293,0,
+285,1cmNv6nRmcxsTGv3o8PHoB,Base Jam,44,143571,0,
+286,0z07xgqyYQU0BxWSvc0rqf,Seurieus,42,142962,0,
+287,2CnDUzCYPBjERuVMFQm8zX,Kamasean,53,142299,0,
+288,5viTsV4BwI62jNF7ERhK4r,Aqeela Calista,45,141007,0,
+289,3eb6CZwogsXvGkmEUYa9XV,Zachz Winner,62,137050,4,pluggnb | hip-hop | digital fusion | chiptune
+290,6S40FdKeiCsGHth3mulKl6,Obbie Messakh,44,135349,1,pop
+291,2SW5wli9uAsYHQnezGESFB,Rachie,52,135305,0,
+292,3oh5PUaDZkd57Yp1jsA6gp,Ecko Show,46,133942,0,
+293,6OZRp5SJfh9kZts1SyIMOa,Irwansyah,56,133716,0,
+294,4xerUCsurnILh4KpC5FVWX,Elephant Kind,40,133062,0,
+295,4WxYx1TiM8niFVacIpv1cD,Gombloh,41,132861,0,
+296,6N981Y5JhkKTEH37pq4ImZ,Saykoji,38,132570,1,hip hop
+297,5PQrhZxL9I7l0kvMBUc5fp,Zigaz,40,131823,0,
+298,4k9NyPZz7zajxboTKM17qa,The Groove,45,131507,0,
+299,2wJ77L3w0hTQDJH9uH39c2,Shanna Shannon,47,130395,2,pop | pop music
+300,4GgA61hzcYno3GYTrjhZ6A,Grrrl Gang,45,129563,2,indie pop | riot grrrl
+301,51Ssgb0bFNfHyAXc3Fpmuv,Vira Talisa,47,129368,0,
+302,0yXW1N9QI9cp5Lw2Wdle8Q,Elvy Sukaesih,43,129320,1,dangdut
+303,2By8ec9DQOnN2aiiFyrQ82,DeadSquad,36,129259,3,technical death metal | deathcore | death metal
+304,6PcC6VtDurdhu8MoIhwrIF,Indah Dewi Pertiwi,31,126779,1,pop music
+305,2n5g6GMUmSCommxT8NHNPa,Hendra Kumbara,52,126736,0,
+306,60X7K2bIpjUiuCDX7lk19b,GMS Live,56,126337,0,
+307,1nzxMdMLbVwAYmpsJbLHzP,Elsa Pitaloka,43,123433,2,slow-rock | pop music
+308,2uLPgRE1AC21L9Ep5WmGVu,Northsle,53,121395,0,
+309,6usptTdSkyzOX8rWIE4Y12,Rizwan Fadilah,57,120801,0,
+310,5Ur7bHlWIoKQCw15bMgrco,David Iztambul,49,120726,5,slow-rock | dangdut | pop minang | pop melayu | pop music
+311,5gMyvbtkrWQcUaY6jCphPM,Ratih Purwasih,45,120648,0,
+312,6vP4azTCk053nGL0xAYnVH,Tenxi,69,120308,2,hip hop | dangdut hip-hop
+313,06x5hKHmGzMggWmRK833nv,Jason Ranti,45,120167,0,
+314,0TBfWfAOsooAj9Ak48dLqG,Steven & Coconuttreez,52,119426,1,reggae
+315,4sPz5IAXZQ428gHmhH78Ib,Lobow,37,115620,1,pop
+316,2Lp5Ti7LZGpcKPvD3KEthU,Dimas M,56,115581,0,
+317,27CTGmSgvs2cUMSErJ1Thc,Fresly Nikijuluw,56,112628,0,
+318,5O7fzBpuk6ECxw6qY36Hky,Iis Dahlia,33,108949,2,dangdut | pop music
+319,319m3CeBHBZzYpVprhURJ2,Naura Ayu,42,108477,1,pop music
+320,509YLwDnYeTaVfX0Kl6Jdn,Dendi Nata,59,105130,0,
+321,79qCOQaDyA3Q6sIgp28xkM,Deddy Dores,40,104612,0,
+322,2QrTiM5ZMIwqn5DQrq9tXc,The Mercy's,47,104432,0,
+323,7ihcdlIbI4nuavBwOA5QXq,Karnamereka,48,102834,0,
+324,0AjuoWaVVGH41iEhASaj2r,Shaggydog,50,102664,0,
+325,71YuTfeIt3p0jHnd9xfKh6,Power Metal,39,101402,3,hard rock | heavy metal | metal
+326,0cJKVhrPAsTbiwKervvVQH,tnbee,48,101309,0,
+327,7pS1PeNcm1TpGN5TXUwi4r,Nikita Willy,44,100909,0,
+328,6ZKqWNmLTzV5kMwIh3VeVF,Reza Artamevia,51,100867,0,
+329,1o0MfrMPYehxn9ieyHbk1Q,Chintya Gabriella,43,99985,0,
+330,3gp2fVD2tUwoq42eZ7DK3l,T.R.I.A.D,50,99787,0,
+331,5V4Bmxj6CowUoOdcLUEQPt,Iwa K,39,99368,0,
+332,4IQjbOYPwLYthRW2fJ4OrT,The TITANS,29,99091,1,pop music
+333,1r6YIcGUiRzTaAAXEGSK4c,Meriam Bellina,44,98611,0,
+334,0W2XGlZeQNpb2QatRn10YS,Goliath,47,96714,0,
+335,5hhASCsmSoJfbHO3oUmz0N,The Rock,50,96486,0,
+336,2DdKH7Twy3EsbCM3rofqFJ,Lalahuta,44,95468,0,
+337,5g3MPnp9Yw8JPjlNos0nkq,Adista,47,95177,0,
+338,0EBOHgWxXkIP5YVXFnkw9y,Tekomlaku,45,94629,0,
+339,3QawSiB9ysWXYRJ9eKKl82,CJR,43,93980,0,
+340,0agUNq8PH1QSgm88EuhM1u,eńau,36,93450,0,
+341,0UtZ0DRiE8usRg9GyjCPCr,Dipha Barus,46,93139,1,contemporary r&b
+342,5w2pIMU936Rw2q7H8dbqKv,Fitri Carlina,37,92854,1,dangdut
+343,21delmj7yVs6NDL6o1CPbk,Aan Story,50,91963,0,
+344,6nfhbYSRrnkFkdVRZ080Lx,Ekhsan,47,91682,0,
+345,0x2UsqHWuuMOm3UV4kyzpZ,Pinkan Mambo,44,91366,0,
+346,5ivfg0F79kMFPsxUcbR9bG,Aura Kasih,37,89657,1,pop music
+347,2aQFFRfukoYW0WSoUD7IJJ,Vanny Vabiola,51,88884,0,
+348,5DKFj8QL05LWzVG82W29CG,Donne Maula,54,88797,0,
+349,1zJG0BbOnVVijQXfYYibvD,Panji Sakti,53,88199,0,
+350,0kw7tMniMnrp9Pcr7vgDAm,Stereo Wall,64,87650,0,
+351,5VQQyhsyOp78EcDOwMGxU1,T2,48,87470,0,
+352,4SMWyJhr2EAP4Jci5bFfEv,Sari Simorangkir,46,86494,0,
+353,1nqagRy1zxX6z9KtsfZhqf,Fstvlst,47,86072,0,
+354,2ZWfifn3aIpfafs7yciLk9,GANGSTARASTA,28,85997,1,reggae
+355,4qcKNkdxUidhvUByB2eQ6g,Warren Hue,52,85781,3,hip hop | rapping | contemporary r&b
+356,5sIvntdXv3HcJucbkLNePp,Gugun Blues Shelter,29,85036,1,blues
+357,5EITOMadvjqpslJ4Y5j5z6,Hetty Koes Endang,42,84811,4,keroncong | sundanese pop | kroncong | pop music
+358,2ZMfLZnfHC3oXgvA3kKFwi,Prilly Latuconsina,33,84734,1,pop music
+359,6NtH5kpLzDDl3hHPt9l0sI,Dimas Senopati,51,83795,0,
+360,5YgSS2wjwdK1AwdWRDBjRa,Ahmad Band,40,83475,0,
+361,710Oh5ushpaeLgSIcbW8hI,NTRL,44,83097,0,
+362,4Z9pg3LzMfuuSgl3hMDYuG,Diskoria,55,82315,0,
+363,6OPdGHW0QD6WknWX2tlzJm,Canis,41,81938,0,
+364,331FgHQY4UqD04DAW7lG08,Hello,46,81028,0,
+365,36ZMtmWdLBu6UVikPvT6LA,Sidney Mohede,46,79350,0,
+366,6fEvosYp5TWhrF9soBM9h5,Dewi Yull,42,79209,3,ballad | keroncong | pop
+367,1mX7WgTa4SubvAy0uxThYp,Dewi Perssik,34,78690,1,dangdut
+368,6cy876q2nLJNR0GQiFakkC,Ratu Sikumbang,44,78184,6,rock music | pop minang | indo pop | pop melayu | pop music | jazz
+369,5CqfTDAytUttoCHfln3Wl9,Utha Likumahuwa,45,78103,0,
+370,3IOhBSi8QpYo4rR6oQKZP6,Marjinal,40,78098,0,
+371,3KcxbAii2RLAOvi3NT5u45,Ovhi Firsty,48,77851,5,slow-rock | dangdut | pop minang | pop melayu | pop music
+372,7lXTU6VtJQWfiN2vuZyzqf,Anggis Devaki,56,77647,1,pop music
+373,4fhtyRoHvmNjXDIr7jCW0A,Koil,38,77557,3,rock music | industrial music | industrial rock
+374,0AsbBukUWcA4lJT5ARtlgQ,Ramengvrl,47,77159,0,
+375,2vbWy0ntJGJ2H1erLJFMZZ,Ifan Seventeen,34,76665,0,
+376,218HbH3FJHZfDJzU5YLKcZ,Iqbaal Ramadhan,45,75651,0,
+377,4X1SwsgKRJCvW9LeYUlt7Z,3 Pemuda Berbahaya,50,75480,0,
+378,4OqbMdJwZnREH8Kc3pi0De,Bilal Indrajaya,56,75414,0,
+379,51kLNLcGpqb9eXGfCl0vrR,Closehead,44,75131,0,
+380,3qhhxeyG5CwLTQ2Um8ehK1,Marvells,28,75053,0,
+381,1m4Yv3TVgz8GZG7OAMK7mA,Syahrini,38,74248,1,pop music
+382,47PbXAwIZQ0Zb03yiv5YyG,Caffeine,39,73692,1,pop
+383,7iDL7tTq20cIwXsAewcz4d,hololive Indonesia,31,72956,0,
+384,34dliIKstHRew0OYRELvOL,Desy Ratnasari,39,72662,1,pop music
+385,3dj3jORpS3Y3GyzlmriQgt,Mitha Talahatu,46,72390,0,
+386,2Iss9rGmxvoEfVigargjTH,Moona Hoshinova,42,72132,0,
+387,3ZZg6UVxhi09ZMmLTzmTgr,Tryana,43,72122,0,
+388,3VNklXrw6XsesL9xOsyL2A,Pance Pondaag,48,72100,0,
+389,5V9J1S3UkLy41GPRi0Kvx2,Wayang,34,71670,0,
+390,23LfwfRmPuI7otqZ8dgCzw,Ine Sinthya,34,71415,5,contemporary folk music | dangdut | malay music | traditional folk music | folk music
+391,2PUWReihDs70AzwDeGEoG1,Bravesboy,43,71016,0,
+392,2a5iLHTui2soMRrOQf2Dsr,Prinsa Mandagie,41,70932,0,
+393,6bhLnfkKiudS5Hyn9OErVP,Mayang Sari,39,70250,2,rock music | pop music
+394,2YBS686uviOYfcryzK7XQ3,Iis Sugianto,41,69921,1,pop
+395,7g0EkPjCI1DxRSzywHOtiA,Anie Carera,40,68973,2,rock music | pop music
+396,03viIgoUyg6gfAcID5hRCm,Kapthenpurek,56,68884,0,
+397,6gvA9QkTBrrVgC61J4YaA8,Fade2Black,57,68347,0,
+398,6j7d3OtOyA95ESoCHJIJEh,Ipang Lazuardi,51,67290,0,
+399,23FAusP01zQUBEdq02lFeC,Memes,35,67217,1,pop music
+400,6sf1OnuDZM48bgFQvPkbYm,Dongker,46,66464,0,
+401,4mYcZQLKegk0RkgCmEPeVD,Mahadewi,40,66218,0,
+402,17ak7OIEuUgRx3xgcQTIYK,NANO,45,66069,0,
+403,68RAauMwSCMeQtOkYNAn5X,Bulan Sutena,35,66008,0,
+404,5pXA5ppvgRnTy1FKsFS6Tk,Ria Ricis,40,65974,0,
+405,5s8a5rWKbjsJH7hf35qRj7,Nafa Urbach,33,65877,4,rock | rock music | pop music | teen pop
+406,1lg1jqQMMJQQFFMnkxn0zV,Ade Govinda,63,64972,0,
+407,0NbKRRBuiIUwS9irPvi7wD,Perunggu,57,64905,0,
+408,6W2D6VJjmJwdtzoYZIhmSK,UN1TY,36,64379,0,
+409,3k6gBxkS7K2Y5QM5nOEgkx,Lukanegara,52,64162,0,
+410,6EnWjs5UyF9P3HMs9vhL2p,Selfi Yamma,34,63365,2,dangdut | singer-songwriter
+411,0aMrhUHnOzfiPcMc2PGiaT,Galdive,47,63166,9,indie pop | r&b | classical crossover | dream pop | electronic | electronica | electropop | indietronica | jazz pop
+412,6QR072SvyOLDQYYlplI4Ll,Pidi Baiq,49,62235,0,
+413,6lemZqDbBHWop31eZGxX8i,Laudr8,15,61403,0,
+414,6r3MHyL0bFdOlXVcIXNS2J,Andy Liany,47,60896,1,rock music
+415,32rI2a65NqHEnTAewmPNEC,Voice of Baceprot,31,60102,5,funk metal | nu metal | progressive metal | rap metal | thrash metal
+416,1wjFcEQhkDvlc6kaFSAOZ5,Jamal Mirdad,41,59139,0,
+417,1BCbaUQ5mEarSMdEcm6IBm,Firman,10,58855,0,
+418,0JX4nadze0ObmrvJR2u1xk,MCPR,42,58820,0,
+419,18nKUAfNnowoqfqDhwI3X3,Shakira Jasmine,40,57807,0,
+420,2ilkbKbduThmNz92sR8gR6,Rub of Rub,44,56871,0,
+421,1XlJB5SQSQTN5YoqJ15sAN,H2K,46,56170,0,
+422,0FcNSKwWZJb98ry9M2qEII,Joey Alexander,39,56030,2,jazz | post-bop
+423,5x3nSujruZLuB6xBicI6Ai,Nuca,53,55864,0,
+424,5VzqAnovNjSAmJm8IZWjv0,Soimah,32,55367,5,campursari | hip-hop | dangdut | kroncong | pop rock
+425,5XyX171jkcvGEx4jkcZeLN,Tohpati,40,54872,1,jazz
+426,28KcsZPBIq3wLlPWUA2ukj,Over Distortion,45,53811,0,
+427,2m5HH0H50pOBDkhbMZxW9A,Ona Sutra,41,53780,1,dangdut
+428,6I0a3WIV63MtJskiaXUEYS,Davisiumbing,47,53372,0,
+429,1xq4dLQzXMqqtp0iPavQvw,Matta,42,53369,0,
+430,4bT41417k6fO14RdxgyYg7,Angel Pieters,52,53257,0,
+431,00C7NuuxMrVAu6Yzxj667R,Iyeth Bustami,40,53195,0,
+432,298CtZa1wRSxNc38FmWbiX,510,49,52294,0,
+433,18ss7hrVwa5Wgb278tcy8d,Polka Wars,23,52251,0,
+434,1oPw456ljh3ZMotvBDOOrY,Yagih Mael,51,51842,0,
+435,1Mupz2Po4xVP1xQL8yPDGa,Umay Shahab,53,50964,0,
+436,1OhTcluS7b80jZfvQngApR,Kureiji Ollie,32,50710,0,
+437,5UBkLLBPICz1UoMehxUN86,Sarwendah,26,50683,1,mandopop
+438,2OUyqaESxXYPkC2EuxMHCs,Rano Karno,41,50448,0,
+439,7w5TB54pRaR6R4Fdx7OqRz,Mitty Zasia,47,49483,0,
+440,3ErcfJwO96HGsKIyGOjvfI,Rafika Duri,45,48899,2,bossa nova | pop
+441,46h2wAfcAV8KqnFsXCWpNt,Jasad,24,48198,1,brutal death metal
+442,0D0AtqH4LxV9AkcdMqKkLY,Eva Celia,48,48179,4,soul | pop music | rhythm and blues | jazz
+443,6HyZoYVf8K9abFPxwhJcbK,Good Morning Everyone,41,47650,0,
+444,7iMZ0bkli5AUI2IHne2wfE,Beside,26,47071,2,melodic death metal | metalcore
+445,62iHk6QVt1QjJ1hsYMb5Zm,MahadewA,47,47033,0,
+446,4yRVdMqPrguKBFwZYpmke0,Andi Rianto,63,46553,0,
+447,10wg8uHRpjZfejYSrHLn4w,Kintani,40,46471,1,pop music
+448,6ojLiXkE6pfuxeb9cfY7fU,Near,52,46300,0,
+449,3PLJjPD8KDRzaEdznJT16j,Ayunda Risu,37,46090,0,
+450,3HSmFRCVuZh2skqMDhsI8y,Judika,38,45641,0,
+451,2UeH7a0l9ugpvfuGFBvo7X,Novia Kolopaking,38,45302,2,rock music | pop music
+452,7HBmNE4KKCSR3DbUQkWXZm,Blackout,38,44907,0,
+453,3L4rZ6I6bjVaVIX6WvgdZx,Harry Parintang,44,44576,4,slow-rock | pop minang | pop melayu | pop music
+454,3xNnuifrhhASrcBsxQb5G1,Titiek Puspa,35,43962,4,pop | singer-songwriter | pop music | vocal music
+455,03qsCoduQN1ffTfhVCijJp,Ucie Sucita,23,43544,1,dangdut
+456,6re57OHRhk0pUJTXjHWv34,Paramitha Rusady,29,43207,1,pop music
+457,6dEVeBfC8NHGR6FzLMfYP2,DJ Chen,55,43138,0,
+458,0cX1EL2LQMOsFblEhDoANM,Chloe Pawapua,42,42985,0,
+459,64DCrjUnRi1h8dugMhHJQa,Rita Effendy,39,42932,0,
+460,2p8EGJCCavN09PyTOKY9Lj,Langit Sore,39,42701,0,
+461,44udMKGBm7IJxh63aPv0cj,Pavolia Reine,36,42523,0,
+462,79omf4LgzaVAnXIRWPkJUq,Naykilla,68,42432,3,dangdut hip-hop | pop music | rhythm and blues
+463,1m5XLTx8naayWUXhNNrHjT,Fariz RM,40,42387,1,pop
+464,3xV62SH45zNKU9SBEgUArK,Siantar Rap Foundation,46,42305,0,
+465,3iqKTNNCTLOh6MScaCFut7,Sallsa Bintan,49,41599,0,
+466,2hpcsQx9HOJnoKczjvXehn,Cinta Laura Kiehl,41,41598,1,pop music
+467,2obLLc4blv37GYbFwqyE3t,eleventwelfth,47,41337,1,math rock
+468,4nDYMMICeh9slbUCBTnmM2,NonaRia,40,41281,0,
+469,452u7UZFOhNTdO5dQwbhzL,Fadhilah Intan,44,41005,0,
+470,4zw9fpiPphR8PBEiMLVT2e,Gery Gany,48,40470,0,
+471,5zVeKYG6MiUjL9SnqRKVpX,Ita Purnamasari,28,40403,0,
+472,2R7IVSrK0IdEYsyuglNoyX,Ria Amelia,43,40202,3,alternative rock | dangdut | pop music
+473,1xYlgkaNkn8iIJRpwJoqqM,Gihon Marel,49,40036,0,
+474,5Uj8q0uGVwDEE0dJHNoXkz,Alda Rizma,34,39407,5,pop music | teen pop | jazz | mandopop | blues
+475,3FduEXHFSq8Hboekc8JMUR,Rayi Putra,42,39278,0,
+476,0qeOMneLDwmcxGM2CuFnfq,OKAAY,46,38863,0,
+477,78M8knjDfif0lmr47u3LRi,Pandai Besi,23,38691,1,rock
+478,4HtAIvJXDROCWO5Bb9dL9d,Natania Karin,53,38604,0,
+479,2JbkrB0GJraoOW4xbRPcwH,Frans,48,38524,0,
+480,0VRcgURXZCZdHJAeURqLsp,Govinda,42,38039,0,
+481,4crdSQQGMoZbJuX3IKJIqV,The Cloves and The Tobacco,47,37758,0,
+482,7pCLjN4ei08T7c79P7Z08d,Abiem Ngesti,40,37160,1,dangdut
+483,1NWQaDr8SmaIKtiNz0GBG8,Bin Idris,27,36355,0,
+484,5ODv2f6HUg3lyBdyJ2zyLX,Agatha Chelsea,24,36097,1,pop
+485,2nTDgZWrVklTJxy4ywW0un,BIAN Gindas,34,35960,0,
+486,5EEOPZlccHzvQLZQciuei5,Nasida Ria,42,35657,0,
+487,6fnPHFhTbkcDHj9CjpGzlG,Mighfar Suganda,59,35511,0,
+488,6IjWOreXe5zdIiRpDD4stM,SCALLER,22,35401,1,rock
+489,6j1La1fkBWt6vQcwwXla0w,Sukatani,46,35387,0,
+490,2mopkIQxw9oLxUUUd0DdxK,Riyandi Kusuma,48,35306,3,classical | classical crossover | pop
+491,5ZJKThiXDIyZPxjewNyAc0,Sulis,48,35306,0,
+492,0H6q9viht7axplgE7Fy0ue,Amanda Manopo,27,34926,0,
+493,0IJToD6h0XzZMzlgJ5kdhk,Rafi Sudirman,41,34919,0,
+494,76uP2Wqg5YSfW8JLOQk4Qb,Andre Hehanussa,41,34456,0,
+495,3VDwfryUiGGszWpyzpwDGJ,Romantic Echoes,45,34182,0,
+496,70aLfobQfRHIKpTDimluea,Atiek CB,33,34030,1,pop music
+497,5hvIhmm4y1x495JXoW24SN,Ria Angelina,33,33778,0,
+498,12scI4mEdyEDBi7cdkxkVZ,1nG,46,33530,0,
+499,3n1HlTtsRQZysVe8QPjOIB,Bip,41,32983,1,rock music
+500,54MtarS1T9nLsy1AFUxKuH,New Eta,31,32588,0,
+501,3pHCuS2IUMK6UhYW7PAOhV,Dika,52,32527,0,
+502,4vaDsig0zUuO0Z91IU2Ky8,Zara Leola,35,32422,1,pop music
+503,3Wf4i7kB01QI2wQlEgxKFm,Laleilmanino,56,32024,0,
+504,2VrSthzetu4LhbDSjCaV4n,Mace Purba,37,31639,1,soul
+505,2TSeIynP2u22bqZOgKkbZm,Ahmad Dhani,47,31572,1,rock
+506,1I7J7ZNNQne6VhffsSECR4,Feel Koplo,33,31315,0,
+507,61Ik1OgvD00kksdwh3jN0v,Nikita,52,31243,1,rohani
+508,2xijwEit3jTsyab2tt9U0T,Lavina,48,31041,0,
+509,5qNRmCwvoxDRNP12wW3s0H,Summerlane,37,30993,0,
+510,3D8nTpWtMvOKTU0ovYthOj,Juliette,39,30569,0,
+511,0BMLTnMl6Tljh8FUrOjING,Airani Iofifteen,33,30395,0,
+512,0YurexBtk3oaBS1S8aTS4k,Nadiya Rawil,29,30108,0,
+513,2R0LdMQd1EpziRZpCnKmvh,Sheila Dara Aisha,40,30072,1,pop music
+514,3rwqNiaXGjSupUuLYwIc8j,M.A.C,47,30015,0,
+515,2ysXLshJCmckznbm31HPxA,Ashraff,24,29698,0,
+516,0zUPDmk0fO1r3OdJWZxGKj,Dikta Wicaksono,23,29576,0,
+517,6i2dXe1BicKc4OuY1ExIjX,Doddie Latuharhary,39,29570,0,
+518,24j6RDsf06YOAKudHmvPry,Asteriska,33,29333,1,pop music
+519,3veLkV7PryzEQXJnFxDhON,Delorians,42,29240,2,alternative rock | indie rock
+520,4g69iZz2nk9El5Zf3ttiBN,Adikara,51,28695,0,
+521,4ebruhG8pei8qFQOfNxxLs,LH,46,28632,0,
+522,6xUEAj2gBP0ewYTnLacgPL,Ever Slkr,37,28019,2,hip-hop | rhythm and blues
+523,6ZkVN6vueMsrf6pA6oo5aq,Elpamas,22,27831,0,
+524,4z2JZeOlnABgfA3gk3vSRl,Regina Pangkerego,41,27610,0,
+525,1VOUbr2qeHgk36EXMkWaZH,Neona,23,27562,1,pop music
+526,3jFq99M5yrKG1yihywpcnf,Skyline,54,27551,0,
+527,39Q7seDI6P5tEMTTeHOyGG,Mikha Tambayong,35,27468,0,
+528,1pVG9JdIaFhU7ujJswYi0h,Arief,47,27426,0,
+529,6ZCTwGaqc6FBifBTfEbwwd,Jangar,34,27324,0,
+530,5YT20xTlcZCBOKpJ0qaceh,Waldjinah,37,26994,2,kroncong | java-pop
+531,7BPqc7V6LwcBvZOJkkqj2W,Victor Hutabarat,41,26971,0,
+532,3Nq3ERFOZXkIxMjESQxrWL,Mooner,24,26674,1,psychedelic rock
+533,5rF3UasE0KYra7muGoKpzF,Sandrayati,38,25911,0,
+534,5Jc99vrEyk7RZVYglf9E3r,Nathaniel Constantin,52,25836,0,
+535,24l1ZWsEGThOEp6ATWyHvI,Fajar Sadboy,24,25665,0,
+536,32Wsc4gxutZcNob7yfMak1,Grace Simon,30,25565,0,
+537,5PTw7KmM8c9QfBjU5caHWs,Jemsii,68,25412,1,dangdut hip-hop
+538,5VCDVaFhQx4MoQ8POj4JgJ,Mel Shandy,23,25380,0,
+539,7kPtyYUVq1myNNe3AcRAYD,Snada,29,25241,1,nasheed
+540,4lkE7XFATsJcgz6aLp1tdP,Quinn Salman,29,24941,2,pop | pop music
+541,2jbc5JbKhDkmzXj1LlmEq4,Polyester Embassy,24,24533,0,
+542,46ipdIq678HcnKpQqYFPuh,L'Alphalpha,25,24479,1,rock
+543,1EzlphSVwuZIvgkBJpzkYo,Heidy Diana,32,24346,0,
+544,0VDaMGtUchXP8EtF1iUVIi,Eka Gustiwana,47,24338,0,
+545,1dVpz0PaQtPEaqiuRXYpvv,Nani Sugianto,40,24211,0,
+546,2WL992HhCeZw9HbeWFpcoV,Dochi Sadega,25,24131,4,alternative rock | rock music | pop rock | pop-punk
+547,5ZCXOGTYPsBkJa9FwsKuj4,Sigmun,23,23769,2,metal | rock
+548,6Jydsfdvw8nO0NJDL8Mycn,Manthous,41,23302,0,
+549,7d2iWImkHTGIJ1upSfN45E,Shanty,40,23174,1,pop
+550,5788KAWYDqWlejC63W92S7,Natasha Udu,53,22829,0,
+551,4ysofssF3Jayfpuo5FBUKV,Achmad Albar,35,22538,1,rock music
+552,0dIJRlr9m4hUwdBYmKUTjW,Akbar Chalay,41,22537,0,
+553,5Xe1EJV713SoJ2RiZHJbPH,Modern Guns,34,22460,0,
+554,1ddNHmVJlB4hNba6tamgQG,Jirapah,31,22252,1,rock
+555,59sKn5XeA4AI4WdrlW25aS,Themilo,39,22241,0,
+556,6e5p88pjUjA4y7R34rUHiw,low mana,32,21979,0,
+557,2HR8vXDuSjabRfbzWRWCZR,Gus Teja,40,21764,0,
+558,3VegAsXH8CO9nUlZoKbnrv,Straight Answer,20,21591,0,
+559,2m4svlAq5bNKN5MS4uS5gh,The Brandals,31,21405,0,
+560,6vo3oNztFcY1PdjZSGmvI0,AB Three,14,21223,0,
+561,5XafdVVJkE7uYDtLqIfeAK,Tegar Septian,32,21200,0,
+562,0xYUw2YOp8aKCsnCBHsKpL,Havinhell,37,20979,0,
+563,1fxA1RDqZNT6gLT8j5wQG2,Putri Delina,14,20973,1,pop music
+564,54W9oHAP8OcFEkPgzm8Os2,Midnight Serenade,48,20940,0,
+565,63NCM9ag1OSUy8uyl665bm,Anarcute,40,20902,1,punk rock
+566,6TJ47H9y15IuuAanm1vlRl,Arie Koesmiran,26,20832,5,pop melayu | pop music | disco | java-pop | reggae
+567,0rTTgwJUHLQWqQV9sNvcbE,Thee Marloes,39,20792,4,funk | psychedelic soul | r&b | soul
+568,2IK99qf3aYxFWkgCkc7kQ3,LTN,45,20772,0,
+569,6E861cr48IDsmi1G86dpfe,Adhisty Zara,19,20771,1,pop music
+570,2cWNrggFURoSaRS97IobZ0,Bedchamber,22,20534,4,jangle pop | indie rock | post-punk | indie pop
+571,52VDpGdCBD0RnoXlpCYIgL,Heals,24,20530,0,
+572,6EnbBHbsZU4sIYz7HHvBHl,Vestia Zeta,37,20487,1,j-pop
+573,77zw4xc9xODvVb6K3lmriC,Els Warouw,34,20281,3,pop music | pop rock | indie pop
+574,7g1BBaSvydbuut3sTTZp7R,hbrp,49,20118,0,
+575,40PicaEW20NiaEe9VZhvzo,StarBe,34,20107,0,
+576,2XGXsUKlvlFdk5LYXWTnE3,MikkyZia,63,20073,0,
+577,6M3LQdDjNTANaCzV7wGqMi,Mark Natama,28,19913,0,
+578,6nI0Ctp9zzKzFrf9cvneul,HONEY WORLD,31,19869,0,
+579,2w1klrlMW8RqL6YLOy0OKs,Ben Utomo,33,19520,0,
+580,0vq7lUgF7Vjb51A4HTECTZ,Della Firdatia,23,19292,0,
+581,4zj3iTQE6ufHvTKxPwo8Ky,Angelbert Rap,45,19113,0,
+582,1IuDMRAhrGICHG8k5vxAOd,Sundari Soekotjo,31,19040,4,kroncong | campursari | pop music | java-pop
+583,3OcvApF0EPoGIaQidmSKem,Angga Yunanda,24,19028,1,pop music
+584,3ife9toV28Lcs5VspZYMLr,Derby,43,18971,0,
+585,5VdwMvviiVlBMnzWww3uO5,Lil Salmonela,37,18929,0,
+586,1j8E7uQ5BhyLnWQnNjdCaa,DELLA MONICA,38,18723,0,
+587,16MalIQgGrZWovgflIVr0I,Bottlesmoker,25,18497,0,
+588,3yJ1arup3yyqX2GbCs3PUs,The Bakuucakar,38,18325,0,
+589,7DKYxh9hbhtTdPRSubo2iM,Papa Khan,30,18151,2,dubstep | melodic dubstep
+590,2uGEBoKHco8L9Pbq99iXmv,The Jeblogs,44,18139,0,
+591,38WNCkKE1yfMPShLzqvSDR,Boomerang,48,18026,0,
+592,3kA7uOAWHsPXSe5pZEVZEW,Gerald Situmorang,35,17863,1,pop music
+593,10Z8DKBspieUWAuFd27Mij,Cellomano,45,17734,0,
+594,7pUvDeRGoUPXDN5q3i8e1n,A. Nayaka,40,17689,0,
+595,6hy5Ie6WVvz6TL3RQkU7zl,Maman Fvndy,52,17518,0,
+596,3VTinmaVJ65oaRB2QYynkI,Jordan Susanto,48,17313,0,
+597,4z8y2MjTFwLa73dABYP1io,Gabber Modus Operandi,19,17105,0,
+598,6EIUY852nN8YhRsqqZHJtU,MW,46,16623,0,
+599,1obqCI9yrPaLzPcC5e7mD7,Marsada,41,16333,0,
+600,1AD6JUzgEvTAI8TLGwlrba,DONT BLINK,40,16287,2,edm | tech house
+601,6ZoxdYxWcilCmgSj6WnAg8,Melinda,44,16235,0,
+602,16z7FiU76kIc40nJv1iWBO,Risa Saraswati,15,16106,1,gothic metal
+603,2kTWDbs4Ve7BgSKhNsWHGx,V1RST,25,16042,0,
+604,2ETyJcRZ2i0fJCRm9id7aI,Reynard Blanc,30,15668,0,
+605,3Ee2zMSaSvzOhEitRjZgG9,Diana Sastra,12,15664,2,tarling | dangdut
+606,1iKO17ZPhxBtIlK0tXuwKl,2TikTok,39,15615,0,
+607,3jeN1xOULuoVF6284LDaQO,David Bayu,40,15596,0,
+608,6laFAvf9gkBk8A2PaneXxK,Airi Cordelia,18,15589,0,
+609,76vKcd8tKbbD9Ryrmsshgn,T A N E,36,15209,9,dance | dubstep | edm | future bass | hard techno | house | pop | techno | trap
+610,25ZCNAXKDwkC2J93MqpvTE,Nicole Rossi,42,15147,0,
+611,1OmBTwOooZHrYO3YUmSTIA,Texpack,30,15132,0,
+612,1ZaYY3Ad5D5KYahXT594BX,Wijaya 80,56,14665,0,
+613,3JzIIqZI9biLWd2LyC6lus,Prince Husein,51,14413,0,
+614,5semN56R6Zmtn436osyPpX,DJ Nakama,49,14333,0,
+615,5jLL1YM0DNKKhnLl0oSlUA,RAYHAN NOOR,40,14099,0,
+616,74ChjUIygYil4jKh4k2HjT,Haddad Alwi,40,13906,2,islamic music | nasheed
+617,6q735ykqC0BTEQ0skYQtkn,STRANGERS,31,13691,0,
+618,6ueZc2xAm12Ib0e90Bx7P0,Ftlframe,44,13458,4,breakcore | ambient | electronic | idm
+619,32NQQuiJ0iDsmXTVodGe7i,Billy Simpson,32,13279,1,pop music
+620,5L3RqiyBaI1VDhbNkzhdjc,White Chorus,45,13266,0,
+621,4FZ6V3q8zMyFvSMeT2ld2f,Aku Jeje,37,13194,0,
+622,6NGDL46f59CJycAjUBnY3c,Denisa,38,13161,1,rock
+623,0Mh5wMruCzJIMbeospsjyB,Milledenials,35,13086,0,
+624,22zht89FeO2HpnYZXKxxa5,Romeo,45,13060,0,
+625,2oFo3FouauYILavlFI11tv,Captain Jack,33,12990,1,alternative rock
+626,7LH7FnJnYDzDVmTaTKbbOB,Dandy Barakati,34,12420,0,
+627,0mmlthXmJKSeIhvmXso3z9,Basboi,44,12359,0,
+628,1IqTdUbQ33vM6tbV1fiWKZ,Laze,34,12349,0,
+629,45KFMEB3QETjFvFME86vYO,Sunwich,31,12298,0,
+630,64TX1Y79WNGlEk4glRE19h,Lolita,39,12258,0,
+631,4tja6ktAg16YWJphxmw2bV,Kaela Kovalskia,31,11396,0,
+632,1C844mwQd4BOI6pJSgxfiC,BAP.,32,11333,0,
+633,6l2OyALcqcLdB8PmXPuZrl,Boy Shandy,32,11288,1,pop music
+634,2vRvGCJe6XTrwM2FC2Va03,Rafly KanDe,35,10590,0,
+635,7vGy1KmvO5arjNH8ZdKmAP,Iwan,39,10428,0,
+636,2XJf65MedE2ykxrgV4ON37,EREN,42,10418,0,
+637,2yK0XmEXeIJMXxW0rD3N8f,Shabrina Leanor,38,10186,0,
+638,5tuOpj3ofDA06hxQjvjdGZ,Angger Dimas,31,9942,2,electro house | house
+639,3iYoSZ1R7GsEvKNzTfr5gw,Maisha Kanna,36,9746,2,teen pop | popular music
+640,6UC2KJadaCPnhr0qcOcJrH,Canis,40,9661,0,
+641,6ZmNAWW9zg1PWdPRZIE453,Bravy,49,9593,1,electronic
+642,6nSzLc3zDViNRTnsFLVKof,ippo.tsk,32,9541,4,electronica | emo | grunge | shoegaze
+643,0neIwseaLtmCa6xhfMqk7P,Aldi Haqq,45,9418,0,
+644,79hiSpofXIj7h1wD5KKsk3,Gusti Irwan Wibowo,40,9048,0,
+645,0mGQaRvSrQc8oN3E3wG1am,Delon,41,9013,0,
+646,54Gs353pwY49Rl19Zc8jeu,Anya Melfissa,33,8937,0,
+647,2xlEdRN74IYuAOrLjSNnjT,Nuh...,56,8840,0,
+648,0BmvTORCenToiDZ6ud814M,Mister Aloy,40,8364,0,
+649,7AggXHwAyjLBeywQt6NONp,Anda Perdana,41,8312,0,
+650,5zAYPlhV1TirCul0R4NKGM,Piche Kota,46,8256,0,
+651,3WduH2A93ulEKza872htnQ,Taxi,39,8107,0,
+652,3exdJhXYXKtHAx95vCXwe1,Shae,35,7926,0,
+653,5u5fTfK2EBGx3PbEHIEiqd,sind3ntosca,36,7854,0,
+654,4T49gn5YHTYpTaafBXYEoF,EVER SLKR,40,7600,0,
+655,5d5IdGfOvQFU1vLNOUCTXD,Bunda Corla,31,7566,1,dangdut
+656,2bAy8oCqHttz3oqbK9JPAz,Lovarian,44,7542,0,
+657,4DEiECxSpwTaiKS3oXtcyJ,Arsyih Idrak,47,7259,0,
+658,4L0yarQL5bASSvIX8BIX1U,Andrew Jeremy,38,7050,0,
+659,2CbHPvyFZ8DEWmUhFcpTvZ,Nini Carlina,40,6891,0,
+660,0GnlEI6FgHyfCqNwKmRlc3,Manda Cello,37,6799,1,pop music
+661,3BdGivzytiHhSHQ7VF58jL,Matter Mos,46,6766,0,
+662,2oeP83JBNSV0oBm2Zo9Fak,Sineself,33,6644,0,
+663,18mFJ2se4G6c7S82b7suRj,Maia Estianty,32,6614,1,pop rock
+664,4WZfEIgHLAMmAxATgVjspH,narou,40,6521,0,
+665,5n4a9seylr5pY9paMr9nWP,Reikko,34,6416,1,hyperpop
+666,3kWLEfykUXgiuhbR2NwnLI,OOTORO,31,6238,0,
+667,5vZpfzIdyiutGngkSKEb8i,Barsena Bestandhi,32,6075,0,
+668,0KNqyNkuttIabEfX3lSUuT,Kenriz,45,5600,1,pop music
+669,2GqWsg2YJM3SRdIreM7f2h,Monica Christiana,33,5244,0,
+670,7jt0BKQ0TsbmUUEdiTD5m0,Robinhood,38,4952,0,
+671,0AfALT2vJawmPIQOxdfO5N,Rayssa Dynta,49,4765,0,
+672,1T7oAKo10EwQ2XmK7raEi4,Beijing Connection,32,4640,0,
+673,1mCcTwpEABnSVB4D8rXfRN,Dee Lestari,37,4354,3,spirituality | pop music | shamanism
+674,5tIi1jv5d1ajzRNC60Fe4D,Boy William,31,4241,0,
+675,31uUEuPkmv9b61QnayPF9U,SicknessMP,34,4204,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+676,7sAt9moWj6A3uQPFgLAHax,Jungle Kitchen,31,4196,0,
+677,0WOBasNNoE4TJ3CV2xnUvX,Faris Adam,48,4021,0,
+678,77wlzOHodv7uhjdwIxbY56,Cyber DJ Team,38,3785,1,funkot
+679,6aFmZaY3ydeUcYFXIJqzAT,Abby Cadabby,57,3725,0,
+680,2iCVV504C5MHp7DMgW3omP,Krishna Balagita,49,3723,1,jazz
+681,3MCrMS3Xtw78DxaiH5KutJ,Tasya Kamila,38,3618,1,pop music
+682,7CLm0ewSGXzu26SBjk8cfN,AntiQue,32,3509,0,
+683,4q6wWCZAcdPF5cjP3AhOBy,The Cottons,31,3495,1,indie pop
+684,3nfCxDVevITHrnUT4YouD0,RYO,37,3397,0,
+685,4Zg0XlpXyAa4TJVSzVNfZF,FASSounds,32,3280,0,
+686,0dycqOerM3RKuAFLARysza,Ariel Tatum,35,3057,0,
+687,55k4WTIrSdoJXK3z9HZ5Q3,Zhidan Hole,39,2980,0,
+688,3M1q1a5Nqtu5DFjfYsDvVb,I Gusti Made Kecog,31,2949,0,
+689,6oBbSq1WI51saPC5Vys7z2,Sri Hanuraga,33,2869,1,jazz
+690,7mCxJlJJ7rJ3P7vJ9037BY,Chaeroel,39,2804,0,
+691,5KbHRNGU5YhwSsszd7iPsB,M.E Voices,40,2745,0,
+692,4RMuTrQQ4FiEb2e5jxvvhp,Baila,43,2574,0,
+693,66P3FEL28QNJw9ylq00wRa,Andity,40,2535,0,
+694,0NN8EvpG14j041fXzFY8hk,Arif Lida,35,2528,1,dangdut
+695,2dMAOuIpuE5eb55qzpKC9O,Kamga,52,2366,0,
+696,261NcwoxjoAFFyIEkLyIsm,Kuroki,42,2281,0,
+697,0s2BRO6wLQxZ9FR3EeAIXe,Angel,31,2159,0,
+698,2Y65mGq91IEC2tfXNotVQ2,readyaimfire27,41,2042,0,
+699,5O0vJi4cwT7X77yfhRoXtp,Josua Natanael,33,1941,0,
+700,3ma4EaXmEoQuzr5UNygA9Q,Aishameglio,49,1903,0,
+701,2cwSdwwYDK6qdh1F0kKziC,Regina Ivanova,31,1902,1,pop music
+702,3Eo0dZwljs3jIEY8IdA3UB,Rian DTM,36,1849,0,
+703,7KcRRsL0WR0VVPOX3u2WeE,Vanessa Angel,38,1678,0,
+704,48yQuRfvklyupKmridU1du,Charita Utami,57,1648,0,
+705,0tb30aVXPH9L9CRckFuBaB,Elsa Japasal,48,1560,0,
+706,41f1vHXmxOA75UN3dSP9vQ,Slowtide,44,1426,0,
+707,256kzOhUFBUEHplbYVUPHs,KAKA ANDII,33,1352,0,
+708,09EkKAZ2TNloIJNijWlXLL,Anangga,50,1284,0,
+709,2lR3L6yz8xTgg8cNxAQYmL,Aufa,32,1266,0,
+710,0CP7W95OO1zFAXieVsBwPN,Rubina,41,1018,0,
+711,3TjaZwEw2aHgqvhaAlVe2g,awp,42,872,0,
+712,2w2xKlumnOzCf5eVTkmNXn,Natasya Sabella,35,679,0,
+713,4QDcFcZSlbHAgSXzkRqDjo,Kichiro,41,653,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+714,3tXf27KgtJSJr5rdJ3BjO2,Putri,43,627,0,
+715,76gVDaj7ndXjcexm4tTlPo,Tya Subiakto,40,587,0,

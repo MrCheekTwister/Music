@@ -1,0 +1,208 @@
+rank,genre,follower_count,artist_count,percentage
+1,french pop,8367082,20,20.6549
+2,pop urbaine,7471199,5,18.4434
+3,chanson,5932459,24,14.6448
+4,variété française,5633323,18,13.9064
+5,big room,4349536,9,10.7372
+6,electronica,3975730,3,9.8145
+7,edm,3806376,2,9.3964
+8,electro,3566388,1,8.804
+9,tropical house,3292968,10,8.129
+10,french indie pop,2965001,6,7.3194
+11,techno,2418994,29,5.9715
+12,acid techno,2083946,13,5.1444
+13,hard techno,2051717,15,5.0649
+14,tekno,2039848,11,5.0356
+15,nederpop,1386164,30,3.4219
+16,eurodance,915136,10,2.2591
+17,moroccan pop,907245,4,2.2396
+18,raï,857996,3,2.118
+19,children's music,750156,17,1.8518
+20,downtempo,727978,7,1.7971
+21,trip hop,643983,6,1.5897
+22,drum and bass,624336,8,1.5412
+23,liquid funk,531167,3,1.3112
+24,brazilian hip hop,513297,1,1.2671
+25,brazilian trap,513297,1,1.2671
+26,trap,513297,1,1.2671
+27,ebm,499643,6,1.2334
+28,chillstep,467441,2,1.1539
+29,hardstyle,457406,16,1.1292
+30,dubstep,455739,4,1.125
+31,bass music,452442,3,1.1169
+32,riddim,452442,3,1.1169
+33,frenchcore,448594,12,1.1074
+34,dub,438679,2,1.0829
+35,darkwave,435026,7,1.0739
+36,cold wave,427541,7,1.0554
+37,electroclash,396231,4,0.9781
+38,hardcore,384100,8,0.9482
+39,industrial,384032,5,0.948
+40,industrial metal,351512,3,0.8677
+41,industrial rock,351512,3,0.8677
+42,hip house,324287,2,0.8005
+43,dance,322207,1,0.7954
+44,organic house,314120,10,0.7754
+45,nu jazz,312336,8,0.771
+46,sludge metal,305784,7,0.7549
+47,alternative dance,288930,1,0.7133
+48,new rave,288930,1,0.7133
+49,slap house,284556,3,0.7025
+50,post-rock,269854,5,0.6662
+51,neoclassical,266112,7,0.6569
+52,trance,260844,13,0.6439
+53,disco house,246476,6,0.6084
+54,french house,246465,5,0.6084
+55,doom metal,238308,5,0.5883
+56,gospel,230773,2,0.5697
+57,new wave,226756,4,0.5598
+58,grupera,222399,1,0.549
+59,deathcore,217674,2,0.5373
+60,deathstep,212454,2,0.5245
+61,hardcore techno,210439,6,0.5195
+62,minimalism,207981,2,0.5134
+63,ambient,203981,4,0.5035
+64,bass house,198691,1,0.4905
+65,tech house,195444,3,0.4825
+66,funky house,193564,5,0.4778
+67,choral,190948,8,0.4714
+68,gabber,187785,12,0.4636
+69,post-punk,181280,4,0.4475
+70,death metal,180571,2,0.4458
+71,grindcore,180571,2,0.4458
+72,melodic house,179553,11,0.4432
+73,black metal,174755,4,0.4314
+74,synthpop,158830,1,0.3921
+75,metal,157261,1,0.3882
+76,europop,146397,2,0.3614
+77,house,144566,2,0.3569
+78,moroccan rap,144410,3,0.3565
+79,g-house,139105,3,0.3434
+80,melodic techno,137636,4,0.3398
+81,drone,136300,3,0.3365
+82,italo dance,130124,2,0.3212
+83,christian,127500,1,0.3147
+84,christian hip hop,127500,1,0.3147
+85,gospel r&b,127500,1,0.3147
+86,schlager,126862,9,0.3132
+87,classical,126245,13,0.3116
+88,italo disco,124250,2,0.3067
+89,lo-fi beats,123936,9,0.3059
+90,electro swing,123039,2,0.3037
+91,deep house,117046,5,0.2889
+92,hi-nrg,116529,1,0.2877
+93,acid house,114468,1,0.2826
+94,new age,112427,1,0.2775
+95,minimal techno,107193,4,0.2646
+96,african gospel,103273,1,0.2549
+97,afro house,102146,7,0.2522
+98,stoner rock,94348,4,0.2329
+99,jazz rap,92346,3,0.228
+100,speed metal,90915,4,0.2244
+101,future bass,87647,1,0.2164
+102,jazz,84537,5,0.2087
+103,jazz beats,82815,3,0.2044
+104,lo-fi,82275,12,0.2031
+105,chicago house,82234,1,0.203
+106,latin house,82234,1,0.203
+107,tribal house,80883,3,0.1997
+108,medieval,75795,4,0.1871
+109,chillwave,69260,4,0.171
+110,vaporwave,69260,4,0.171
+111,indonesian pop,69214,2,0.1709
+112,argentine trap,66098,1,0.1632
+113,folk metal,65916,2,0.1627
+114,disco,61912,2,0.1528
+115,hypertechno,61807,3,0.1526
+116,electro house,60646,1,0.1497
+117,indie dance,60633,2,0.1497
+118,nu disco,60633,2,0.1497
+119,hardcore punk,60413,1,0.1491
+120,metalcore,60413,1,0.1491
+121,bossa nova,55519,1,0.1371
+122,brazilian jazz,55519,1,0.1371
+123,latin jazz,55519,1,0.1371
+124,indie folk,55006,2,0.1358
+125,space rock,53282,2,0.1315
+126,progressive trance,53272,4,0.1315
+127,hard house,52996,3,0.1308
+128,electronic rock,50907,2,0.1257
+129,melodic metal,50127,2,0.1237
+130,power metal,50127,2,0.1237
+131,symphonic metal,50127,2,0.1237
+132,dream pop,49508,1,0.1222
+133,shoegaze,49508,1,0.1222
+134,slowcore,49508,1,0.1222
+135,swedish ballads,49056,2,0.1211
+136,deathrock,48997,2,0.121
+137,synthwave,48216,3,0.119
+138,requiem,47947,9,0.1184
+139,gregorian chant,41467,3,0.1024
+140,freestyle,41061,1,0.1014
+141,speedcore,40912,3,0.101
+142,heavy metal,40788,2,0.1007
+143,afropop,40775,1,0.1007
+144,neo soul,40775,1,0.1007
+145,psytrance,40658,2,0.1004
+146,malayalam pop,40434,1,0.0998
+147,mollywood,40434,1,0.0998
+148,progressive house,40100,6,0.099
+149,afrobeat,38036,2,0.0939
+150,acid jazz,37560,4,0.0927
+151,comedy,36791,1,0.0908
+152,bluegrass,36141,1,0.0892
+153,memphis rap,35174,1,0.0868
+154,phonk,35174,1,0.0868
+155,happy hardcore,34557,6,0.0853
+156,celtic,34328,1,0.0847
+157,celtic rock,34328,1,0.0847
+158,kuduro,33000,2,0.0815
+159,chamber music,32033,7,0.0791
+160,jazz house,30458,3,0.0752
+161,baroque pop,30277,2,0.0747
+162,moroccan chaabi,29973,1,0.074
+163,drill,28685,1,0.0708
+164,afrobeats,27774,1,0.0686
+165,uk garage,26347,2,0.065
+166,bassline,26154,2,0.0646
+167,gothic country,24249,2,0.0599
+168,future house,23672,3,0.0584
+169,thrash metal,23282,1,0.0575
+170,gnawa,22738,1,0.0561
+171,brazilian bass,22165,2,0.0547
+172,progressive metal,22112,1,0.0546
+173,big beat,22051,1,0.0544
+174,dark trap,20748,1,0.0512
+175,hyperpop,18929,1,0.0467
+176,schlagerparty,17687,1,0.0437
+177,jazz funk,16995,1,0.042
+178,jazz fusion,16995,1,0.042
+179,witch house,16702,1,0.0412
+180,neofolk,15988,1,0.0395
+181,groove metal,15868,1,0.0392
+182,lo-fi house,15689,3,0.0387
+183,dub techno,15574,1,0.0384
+184,melodic death metal,15533,1,0.0383
+185,moombahton,15446,1,0.0381
+186,experimental,15409,1,0.038
+187,idm,15409,1,0.038
+188,opera,14568,2,0.036
+189,lounge,14287,1,0.0353
+190,polka,13459,2,0.0332
+191,bollywood,12991,1,0.0321
+192,shatta,10262,1,0.0253
+193,anime rap,9640,1,0.0238
+194,meme rap,9640,1,0.0238
+195,math rock,8468,1,0.0209
+196,psychobilly,8261,1,0.0204
+197,rockabilly,8261,1,0.0204
+198,lullaby,7814,2,0.0193
+199,french jazz,7767,1,0.0192
+200,soul jazz,6805,1,0.0168
+201,worship,6749,1,0.0167
+202,medieval metal,4992,1,0.0123
+203,orchestra,3571,1,0.0088
+204,drumstep,3297,1,0.0081
+205,stutter house,2010,1,0.005
+206,space music,1897,1,0.0047
+207,dark ambient,1605,1,0.004

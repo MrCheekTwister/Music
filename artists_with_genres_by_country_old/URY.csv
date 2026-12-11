@@ -1,0 +1,73 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,13JJKrUewC1CJYmIDXQNoH,El Cuarteto De Nos,70,2645186,2,alternative rock | latin rock
+2,4ZDoy7AWNgQVmX7T0u0B1j,No Te Va Gustar,70,2498557,1,rock music
+3,4GepMkTgrIZECoCC55vqjW,Marama,63,1371629,1,cumbia
+4,5KQX0Ui06LVm6PApyicRFK,Rombai,57,1346732,0,
+5,6nVcjUJemqpJjc1WevwTvL,La Vela Puerca,63,1076536,2,rock | rock music
+6,4ssUf5gLb1GBLxi1BhPrVt,Jorge Drexler,65,889016,4,latin ballad | alternative rock | latin music | pop music
+7,0xpMy6DeMBWX8zTURxB4h5,Los Iracundos,56,745777,0,
+8,0WnP62TjkFfRrt52yE8zcX,Lucas Sugo,55,638263,0,
+9,2IKdK6PbitvCiXt1t2bPU6,Mesita,62,578072,0,
+10,4oZolC0sCwCAKqsNXfRlVS,The La Planta,70,550189,0,
+11,4PdggFNYwGfjRfkdG5OfES,#TocoParaVos,43,318842,1,cumbia pop
+12,5ayyPSqoObeTOj1UGtM79C,Zeballos,56,263376,0,
+13,4SgKWjM7cJDCh2aY9H4HZf,Marka Akme,52,262999,0,
+14,4YBAOrBF9vBB9inOLtpRzp,Mano Arriba,49,261827,0,
+15,3C46KtMg8M2HXzjSWEq2QE,Reinaldo,58,253048,0,
+16,6SGCqG5HEr5gFZR9ct8wID,Matías Valdez,58,212856,0,
+17,4Wk0MW9d5uu6WbAgRCuH4O,Bajofondo,48,157185,4,electrotango | tango | electronic | world
+18,7HFja6X48hWE58m3pQnGV0,Cardellino,57,146893,0,
+19,2qmA5QmaGZH3ky4qq25d1m,Agus Padilla,53,146720,0,
+20,4xQFKlQXtzYxfZOnk799m2,Alfredo Zitarrosa,42,122384,10,contemporary folk | folk | latin | nueva canción | singer-songwriter | cantautor | uruguay | candombe | zamba | milonga
+21,7w79n5kCkTEaewxNBynvhM,Once Tiros,40,122051,1,rock
+22,01m1wCfDdju4f7neFjjmqk,Sergio Fachelli,48,109489,2,latin ballad | singer-songwriter
+23,0ChnnP8vWVXGxmfUfFYeND,Cuatro Pesos de Propina,41,104347,1,alternative rock
+24,7Cg2eqV6oHNE0P54WfajIX,Julio Sosa,44,104215,1,tango
+25,44hJXrVhoyA1fV1dn4wdHC,VI-EM,44,97169,0,
+26,6uJKnn4CV4IIop8mg4kCUy,Luana,49,83419,3,plena | pop music | folk music
+27,0Uit4gta4PrT7HvUe8W2Xo,Natalia Oreiro,43,82473,3,pop | pop rock | latin pop
+28,5AfGpwSbYKelc5nJjUVRmb,Ruben Rada,44,78555,4,candombe | candombe beat | jazz | latin jazz
+29,04IlmuXVBYLASmLi18VqRl,Buitres,40,75853,0,
+30,5nAsuOI0lqqbii7YFCh7cB,Fer Vazquez,51,73186,0,
+31,0JyDgMUQZ2FR1VN8XGzoFJ,Jaime Roos,40,72077,6,candombe beat | latin rock | rock | singer-songwriter | uruguayan | rock music
+32,3IYKcXI1sFqT1ZtfyoW55C,Knak,53,66319,0,
+33,0Jo06O68y5JjVgiPbAR9Ox,Agarrate Catalina,45,61255,0,
+34,3RjvECdftnsAnsoqhBL7Vq,La Trampa,38,61160,1,hard rock
+35,3Pohtvl5MO8eQpaZVOrhUS,La Deskarga,47,58264,0,
+36,3bvuvyiSOixTa39QjFikIF,Gustavo Pena - El Príncipe,41,57785,0,
+37,1kyy6AW7C6Rr2jrYwz95Gi,Lira,52,53000,0,
+38,5Xm9ynJD7wkdtI5HR2ux9K,Tabaré Cardozo,38,52328,0,
+39,6hmj4qPtup6hMVe7V4YZ6S,Ana Prada,34,51730,0,
+40,1vs5Ejn8M22dZKl4oLcvgM,La Triple Nelson,36,51579,0,
+41,4iVXdkoTNazv6MQh1wojj0,Tussiwarriors,56,46598,0,
+42,6Hr2CvTnI7x9U3MyDH2zBk,Trotsky Vengarán,40,43908,1,punk rock
+43,3COgt6jQqmGpT8vM79C7R9,Gustavo Bravetti,48,43619,0,
+44,3nL900KIKlV6HBTI4W0pCx,Eduardo Mateo,41,43138,4,candombe beat | latin rock | rock | singer-songwriter
+45,5nFer0qUv1VR0MJIlAJDn1,Larbanois & Carrero,40,43039,0,
+46,6C5H5G8EN1hu9N1wtOF5Wb,44 Kid,39,36675,0,
+47,2Gxaf60UDXKrmcIhEjULSk,Davus,47,35963,0,
+48,6SgzbJKexV8Ouadaaa6PVy,Fernando Cabrera,32,34987,2,candombe beat | singer-songwriter
+49,5jK8mbiICsPLYz9wYOlCdw,Martín Quiroga,38,30848,0,
+50,5SU7A8zUc2besWu6gs0Ysi,Riki Musso,32,28906,0,
+51,7HubTnEWI11WfxULdbqvti,Alejandro Balbis,34,27024,0,
+52,2PIR7IOatY3R48U74ypBez,Mocchi,35,25750,0,
+53,6QDyLE9MsKNhEwDcgd86F9,Hugo Fattoruso,36,24972,5,candombe | candombe beat | jazz | latin jazz | música popular brasileira
+54,0cVBzbJ1qk2pergJG8jbSC,Luciano Supervielle,46,23784,0,
+55,4FQG5l6GOTXcsF7BuA62l2,Buenos Muchachos,30,23534,1,alternative rock
+56,2bkcXTFPnDVBhj5s7YEDx3,Papina de Palma,36,21175,2,indie folk | indie pop
+57,2cYeADErfbwZ0xIP19KeWD,Peyote Asesino,28,19817,1,rock music
+58,4e3lv5qRgFpdILdEOHchbn,Chocolate,48,19689,0,
+59,5KA95SZBQeMgNMTuqnxzJd,Julieta Rada,36,18719,0,
+60,2mOfSQosQk4GNspOTIPx7a,Sofía Alvez,38,18656,0,
+61,6ITLgutvUhAIXVBbdr7FB1,EMI,48,17780,0,
+62,1V91O7M7AAOZxWnTRDlJy7,Leo Maslíah,24,15816,0,
+63,43RFHTd73eBSSdLOPRb4ZG,Bajofondo Tango Club,38,15759,4,electrotango | tango | electronic | world
+64,708Cl7fLtLt0QkD1sFOTZk,Eté & Los Problems,35,15584,0,
+65,7mEsL5ToO5xme77cco1zlg,El Alemán,33,13430,0,
+66,4pZbs8aNKQ2qRYXB5XR0D8,Campo,31,13041,0,
+67,07y4PkqTJCaJAjQ1jCKoJx,La Penúltima,48,6227,0,
+68,5US33tP9Eoj53sO9yF4STs,Mili Milanss,42,6168,0,
+69,4TidDyz02XtlA9d32j1ZYK,Sebastián Teysera,34,3359,0,
+70,2nZNjnN8m5yQHvatKBCHIf,Eduardo Fernandez,35,3157,0,
+71,1C3E8y3WbXJJYWs9Ex11et,José Serebrier,40,1985,3,classical | conductor | uruguayan conductor
+72,6AvKcjNtR1AYU8wN72MvNK,Juan Casanova,53,1770,0,

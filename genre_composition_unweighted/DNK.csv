@@ -1,0 +1,178 @@
+rank,genre,artist_count,percentage
+1,dansktop,135,38.9049
+2,jazz,21,6.0519
+3,death metal,11,3.17
+4,eurodance,10,2.8818
+5,melodic metal,9,2.5937
+6,metal,8,2.3055
+7,trance,8,2.3055
+8,progressive trance,8,2.3055
+9,melodic death metal,8,2.3055
+10,lo-fi beats,8,2.3055
+11,lo-fi,8,2.3055
+12,tropical house,8,2.3055
+13,speed metal,7,2.0173
+14,ambient,7,2.0173
+15,neofolk,6,1.7291
+16,celtic,6,1.7291
+17,melodic house,6,1.7291
+18,techno,6,1.7291
+19,psytrance,6,1.7291
+20,progressive metal,6,1.7291
+21,power metal,6,1.7291
+22,europop,5,1.4409
+23,black metal,5,1.4409
+24,melodic techno,5,1.4409
+25,afro house,5,1.4409
+26,groove metal,5,1.4409
+27,neoclassical,5,1.4409
+28,dark ambient,5,1.4409
+29,christmas,5,1.4409
+30,medieval,4,1.1527
+31,folk metal,4,1.1527
+32,heavy metal,4,1.1527
+33,djent,4,1.1527
+34,future bass,4,1.1527
+35,nu jazz,4,1.1527
+36,sludge metal,4,1.1527
+37,deathcore,4,1.1527
+38,metalcore,4,1.1527
+39,symphonic metal,4,1.1527
+40,grindcore,4,1.1527
+41,dancehall,4,1.1527
+42,jazz beats,4,1.1527
+43,vocal jazz,4,1.1527
+44,lounge,4,1.1527
+45,thrash metal,3,0.8646
+46,post-rock,3,0.8646
+47,darkwave,3,0.8646
+48,synthwave,3,0.8646
+49,vaporwave,3,0.8646
+50,album rock,3,0.8646
+51,arena rock,3,0.8646
+52,hard rock,3,0.8646
+53,g-house,3,0.8646
+54,industrial metal,3,0.8646
+55,experimental,3,0.8646
+56,drone,3,0.8646
+57,uk garage,3,0.8646
+58,space music,3,0.8646
+59,big room,3,0.8646
+60,children's music,3,0.8646
+61,melbourne bounce,3,0.8646
+62,slap house,3,0.8646
+63,drumstep,2,0.5764
+64,dubstep,2,0.5764
+65,psychobilly,2,0.5764
+66,rockabilly,2,0.5764
+67,edm trap,2,0.5764
+68,organic house,2,0.5764
+69,tribal house,2,0.5764
+70,downtempo,2,0.5764
+71,progressive rock,2,0.5764
+72,post-punk,2,0.5764
+73,gothic metal,2,0.5764
+74,jazz rap,2,0.5764
+75,doom metal,2,0.5764
+76,electro swing,2,0.5764
+77,industrial rock,2,0.5764
+78,synthpop,2,0.5764
+79,acid techno,2,0.5764
+80,hard techno,2,0.5764
+81,pirate metal,2,0.5764
+82,frenchcore,2,0.5764
+83,orchestra,2,0.5764
+84,gothic country,2,0.5764
+85,electronic rock,2,0.5764
+86,moombahton,2,0.5764
+87,future house,2,0.5764
+88,chamber music,2,0.5764
+89,classical,2,0.5764
+90,deep house,2,0.5764
+91,tech house,2,0.5764
+92,hypertechno,2,0.5764
+93,hyperpop,2,0.5764
+94,electroclash,2,0.5764
+95,stutter house,2,0.5764
+96,rock,1,0.2882
+97,chamber pop,1,0.2882
+98,electronica,1,0.2882
+99,minimal techno,1,0.2882
+100,k-pop,1,0.2882
+101,edm,1,0.2882
+102,electro house,1,0.2882
+103,glitch,1,0.2882
+104,drift phonk,1,0.2882
+105,phonk,1,0.2882
+106,modern rock,1,0.2882
+107,bhangra,1,0.2882
+108,desi,1,0.2882
+109,desi pop,1,0.2882
+110,dream pop,1,0.2882
+111,soundtrack,1,0.2882
+112,bongo flava,1,0.2882
+113,gengetone,1,0.2882
+114,noise rock,1,0.2882
+115,glam metal,1,0.2882
+116,alternative r&b,1,0.2882
+117,swing music,1,0.2882
+118,post-hardcore,1,0.2882
+119,soft rock,1,0.2882
+120,krautrock,1,0.2882
+121,psychedelic rock,1,0.2882
+122,space rock,1,0.2882
+123,stoner rock,1,0.2882
+124,lo-fi house,1,0.2882
+125,hardstyle,1,0.2882
+126,nu metal,1,0.2882
+127,folk,1,0.2882
+128,medieval metal,1,0.2882
+129,idm,1,0.2882
+130,tekno,1,0.2882
+131,cold wave,1,0.2882
+132,ebm,1,0.2882
+133,industrial,1,0.2882
+134,norwegian hip hop,1,0.2882
+135,bebop,1,0.2882
+136,jazz fusion,1,0.2882
+137,bassline,1,0.2882
+138,breakbeat,1,0.2882
+139,jungle,1,0.2882
+140,uk funky,1,0.2882
+141,bass house,1,0.2882
+142,italo disco,1,0.2882
+143,dansband,1,0.2882
+144,rage rap,1,0.2882
+145,neoperreo,1,0.2882
+146,blues,1,0.2882
+147,blues rock,1,0.2882
+148,roots rock,1,0.2882
+149,chillstep,1,0.2882
+150,melodic bass,1,0.2882
+151,happy hardcore,1,0.2882
+152,nightcore,1,0.2882
+153,house,1,0.2882
+154,sufi,1,0.2882
+155,trip hop,1,0.2882
+156,neue deutsche welle,1,0.2882
+157,schlager,1,0.2882
+158,schlagerparty,1,0.2882
+159,bounce,1,0.2882
+160,comedy,1,0.2882
+161,big band,1,0.2882
+162,funky house,1,0.2882
+163,latin r&b,1,0.2882
+164,reggaeton mexa,1,0.2882
+165,latin jazz,1,0.2882
+166,boom bap,1,0.2882
+167,hardcore hip hop,1,0.2882
+168,underground hip hop,1,0.2882
+169,gabber,1,0.2882
+170,hardcore,1,0.2882
+171,speedcore,1,0.2882
+172,indie dance,1,0.2882
+173,amapiano,1,0.2882
+174,private school piano,1,0.2882
+175,progressive house,1,0.2882
+176,smooth jazz,1,0.2882
+177,opera,1,0.2882

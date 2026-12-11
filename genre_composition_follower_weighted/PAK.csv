@@ -1,0 +1,21 @@
+rank,genre,follower_count,artist_count,percentage
+1,sufi,100498149,52,79.3833
+2,qawwali,96725620,53,76.4034
+3,desi,88402522,55,69.829
+4,bollywood,79815820,18,63.0464
+5,hindi pop,75920270,12,59.9693
+6,ghazal,53006827,33,41.87
+7,desi pop,13527153,15,10.6851
+8,indian indie,12084238,39,9.5453
+9,punjabi hip hop,10188797,7,8.0481
+10,hindi hip hop,9913061,17,7.8303
+11,desi hip hop,8585462,18,6.7816
+12,hindi indie,8336574,32,6.585
+13,bhangra,7195489,7,5.6837
+14,punjabi pop,6323120,3,4.9946
+15,telugu pop,5840432,1,4.6133
+16,tollywood,5840432,1,4.6133
+17,exotica,894725,1,0.7067
+18,soundtrack,635260,1,0.5018
+19,hardcore hip hop,300539,1,0.2374
+20,devotional,221936,1,0.1753

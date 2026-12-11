@@ -1,0 +1,569 @@
+rank,genre,artist_count,percentage
+1,jazz,508,4.0174
+2,christian,346,2.7363
+3,country,339,2.6809
+4,metalcore,333,2.6335
+5,worship,301,2.3804
+6,americana,300,2.3725
+7,post-hardcore,290,2.2934
+8,musicals,256,2.0245
+9,underground hip hop,249,1.9692
+10,blues,242,1.9138
+11,alt country,241,1.9059
+12,east coast hip hop,227,1.7952
+13,deathcore,226,1.7873
+14,hardcore punk,223,1.7635
+15,punk,216,1.7082
+16,midwest emo,215,1.7003
+17,hardcore,212,1.6766
+18,pop punk,210,1.6607
+19,bluegrass,198,1.5658
+20,southern hip hop,195,1.5421
+21,ccm,195,1.5421
+22,death metal,190,1.5026
+23,dubstep,189,1.4947
+24,emo,188,1.4868
+25,blues rock,185,1.463
+26,shoegaze,183,1.4472
+27,metal,181,1.4314
+28,gospel,181,1.4314
+29,screamo,173,1.3681
+30,hyperpop,172,1.3602
+31,west coast hip hop,168,1.3286
+32,cool jazz,165,1.3049
+33,math rock,164,1.297
+34,sludge metal,162,1.2811
+35,lo-fi,157,1.2416
+36,gospel r&b,153,1.21
+37,quiet storm,151,1.1941
+38,modern blues,151,1.1941
+39,jazz funk,150,1.1862
+40,emo pop,149,1.1783
+41,pop worship,149,1.1783
+42,christian rock,149,1.1783
+43,christian hip hop,149,1.1783
+44,jazz fusion,148,1.1704
+45,christian pop,146,1.1546
+46,skate punk,143,1.1309
+47,g-funk,141,1.1151
+48,bass music,141,1.1151
+49,vocal jazz,137,1.0834
+50,traditional country,137,1.0834
+51,future bass,137,1.0834
+52,grindcore,136,1.0755
+53,hard bop,135,1.0676
+54,smooth jazz,134,1.0597
+55,newgrass,133,1.0518
+56,christian alternative rock,132,1.0439
+57,lo-fi beats,132,1.0439
+58,darkwave,131,1.036
+59,horrorcore,130,1.0281
+60,dark trap,128,1.0123
+61,progressive metal,128,1.0123
+62,boom bap,128,1.0123
+63,cloud rap,126,0.9964
+64,post-punk,124,0.9806
+65,neo soul,122,0.9648
+66,red dirt,122,0.9648
+67,jazz rap,122,0.9648
+68,noise rock,122,0.9648
+69,experimental hip hop,120,0.949
+70,slowcore,120,0.949
+71,djent,119,0.9411
+72,doo-wop,116,0.9174
+73,big band,115,0.9095
+74,christian country,114,0.9015
+75,classical,114,0.9015
+76,dream pop,113,0.8936
+77,doom metal,111,0.8778
+78,groove metal,110,0.8699
+79,bebop,108,0.8541
+80,gothic country,107,0.8462
+81,christian folk,107,0.8462
+82,emo rap,106,0.8383
+83,folk,106,0.8383
+84,garage rock,106,0.8383
+85,classic blues,106,0.8383
+86,roots rock,106,0.8383
+87,melodic bass,106,0.8383
+88,country hip hop,105,0.8304
+89,melodic hardcore,105,0.8304
+90,riddim,105,0.8304
+91,nu metal,104,0.8225
+92,glam metal,103,0.8146
+93,ska punk,103,0.8146
+94,soul,102,0.8066
+95,country rock,102,0.8066
+96,northern soul,102,0.8066
+97,comedy,102,0.8066
+98,alternative r&b,101,0.7987
+99,texas country,101,0.7987
+100,new jack swing,100,0.7908
+101,ambient,100,0.7908
+102,memphis rap,98,0.775
+103,stoner rock,96,0.7592
+104,reggae,96,0.7592
+105,folk punk,96,0.7592
+106,rap metal,95,0.7513
+107,drone,95,0.7513
+108,psychedelic rock,94,0.7434
+109,industrial,94,0.7434
+110,post-disco,94,0.7434
+111,alternative metal,92,0.7276
+112,motown,92,0.7276
+113,southern rock,92,0.7276
+114,rockabilly,92,0.7276
+115,cold wave,92,0.7276
+116,post-grunge,91,0.7197
+117,indie folk,90,0.7117
+118,swing music,90,0.7117
+119,speed metal,90,0.7117
+120,soundtrack,90,0.7117
+121,retro soul,89,0.7038
+122,album rock,88,0.6959
+123,industrial metal,87,0.688
+124,children's music,87,0.688
+125,thrash metal,86,0.6801
+126,post-rock,86,0.6801
+127,deathstep,85,0.6722
+128,breakcore,84,0.6643
+129,hard rock,83,0.6564
+130,disco,83,0.6564
+131,synthwave,82,0.6485
+132,drill,81,0.6406
+133,avant-garde,79,0.6248
+134,christmas,78,0.6168
+135,crunk,78,0.6168
+136,honky tonk,78,0.6168
+137,chicago house,78,0.6168
+138,jazz beats,78,0.6168
+139,r&b,77,0.6089
+140,gangster rap,77,0.6089
+141,proto-punk,77,0.6089
+142,hyphy,77,0.6089
+143,glam rock,76,0.601
+144,hardcore hip hop,75,0.5931
+145,bedroom pop,74,0.5852
+146,glitch,74,0.5852
+147,emocore,72,0.5694
+148,space rock,72,0.5694
+149,industrial rock,71,0.5615
+150,alternative hip hop,71,0.5615
+151,reggae rock,71,0.5615
+152,ska,71,0.5615
+153,edm,70,0.5536
+154,power pop,70,0.5536
+155,progressive rock,67,0.5299
+156,surf rock,67,0.5299
+157,vaporwave,67,0.5299
+158,ebm,67,0.5299
+159,free jazz,66,0.5219
+160,chillwave,65,0.514
+161,spoken word,65,0.514
+162,soul blues,63,0.4982
+163,heavy metal,61,0.4824
+164,philly soul,61,0.4824
+165,country blues,61,0.4824
+166,black metal,61,0.4824
+167,deathrock,61,0.4824
+168,nu disco,61,0.4824
+169,nu jazz,60,0.4745
+170,dark cabaret,60,0.4745
+171,jazz blues,59,0.4666
+172,downtempo,59,0.4666
+173,experimental,59,0.4666
+174,adult standards,58,0.4587
+175,baroque pop,58,0.4587
+176,indie punk,58,0.4587
+177,bass house,58,0.4587
+178,hip hop,57,0.4508
+179,grunge,57,0.4508
+180,corrido,56,0.4429
+181,southern gospel,56,0.4429
+182,acid rock,55,0.435
+183,chamber pop,55,0.435
+184,singer-songwriter,54,0.427
+185,nerdcore,54,0.427
+186,meme rap,54,0.427
+187,witch house,54,0.427
+188,orchestra,54,0.427
+189,classic rock,53,0.4191
+190,soul jazz,53,0.4191
+191,funk rock,52,0.4112
+192,new york drill,52,0.4112
+193,psychobilly,52,0.4112
+194,ragtime,52,0.4112
+195,neoclassical,52,0.4112
+196,psychedelic pop,51,0.4033
+197,jersey club,51,0.4033
+198,jangle pop,51,0.4033
+199,acid jazz,51,0.4033
+200,miami bass,51,0.4033
+201,new age,51,0.4033
+202,norteño,50,0.3954
+203,folk pop,50,0.3954
+204,latin jazz,50,0.3954
+205,synthpop,50,0.3954
+206,tech house,50,0.3954
+207,melodic house,50,0.3954
+208,art pop,49,0.3875
+209,minimalism,49,0.3875
+210,trance,49,0.3875
+211,cedm,48,0.3796
+212,arena rock,48,0.3796
+213,idm,46,0.3638
+214,speedcore,46,0.3638
+215,stutter house,46,0.3638
+216,disco house,45,0.3559
+217,soft rock,44,0.348
+218,electroclash,44,0.348
+219,jungle,44,0.348
+220,melodic rap,43,0.3401
+221,acoustic country,43,0.3401
+222,latin hip hop,43,0.3401
+223,dub,43,0.3401
+224,power metal,42,0.3321
+225,funky house,42,0.3321
+226,rap rock,41,0.3242
+227,rage rap,41,0.3242
+228,phonk,41,0.3242
+229,folk rock,40,0.3163
+230,smooth r&b,40,0.3163
+231,edm trap,40,0.3163
+232,deep house,40,0.3163
+233,opera,40,0.3163
+234,tejano,39,0.3084
+235,salsa,39,0.3084
+236,chillstep,39,0.3084
+237,brooklyn drill,38,0.3005
+238,trip hop,38,0.3005
+239,progressive house,38,0.3005
+240,acid house,38,0.3005
+241,dark ambient,38,0.3005
+242,melodic death metal,37,0.2926
+243,música mexicana,36,0.2847
+244,mexican hip hop,36,0.2847
+245,roots reggae,36,0.2847
+246,celtic,36,0.2847
+247,anime,36,0.2847
+248,house,36,0.2847
+249,banda,35,0.2768
+250,sexy drill,35,0.2768
+251,jazz house,35,0.2768
+252,alternative rock,34,0.2689
+253,freestyle,34,0.2689
+254,afro house,34,0.2689
+255,electronic rock,33,0.261
+256,medieval,33,0.261
+257,indie rock,32,0.2531
+258,cumbia norteña,32,0.2531
+259,art rock,32,0.2531
+260,exotica,32,0.2531
+261,rock,31,0.2452
+262,techno,31,0.2452
+263,progressive trance,31,0.2452
+264,corridos tumbados,30,0.2372
+265,grupera,30,0.2372
+266,acoustic pop,30,0.2372
+267,corridos bélicos,29,0.2293
+268,sierreño,29,0.2293
+269,rock and roll,29,0.2293
+270,drumstep,29,0.2293
+271,latin indie,28,0.2214
+272,funk melody,28,0.2214
+273,new wave,27,0.2135
+274,boogie-woogie,27,0.2135
+275,drift phonk,27,0.2135
+276,drum and bass,27,0.2135
+277,gothic metal,26,0.2056
+278,melodic metal,26,0.2056
+279,anime rap,26,0.2056
+280,melodic techno,26,0.2056
+281,classical piano,26,0.2056
+282,baltimore club,26,0.2056
+283,choral,26,0.2056
+284,g-house,25,0.1977
+285,tribal house,25,0.1977
+286,pop country,24,0.1898
+287,bolero,24,0.1898
+288,indie jazz,24,0.1898
+289,lo-fi house,24,0.1898
+290,space music,24,0.1898
+291,bachata,23,0.1819
+292,funk,23,0.1819
+293,dancehall,23,0.1819
+294,footwork,23,0.1819
+295,breakbeat,23,0.1819
+296,smooth soul,22,0.174
+297,neofolk,22,0.174
+298,hip house,21,0.1661
+299,lullaby,21,0.1661
+300,rap,20,0.1582
+301,sad sierreño,20,0.1582
+302,punk rap,20,0.1582
+303,sea shanties,20,0.1582
+304,minimal techno,20,0.1582
+305,indie r&b,20,0.1582
+306,hardstyle,20,0.1582
+307,uk garage,20,0.1582
+308,bachata pop,19,0.1503
+309,son cubano,19,0.1503
+310,hi-nrg,19,0.1503
+311,vocaloid,19,0.1503
+312,easy listening,19,0.1503
+313,chamber music,19,0.1503
+314,indie,18,0.1423
+315,salsa romantica,18,0.1423
+316,symphonic metal,18,0.1423
+317,latin house,18,0.1423
+318,organic house,18,0.1423
+319,tropical house,18,0.1423
+320,cumbia,17,0.1344
+321,cha cha cha,17,0.1344
+322,latin alternative,17,0.1344
+323,krautrock,17,0.1344
+324,indie pop,16,0.1265
+325,moombahton,16,0.1265
+326,electro swing,16,0.1265
+327,french jazz,16,0.1265
+328,chinese rock,16,0.1265
+329,merengue,15,0.1186
+330,nz reggae,15,0.1186
+331,ragga,15,0.1186
+332,acid techno,15,0.1186
+333,rally house,15,0.1186
+334,norteño-sax,14,0.1107
+335,celtic rock,14,0.1107
+336,new rave,14,0.1107
+337,afrobeat,14,0.1107
+338,afrobeats,14,0.1107
+339,rocksteady,14,0.1107
+340,acoustic folk,14,0.1107
+341,eurodance,14,0.1107
+342,reggaeton,13,0.1028
+343,mariachi,13,0.1028
+344,nightcore,13,0.1028
+345,electro house,13,0.1028
+346,big room,13,0.1028
+347,symphonic rock,13,0.1028
+348,bounce,13,0.1028
+349,lounge,13,0.1028
+350,v-pop,13,0.1028
+351,bossa nova,13,0.1028
+352,timba,13,0.1028
+353,indie dance,13,0.1028
+354,philly club,13,0.1028
+355,uk funky,13,0.1028
+356,acoustic rock,12,0.0949
+357,pop soul,12,0.0949
+358,brazilian phonk,12,0.0949
+359,future house,12,0.0949
+360,dub techno,12,0.0949
+361,italo disco,12,0.0949
+362,bubblegum pop,11,0.087
+363,melbourne bounce,11,0.087
+364,desi hip hop,11,0.087
+365,mambo,11,0.087
+366,soca,11,0.087
+367,go-go,11,0.087
+368,frenchcore,11,0.087
+369,gabber,11,0.087
+370,psytrance,11,0.087
+371,hypertechno,11,0.087
+372,trap,10,0.0791
+373,alternative dance,10,0.0791
+374,opm,10,0.0791
+375,hindi hip hop,10,0.0791
+376,vietnamese bolero,10,0.0791
+377,french house,10,0.0791
+378,latin afrobeat,10,0.0791
+379,italo dance,10,0.0791
+380,requiem,10,0.0791
+381,pop,9,0.0712
+382,modern rock,9,0.0712
+383,brazilian jazz,9,0.0712
+384,p-pop,9,0.0712
+385,bassline,9,0.0712
+386,boogie,9,0.0712
+387,hardcore techno,9,0.0712
+388,soft pop,8,0.0633
+389,ranchera,8,0.0633
+390,slap house,8,0.0633
+391,pentecostal,8,0.0633
+392,city pop,8,0.0633
+393,alté,8,0.0633
+394,j-dance,8,0.0633
+395,desi,8,0.0633
+396,lovers rock,8,0.0633
+397,liquid funk,8,0.0633
+398,trap latino,7,0.0554
+399,chinese hip hop,7,0.0554
+400,devotional,7,0.0554
+401,folk metal,7,0.0554
+402,pirate metal,7,0.0554
+403,hard techno,7,0.0554
+404,indie electronic,7,0.0554
+405,afro soul,7,0.0554
+406,happy hardcore,7,0.0554
+407,latin,6,0.0474
+408,african gospel,6,0.0474
+409,afropop,6,0.0474
+410,dembow,6,0.0474
+411,latin folk,6,0.0474
+412,latin r&b,6,0.0474
+413,calypso,6,0.0474
+414,punjabi hip hop,6,0.0474
+415,punjabi pop,6,0.0474
+416,3 step,6,0.0474
+417,bhangra,6,0.0474
+418,neoperreo,6,0.0474
+419,german hip hop,6,0.0474
+420,gregorian chant,6,0.0474
+421,electro,5,0.0395
+422,uk drill,5,0.0395
+423,polka,5,0.0395
+424,pinoy r&b,5,0.0395
+425,vinahouse,5,0.0395
+426,indian indie,5,0.0395
+427,desi pop,5,0.0395
+428,french pop,5,0.0395
+429,variété française,5,0.0395
+430,pinoy hip hop,5,0.0395
+431,zouk,5,0.0395
+432,electro corridos,4,0.0316
+433,k-pop,4,0.0316
+434,electronica,4,0.0316
+435,latin pop,4,0.0316
+436,duranguense,4,0.0316
+437,afroswing,4,0.0316
+438,vietnamese hip hop,4,0.0316
+439,schlager,4,0.0316
+440,bhajan,4,0.0316
+441,rock en español,4,0.0316
+442,tekno,4,0.0316
+443,big beat,4,0.0316
+444,vietnamese lo-fi,4,0.0316
+445,flamenco,4,0.0316
+446,medieval metal,4,0.0316
+447,k-rap,4,0.0316
+448,brazilian trap,4,0.0316
+449,chanson,4,0.0316
+450,j-rap,4,0.0316
+451,chinese indie,4,0.0316
+452,shatta,4,0.0316
+453,urbano latino,3,0.0237
+454,brazilian evangelical music,3,0.0237
+455,turkish hip hop,3,0.0237
+456,kundiman,3,0.0237
+457,tamil hip hop,3,0.0237
+458,tamil indie,3,0.0237
+459,tamil pop,3,0.0237
+460,azonto,3,0.0237
+461,afropiano,3,0.0237
+462,argentine trap,3,0.0237
+463,mizrahi,3,0.0237
+464,ballroom vogue,3,0.0237
+465,tropical music,3,0.0237
+466,guaracha,3,0.0237
+467,brazilian hip hop,3,0.0237
+468,spanish-language reggae,3,0.0237
+469,brazilian bass,3,0.0237
+470,mexican indie,3,0.0237
+471,japanese vgm,3,0.0237
+472,malayalam hip hop,3,0.0237
+473,sufi,3,0.0237
+474,bollywood,3,0.0237
+475,dansband,3,0.0237
+476,indorock,3,0.0237
+477,tango,3,0.0237
+478,hard house,3,0.0237
+479,electronic,2,0.0158
+480,colombian pop,2,0.0158
+481,k-ballad,2,0.0158
+482,thai hip hop,2,0.0158
+483,thai trap,2,0.0158
+484,t-pop,2,0.0158
+485,thai pop,2,0.0158
+486,latin rock,2,0.0158
+487,shibuya-kei,2,0.0158
+488,harana,2,0.0158
+489,europop,2,0.0158
+490,mexican ska,2,0.0158
+491,pinoy alternative,2,0.0158
+492,pinoy rock,2,0.0158
+493,j-pop,2,0.0158
+494,aussie drill,2,0.0158
+495,ethiopian jazz,2,0.0158
+496,trap funk,2,0.0158
+497,chicha,2,0.0158
+498,gnawa,2,0.0158
+499,funk pop,2,0.0158
+500,bangla pop,2,0.0158
+501,hiplife,2,0.0158
+502,hindi indie,2,0.0158
+503,malayalam pop,2,0.0158
+504,c-pop,2,0.0158
+505,mandopop,2,0.0158
+506,taiwanese pop,2,0.0158
+507,russelåter,2,0.0158
+508,latin dance,2,0.0158
+509,j-r&b,2,0.0158
+510,kuduro,2,0.0158
+511,japanese classical,2,0.0158
+512,sholawat,2,0.0158
+513,taiwanese indie,2,0.0158
+514,italian trap,2,0.0158
+515,brazilian funk,2,0.0158
+516,kizomba,2,0.0158
+517,kollywood,2,0.0158
+518,funkot,2,0.0158
+519,chilean trap,1,0.0079
+520,reggaeton chileno,1,0.0079
+521,pop rock,1,0.0079
+522,arabic rap,1,0.0079
+523,cumbia sonidera,1,0.0079
+524,egyptian hip hop,1,0.0079
+525,pop urbaine,1,0.0079
+526,enka,1,0.0079
+527,kayokyoku,1,0.0079
+528,mexican rock,1,0.0079
+529,haryanvi pop,1,0.0079
+530,disco polo,1,0.0079
+531,electropop,1,0.0079
+532,moroccan chaabi,1,0.0079
+533,moroccan pop,1,0.0079
+534,raï,1,0.0079
+535,nueva trova,1,0.0079
+536,champeta,1,0.0079
+537,latin afrobeats,1,0.0079
+538,hindi pop,1,0.0079
+539,canzone napoletana,1,0.0079
+540,grime,1,0.0079
+541,japanese indie,1,0.0079
+542,oyun havasi,1,0.0079
+543,turkish pop,1,0.0079
+544,asakaa,1,0.0079
+545,forro tradicional,1,0.0079
+546,forró,1,0.0079
+547,seresta,1,0.0079
+548,sertanejo,1,0.0079
+549,traditional music,1,0.0079
+550,french indie pop,1,0.0079
+551,chinese r&b,1,0.0079
+552,j-rock,1,0.0079
+553,bongo flava,1,0.0079
+554,highlife,1,0.0079
+555,flamenco pop,1,0.0079
+556,dangdut,1,0.0079
+557,neomelodico,1,0.0079
+558,nova mpb,1,0.0079
+559,amapiano,1,0.0079
+560,epadunk,1,0.0079
+561,nederpop,1,0.0079
+562,portuguese hip hop,1,0.0079
+563,gujarati garba,1,0.0079
+564,gujarati pop,1,0.0079
+565,singeli,1,0.0079
+566,alternative pop,1,0.0079
+567,gengetone,1,0.0079
+568,trova,1,0.0079

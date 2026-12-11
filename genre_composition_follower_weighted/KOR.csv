@@ -1,0 +1,102 @@
+rank,genre,follower_count,artist_count,percentage
+1,k-pop,789394336,526,93.6392
+2,k-rap,96516618,245,11.4489
+3,k-ballad,64121676,241,7.6062
+4,k-rock,21924832,100,2.6008
+5,soundtrack,11813089,64,1.4013
+6,c-pop,8683273,11,1.03
+7,bubblegum pop,2688344,7,0.3189
+8,j-pop,1558688,6,0.1849
+9,neoclassical,1202026,1,0.1426
+10,j-r&b,921819,3,0.1093
+11,city pop,863838,14,0.1025
+12,anime,573892,4,0.0681
+13,children's music,455929,3,0.0541
+14,japanese indie,437055,4,0.0518
+15,lullaby,407671,1,0.0484
+16,j-dance,384508,6,0.0456
+17,shibuya-kei,380319,9,0.0451
+18,p-pop,345076,3,0.0409
+19,lo-fi,277642,12,0.0329
+20,future bass,242667,6,0.0288
+21,dream pop,180371,4,0.0214
+22,vaporwave,151260,1,0.0179
+23,math rock,142627,2,0.0169
+24,noise rock,142627,2,0.0169
+25,shoegaze,142627,2,0.0169
+26,slowcore,142627,2,0.0169
+27,visual kei,135656,2,0.0161
+28,j-rock,125748,2,0.0149
+29,lo-fi beats,117574,8,0.0139
+30,classical,115932,9,0.0138
+31,cantopop,114968,1,0.0136
+32,taiwanese pop,114968,1,0.0136
+33,marathi pop,110248,1,0.0131
+34,chinese r&b,101089,1,0.012
+35,psychedelic pop,97606,1,0.0116
+36,classical piano,90965,4,0.0108
+37,uk garage,90823,4,0.0108
+38,cedm,89610,1,0.0106
+39,christian,89610,1,0.0106
+40,christian pop,89610,1,0.0106
+41,pop worship,89610,1,0.0106
+42,worship,89610,1,0.0106
+43,speedcore,80489,4,0.0095
+44,v-pop,75449,1,0.0089
+45,t-pop,72754,2,0.0086
+46,jersey club,64650,2,0.0077
+47,j-rap,59172,3,0.007
+48,budots,54353,1,0.0064
+49,jazz,50730,1,0.006
+50,vocal jazz,50730,1,0.006
+51,jazz rap,48802,1,0.0058
+52,jangle pop,48534,1,0.0058
+53,french house,42891,1,0.0051
+54,indie dance,42891,1,0.0051
+55,nu disco,42891,1,0.0051
+56,chinese indie,40005,1,0.0047
+57,indonesian pop,30788,1,0.0037
+58,malay pop,30788,1,0.0037
+59,bass house,30312,2,0.0036
+60,future house,30312,2,0.0036
+61,baltimore club,26086,1,0.0031
+62,ccm,25454,1,0.003
+63,breakcore,23052,1,0.0027
+64,jungle,23052,1,0.0027
+65,freestyle,22216,1,0.0026
+66,phonk,21762,2,0.0026
+67,ambient,17937,1,0.0021
+68,tropical house,17901,2,0.0021
+69,acid jazz,17448,1,0.0021
+70,popular colombian music,17268,1,0.002
+71,ranchera,17268,1,0.002
+72,drumstep,16811,1,0.002
+73,mandopop,16697,1,0.002
+74,miami bass,16172,1,0.0019
+75,hardcore,16107,1,0.0019
+76,hardcore punk,16107,1,0.0019
+77,punk,16107,1,0.0019
+78,jazz beats,16002,5,0.0019
+79,vocaloid,15752,2,0.0019
+80,lounge,14953,2,0.0018
+81,traditional music,13912,1,0.0017
+82,opera,9340,2,0.0011
+83,melbourne bounce,9100,1,0.0011
+84,avant-garde,8804,1,0.001
+85,experimental,8804,1,0.001
+86,minimalism,8804,1,0.001
+87,drill,8342,1,0.001
+88,edm trap,5503,1,0.0007
+89,melodic bass,5503,1,0.0007
+90,mexican hip hop,4711,1,0.0006
+91,acid house,4262,1,0.0005
+92,eurodance,4262,1,0.0005
+93,drift phonk,3419,1,0.0004
+94,hyperpop,3305,1,0.0004
+95,amapiano,3104,1,0.0004
+96,gqom,3104,1,0.0004
+97,private school piano,3104,1,0.0004
+98,grime,1655,1,0.0002
+99,nu jazz,1094,1,0.0001
+100,chamber music,898,1,0.0001
+101,big room,640,1,0.0001

@@ -1,0 +1,22 @@
+rank,genre,follower_count,artist_count,percentage
+1,soca,1006744,22,69.7564
+2,calypso,960688,19,66.5652
+3,dancehall,883494,16,61.2165
+4,ragga,304512,2,21.0994
+5,reggae,304512,2,21.0994
+6,roots reggae,304512,2,21.0994
+7,dub,281952,1,19.5362
+8,afrobeats,42314,1,2.9319
+9,african gospel,35454,1,2.4566
+10,gospel,35454,1,2.4566
+11,gospel r&b,35454,1,2.4566
+12,lovers rock,22560,1,1.5632
+13,tech house,20419,1,1.4148
+14,jazz fusion,18385,1,1.2739
+15,krautrock,18385,1,1.2739
+16,progressive rock,18385,1,1.2739
+17,space rock,18385,1,1.2739
+18,rocksteady,17666,1,1.2241
+19,hardstyle,1184,1,0.082
+20,lo-fi,1120,1,0.0776
+21,lo-fi beats,1120,1,0.0776

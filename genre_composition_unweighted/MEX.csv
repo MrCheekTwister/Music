@@ -1,0 +1,204 @@
+rank,genre,artist_count,percentage
+1,banda,265,20.1062
+2,corrido,265,20.1062
+3,norteño,224,16.9954
+4,corridos bélicos,150,11.3809
+5,grupera,133,10.091
+6,cumbia,131,9.9393
+7,mexican rock,123,9.3323
+8,música mexicana,120,9.1047
+9,mexican indie,120,9.1047
+10,cumbia norteña,109,8.2701
+11,sierreño,101,7.6631
+12,corridos tumbados,98,7.4355
+13,rock en español,89,6.7527
+14,bolero,84,6.3733
+15,latin indie,82,6.2215
+16,mariachi,78,5.9181
+17,latin alternative,77,5.8422
+18,mexican hip hop,74,5.6146
+19,ranchera,70,5.3111
+20,cumbia sonidera,64,4.8558
+21,latin pop,63,4.78
+22,electro corridos,62,4.7041
+23,sad sierreño,52,3.9454
+24,reggaeton mexa,50,3.7936
+25,latin hip hop,47,3.566
+26,norteño-sax,39,2.959
+27,tejano,36,2.7314
+28,rock urbano,34,2.5797
+29,duranguense,33,2.5038
+30,christian,32,2.4279
+31,latin rock,31,2.352
+32,trova,31,2.352
+33,ska,30,2.2762
+34,latin r&b,28,2.1244
+35,mexican ska,26,1.9727
+36,worship,23,1.7451
+37,tropical music,23,1.7451
+38,neoperreo,23,1.7451
+39,latin folk,22,1.6692
+40,rock and roll,20,1.5175
+41,nueva trova,16,1.214
+42,guaracha,16,1.214
+43,salsa,13,0.9863
+44,reggaeton,11,0.8346
+45,spanish-language reggae,10,0.7587
+46,darkwave,9,0.6829
+47,christian pop,8,0.607
+48,latin house,8,0.607
+49,trance,7,0.5311
+50,singer-songwriter,6,0.4552
+51,progressive trance,6,0.4552
+52,psytrance,6,0.4552
+53,lullaby,6,0.4552
+54,children's music,6,0.4552
+55,organic house,6,0.4552
+56,indie dance,6,0.4552
+57,moombahton,6,0.4552
+58,ska punk,5,0.3794
+59,merengue,5,0.3794
+60,vaporwave,5,0.3794
+61,reggae,5,0.3794
+62,tribal house,5,0.3794
+63,big room,5,0.3794
+64,tech house,5,0.3794
+65,afro house,5,0.3794
+66,christian rock,4,0.3035
+67,vallenato,4,0.3035
+68,cha cha cha,4,0.3035
+69,mambo,4,0.3035
+70,post-punk,4,0.3035
+71,synthwave,4,0.3035
+72,anime,4,0.3035
+73,ebm,4,0.3035
+74,industrial,4,0.3035
+75,symphonic rock,4,0.3035
+76,nu disco,4,0.3035
+77,punk,4,0.3035
+78,shoegaze,4,0.3035
+79,popular colombian music,3,0.2276
+80,space music,3,0.2276
+81,phonk,3,0.2276
+82,hyperpop,3,0.2276
+83,christian hip hop,3,0.2276
+84,city pop,3,0.2276
+85,electronica,3,0.2276
+86,son cubano,3,0.2276
+87,industrial metal,3,0.2276
+88,dembow,3,0.2276
+89,polka,3,0.2276
+90,downtempo,3,0.2276
+91,hardcore punk,3,0.2276
+92,pentecostal,3,0.2276
+93,hyphy,2,0.1517
+94,j-dance,2,0.1517
+95,freestyle,2,0.1517
+96,dubstep,2,0.1517
+97,cold wave,2,0.1517
+98,rap metal,2,0.1517
+99,witch house,2,0.1517
+100,christmas,2,0.1517
+101,gothic metal,2,0.1517
+102,dream pop,2,0.1517
+103,deathcore,2,0.1517
+104,metalcore,2,0.1517
+105,ambient,2,0.1517
+106,bass music,2,0.1517
+107,rocksteady,2,0.1517
+108,drift phonk,2,0.1517
+109,dark ambient,2,0.1517
+110,latin afrobeat,2,0.1517
+111,grindcore,2,0.1517
+112,space rock,2,0.1517
+113,psychedelic rock,2,0.1517
+114,hard techno,2,0.1517
+115,traditional music,2,0.1517
+116,melbourne bounce,2,0.1517
+117,bass house,2,0.1517
+118,classical,2,0.1517
+119,rally house,2,0.1517
+120,lo-fi,2,0.1517
+121,lo-fi beats,2,0.1517
+122,lo-fi house,2,0.1517
+123,bacardi,1,0.0759
+124,rap,1,0.0759
+125,jersey club,1,0.0759
+126,nightcore,1,0.0759
+127,acoustic rock,1,0.0759
+128,tekno,1,0.0759
+129,brazilian phonk,1,0.0759
+130,colombian pop,1,0.0759
+131,black metal,1,0.0759
+132,math rock,1,0.0759
+133,post-rock,1,0.0759
+134,nu metal,1,0.0759
+135,cuarteto,1,0.0759
+136,medieval,1,0.0759
+137,brazilian evangelical music,1,0.0759
+138,bossa nova,1,0.0759
+139,symphonic metal,1,0.0759
+140,devotional,1,0.0759
+141,death metal,1,0.0759
+142,speed metal,1,0.0759
+143,thrash metal,1,0.0759
+144,deathstep,1,0.0759
+145,melodic bass,1,0.0759
+146,riddim,1,0.0759
+147,urbano latino,1,0.0759
+148,chicha,1,0.0759
+149,opera,1,0.0759
+150,psychobilly,1,0.0759
+151,rockabilly,1,0.0759
+152,drone,1,0.0759
+153,glitch,1,0.0759
+154,idm,1,0.0759
+155,pop punk,1,0.0759
+156,deathrock,1,0.0759
+157,jazz,1,0.0759
+158,art pop,1,0.0759
+159,baroque pop,1,0.0759
+160,experimental,1,0.0759
+161,gospel r&b,1,0.0759
+162,sludge metal,1,0.0759
+163,acid rock,1,0.0759
+164,hard house,1,0.0759
+165,hardstyle,1,0.0759
+166,salsa romantica,1,0.0759
+167,future house,1,0.0759
+168,punto guajiro,1,0.0759
+169,industrial rock,1,0.0759
+170,progressive metal,1,0.0759
+171,latin jazz,1,0.0759
+172,krautrock,1,0.0759
+173,chillwave,1,0.0759
+174,italo dance,1,0.0759
+175,italo disco,1,0.0759
+176,screamo,1,0.0759
+177,alt country,1,0.0759
+178,americana,1,0.0759
+179,country rock,1,0.0759
+180,roots rock,1,0.0759
+181,southern rock,1,0.0759
+182,orchestra,1,0.0759
+183,electroclash,1,0.0759
+184,french house,1,0.0759
+185,techno,1,0.0759
+186,disco house,1,0.0759
+187,funky house,1,0.0759
+188,jazz house,1,0.0759
+189,deep house,1,0.0759
+190,musicals,1,0.0759
+191,house,1,0.0759
+192,stutter house,1,0.0759
+193,boom bap,1,0.0759
+194,brazilian hip hop,1,0.0759
+195,jazz beats,1,0.0759
+196,flamenco,1,0.0759
+197,classical piano,1,0.0759
+198,uk garage,1,0.0759
+199,melodic house,1,0.0759
+200,electro house,1,0.0759
+201,german pop,1,0.0759
+202,hypertechno,1,0.0759
+203,progressive house,1,0.0759

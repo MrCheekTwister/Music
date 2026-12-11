@@ -1,0 +1,188 @@
+rank,genre,artist_count,percentage
+1,phonk,65,14.0693
+2,classical,51,11.039
+3,drift phonk,48,10.3896
+4,post-punk,37,8.0087
+5,witch house,35,7.5758
+6,cold wave,26,5.6277
+7,darkwave,23,4.9784
+8,trance,21,4.5455
+9,progressive trance,21,4.5455
+10,progressive house,19,4.1126
+11,classical piano,17,3.6797
+12,melodic house,15,3.2468
+13,hyperpop,14,3.0303
+14,dark ambient,13,2.8139
+15,orchestra,13,2.8139
+16,organic house,13,2.8139
+17,deep house,13,2.8139
+18,ambient,12,2.5974
+19,lo-fi,12,2.5974
+20,dark trap,11,2.381
+21,opera,11,2.381
+22,lo-fi beats,10,2.1645
+23,synthwave,8,1.7316
+24,black metal,8,1.7316
+25,chillstep,8,1.7316
+26,jazz beats,8,1.7316
+27,brazilian phonk,7,1.5152
+28,chamber music,7,1.5152
+29,drum and bass,7,1.5152
+30,deathcore,6,1.2987
+31,techno,6,1.2987
+32,sexy drill,6,1.2987
+33,folk metal,6,1.2987
+34,drill,6,1.2987
+35,electroclash,6,1.2987
+36,horrorcore,6,1.2987
+37,future house,6,1.2987
+38,downtempo,6,1.2987
+39,liquid funk,6,1.2987
+40,breakcore,6,1.2987
+41,metalcore,5,1.0823
+42,neoclassical,5,1.0823
+43,acid house,5,1.0823
+44,big room,5,1.0823
+45,post-rock,5,1.0823
+46,shoegaze,5,1.0823
+47,melodic techno,5,1.0823
+48,experimental hip hop,5,1.0823
+49,death metal,4,0.8658
+50,symphonic metal,4,0.8658
+51,emocore,4,0.8658
+52,synthpop,4,0.8658
+53,g-house,4,0.8658
+54,lo-fi house,4,0.8658
+55,nu disco,4,0.8658
+56,slap house,4,0.8658
+57,choral,4,0.8658
+58,minimal techno,3,0.6494
+59,art rock,3,0.6494
+60,europop,3,0.6494
+61,medieval,3,0.6494
+62,electro house,3,0.6494
+63,djent,3,0.6494
+64,grindcore,3,0.6494
+65,progressive metal,3,0.6494
+66,tribal house,3,0.6494
+67,neofolk,3,0.6494
+68,ska punk,3,0.6494
+69,psytrance,3,0.6494
+70,space rock,3,0.6494
+71,art pop,3,0.6494
+72,space music,3,0.6494
+73,indie dance,3,0.6494
+74,jungle,3,0.6494
+75,traditional music,3,0.6494
+76,bass house,3,0.6494
+77,nu jazz,3,0.6494
+78,minimalism,3,0.6494
+79,metal,2,0.4329
+80,tekno,2,0.4329
+81,folk,2,0.4329
+82,celtic,2,0.4329
+83,vaporwave,2,0.4329
+84,power metal,2,0.4329
+85,gothic metal,2,0.4329
+86,melodic metal,2,0.4329
+87,symphonic rock,2,0.4329
+88,dream pop,2,0.4329
+89,slowcore,2,0.4329
+90,post-hardcore,2,0.4329
+91,ebm,2,0.4329
+92,industrial,2,0.4329
+93,acid techno,2,0.4329
+94,anime,2,0.4329
+95,drumstep,2,0.4329
+96,acid rock,2,0.4329
+97,underground hip hop,2,0.4329
+98,ska,2,0.4329
+99,chamber pop,2,0.4329
+100,deathstep,2,0.4329
+101,dubstep,2,0.4329
+102,riddim,2,0.4329
+103,drone,2,0.4329
+104,memphis rap,2,0.4329
+105,dub techno,2,0.4329
+106,jazz rap,2,0.4329
+107,cloud rap,2,0.4329
+108,disco house,2,0.4329
+109,funky house,2,0.4329
+110,jazz house,2,0.4329
+111,speedcore,2,0.4329
+112,gregorian chant,2,0.4329
+113,hardstyle,2,0.4329
+114,happy hardcore,1,0.2165
+115,hard techno,1,0.2165
+116,noise rock,1,0.2165
+117,nerdcore,1,0.2165
+118,edm,1,0.2165
+119,gabber,1,0.2165
+120,italian singer-songwriter,1,0.2165
+121,singer-songwriter,1,0.2165
+122,medieval metal,1,0.2165
+123,pirate metal,1,0.2165
+124,brazilian funk,1,0.2165
+125,funk,1,0.2165
+126,funk consciente,1,0.2165
+127,city pop,1,0.2165
+128,j-dance,1,0.2165
+129,sea shanties,1,0.2165
+130,krautrock,1,0.2165
+131,neue deutsche welle,1,0.2165
+132,new wave,1,0.2165
+133,exotica,1,0.2165
+134,psychobilly,1,0.2165
+135,rockabilly,1,0.2165
+136,surf rock,1,0.2165
+137,folk rock,1,0.2165
+138,punk rap,1,0.2165
+139,french house,1,0.2165
+140,idm,1,0.2165
+141,psychedelic rock,1,0.2165
+142,sludge metal,1,0.2165
+143,stoner rock,1,0.2165
+144,rally house,1,0.2165
+145,mexican ska,1,0.2165
+146,rocksteady,1,0.2165
+147,alternative metal,1,0.2165
+148,industrial metal,1,0.2165
+149,nu metal,1,0.2165
+150,dark cabaret,1,0.2165
+151,folk punk,1,0.2165
+152,new age,1,0.2165
+153,electronic rock,1,0.2165
+154,trip hop,1,0.2165
+155,hardcore,1,0.2165
+156,hardcore punk,1,0.2165
+157,speed metal,1,0.2165
+158,thrash metal,1,0.2165
+159,rage rap,1,0.2165
+160,stutter house,1,0.2165
+161,uk garage,1,0.2165
+162,grunge,1,0.2165
+163,christian folk,1,0.2165
+164,progressive rock,1,0.2165
+165,math rock,1,0.2165
+166,new rave,1,0.2165
+167,lounge,1,0.2165
+168,bass music,1,0.2165
+169,tech house,1,0.2165
+170,experimental,1,0.2165
+171,afropiano,1,0.2165
+172,amapiano,1,0.2165
+173,gqom,1,0.2165
+174,private school piano,1,0.2165
+175,vocaloid,1,0.2165
+176,jazz funk,1,0.2165
+177,tropical house,1,0.2165
+178,blues,1,0.2165
+179,blues rock,1,0.2165
+180,jazz blues,1,0.2165
+181,melodic death metal,1,0.2165
+182,sufi,1,0.2165
+183,italo disco,1,0.2165
+184,breakbeat,1,0.2165
+185,indonesian pop,1,0.2165
+186,visual kei,1,0.2165
+187,frenchcore,1,0.2165

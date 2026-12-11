@@ -1,0 +1,82 @@
+rank,genre,artist_count,percentage
+1,bollywood,353,19.6987
+2,tamil pop,330,18.4152
+3,kollywood,275,15.346
+4,hindi pop,231,12.8906
+5,telugu pop,203,11.3281
+6,tollywood,201,11.2165
+7,devotional,187,10.4353
+8,bhajan,187,10.4353
+9,desi,186,10.3795
+10,punjabi pop,179,9.9888
+11,tamil dance,177,9.8772
+12,malayalam pop,172,9.5982
+13,mollywood,156,8.7054
+14,indian indie,156,8.7054
+15,desi hip hop,140,7.8125
+16,hindi indie,139,7.7567
+17,bhangra,130,7.2545
+18,hindi hip hop,120,6.6964
+19,marathi pop,103,5.7478
+20,kannada pop,102,5.692
+21,punjabi hip hop,100,5.5804
+22,ghazal,84,4.6875
+23,desi pop,79,4.4085
+24,sandalwood,76,4.2411
+25,sufi,75,4.1853
+26,malayalam hip hop,65,3.6272
+27,gujarati garba,62,3.4598
+28,haryanvi pop,58,3.2366
+29,tamil hip hop,51,2.846
+30,gujarati pop,51,2.846
+31,tamil indie,50,2.7902
+32,bangla pop,48,2.6786
+33,qawwali,43,2.3996
+34,bhojpuri pop,25,1.3951
+35,lo-fi,24,1.3393
+36,bhojiwood,20,1.1161
+37,hardcore hip hop,10,0.558
+38,indie pop,5,0.279
+39,lo-fi beats,4,0.2232
+40,chillstep,3,0.1674
+41,ambient,3,0.1674
+42,folk metal,2,0.1116
+43,traditional music,2,0.1116
+44,jazz fusion,2,0.1116
+45,brazilian phonk,2,0.1116
+46,phonk,2,0.1116
+47,future bass,2,0.1116
+48,melodic house,2,0.1116
+49,dark ambient,2,0.1116
+50,hypertechno,2,0.1116
+51,jazz beats,2,0.1116
+52,folk pop,1,0.0558
+53,metal,1,0.0558
+54,post-rock,1,0.0558
+55,celtic,1,0.0558
+56,celtic rock,1,0.0558
+57,german pop,1,0.0558
+58,lo-fi house,1,0.0558
+59,classical,1,0.0558
+60,opera,1,0.0558
+61,free jazz,1,0.0558
+62,heavy metal,1,0.0558
+63,speed metal,1,0.0558
+64,thrash metal,1,0.0558
+65,psytrance,1,0.0558
+66,groove metal,1,0.0558
+67,melodic techno,1,0.0558
+68,album rock,1,0.0558
+69,arena rock,1,0.0558
+70,glam metal,1,0.0558
+71,hard rock,1,0.0558
+72,spoken word,1,0.0558
+73,pop urbaine,1,0.0558
+74,progressive house,1,0.0558
+75,k-rap,1,0.0558
+76,melodic bass,1,0.0558
+77,bossa nova,1,0.0558
+78,lounge,1,0.0558
+79,drone,1,0.0558
+80,space music,1,0.0558
+81,drift phonk,1,0.0558

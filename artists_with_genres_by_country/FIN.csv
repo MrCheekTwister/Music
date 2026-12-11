@@ -1,0 +1,682 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,2NPduAUeLVsfIauhRwuft1,Nightwish,67,2342292,3,symphonic metal | power metal | metal
+2,4Lm0pUvmisUHMdoky5ch2I,Apocalyptica,63,1110420,9,symphonic metal | instrumental | metal | alternative metal | heavy metal | instrumental rock | neoclassical metal | rock | cello rock
+3,74aLweE8FHHf4yN5TWv1GM,HIM,63,882830,4,gothic rock | alternative rock | gothic metal | pop rock
+4,1xUhNgw4eJDZfvumIpcz1B,Children Of Bodom,57,776096,7,melodic death metal | death metal | metal | heavy metal | power metal | speed metal | thrash metal
+5,1O8CSXsPwEqxcoBE360PPO,Stratovarius,56,707078,2,power metal | metal
+6,5YeoQ1L71cXDMpSpqxOjfH,Sonata Arctica,53,644291,1,power metal
+7,76ptJV8617638xrpeoUtzl,The Rasmus,60,532307,6,gothic rock | alternative rock | rock | funk rock | pop rock | symphonic rock
+8,521Yl3LUvD7G9dMRO4fpCy,Korpiklaani,52,432418,2,folk metal | metal
+9,3QMpCp3GHiHXgnX1LldXWe,DJ FKU,68,390955,1,brazilian phonk
+10,1osZFzamKEXNoYk7HzWbDe,Sunrise Avenue,54,390530,4,pop rock | alternative rock | pop | post-grunge
+11,5IRFMGI8aEtZdN07OYrBZc,Tarja,47,376661,8,symphonic metal | power metal | heavy metal | metal | traditional heavy metal | glam metal | operatic pop | classical music
+12,55mdlQp6zN8zdyIYB9DDQj,JVG,60,352217,3,hip hop | pop rap | rapping
+13,0rEuaTPLMhlViNCJrg3NEH,Beast In Black,61,351175,4,power metal | heavy metal | metal | heavy metal music
+14,0krXCIkthz13P8o0v2tksH,Ensiferum,48,333084,8,folk metal | viking metal | melodic death metal | metal | death metal | heavy metal | power metal | symphonic metal
+15,2UOVgpgiNTC6KK0vSC77aD,Amorphis,49,332538,8,progressive metal | melodic death metal | death metal | folk metal | death-doom metal | metal | symphonic metal | death-doom
+16,1AZ30JnvQU1pbX6sbRE0Yn,Poets of the Fall,50,310313,4,alternative rock | rock | pop rock | post-grunge
+17,5ZZqIQ25HQmufjjf2trwFO,Cheek,56,308801,3,pop rap | electropop | hip-hop
+18,3uIgLG971oRM5fe6v8lvQS,Insomnium,48,277432,4,melodic death metal | death metal | metal | neofolk
+19,14SgKNlOCKAI0PfRD1HnWh,Lordi,51,274916,6,hard rock | metal | speed metal | shock rock | heavy metal music | pop metal
+20,7k5jeohQCF20a8foBD9ize,Battle Beast,55,273393,8,power metal | heavy metal | hard rock | metal | arena rock | pop metal | rock | heavy metal music
+21,6LkMGN0t3HDNL8hIvma70r,Käärijä,60,272630,5,synth-pop | pop rap | punk rap | rap metal | electronic music
+22,7jzR5qj8vFnSu5JHaXgFEr,Jean Sibelius,57,264163,8,classical | romantic classical | incidental music | 20th-century classical music | opera | art song | classical music | symphony
+23,0WtTGUjbur1R1cNzBvbsMU,Broadcast,50,248914,13,indietronica | avant-garde pop | dream pop | electronic | ambient pop | electronica | hauntology | neo-psychedelia | psychedelic pop | tape music | indie pop | moogsploitation | space age pop
+24,7qgorhDacy1FRz5HkAhDtu,Elektronomia,52,247270,1,electro house
+25,0JTMRuiDzOCjWuYtWMgv2s,Haloo Helsinki!,55,243412,7,pop rock | alternative rock | europop | indie rock | pop | post-punk | punk rock
+26,0LhHRmSd1EYM5QdNeNnCoQ,Darude,61,237792,18,trance | electronic | edm | breakbeat | breaks | dance | drum and bass | dubstep | electronica | euro-trance | eurodance | hard trance | house | pop | progressive house | progressive trance | tech house | house music
+27,0Q2Tc5yZFJpumLMc7Yz4e4,Tomppabeats,50,231579,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+28,6c0mTNAxJxlp9HpKTUZwA8,ALMA,53,225526,3,dance-pop | pop | pop music
+29,6ui6SwChan7c1KYBQCqGKV,Wintersun,44,221379,5,melodic death metal | folk metal | metal | symphonic metal | power metal
+30,4ZgkHVHmGPXuRy8zd26ZJX,Finntroll,41,220974,3,folk metal | metal | black metal
+31,0Z1UczcSjwKNuv4HgdjH3b,The 69 Eyes,47,209672,9,gothic rock | gothic metal | glam metal | rock | garage rock | gothic | hard rock | metal | sleaze rock
+32,0ykT1si9XRFPmEvWOnf4YI,Turisas,45,207384,4,folk metal | melodic death metal | viking metal | symphonic metal
+33,4Q4b4S784htx6DtxcMUfMO,Robin Packalen,57,206783,3,pop | teen pop | pop music
+34,3voCipmmrW5uF4EMA6aSbj,Skorde,60,192692,1,drift phonk
+35,3L58J6a7f0jyy2p6f3MSAs,Blind Channel,49,183376,5,nu metal | alternative rock | metal | post-hardcore | rock
+36,5Dyfxq0ZrFjjeFBdSNxDbo,YOTTO,55,182031,13,deep house | house | progressive house | dance | downtempo | edm | electronica | melodic house | melodic techno | organic house | pop | techno | trance
+37,7yD78gcA2QR0sRQM4Lj7sM,Juha Tapio,47,181528,8,pop rock | country pop | folk pop | pop | schlager | folk-pop | gospel music | schlager music
+38,5sDIQrB2V7pRAdNM8dEc7g,Gettomasa,56,180944,1,hip hop
+39,77A9XsX4SDJlhB23yyUwQt,Steve ´n´ Seagulls,40,175660,7,bluegrass | country | folk | pop | progressive bluegrass | rock | bluegrass music
+40,6YJ4EgQzDfJnIHRbqIHAdD,Idealism,53,173864,9,chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | ambient | lo-fi hip hop | trip hop
+41,54CMkgIraCOO9pSRfPKiKt,Antti Tuisku,45,172918,4,dance-pop | pop | teen pop | pop music
+42,3uFum0NCM1PtmCO0MwsOAt,Carola,53,166855,5,europop | jazz | pop | soul | pop music
+43,60UkyJpgRSEUtcVTasRFEq,Kaija Koo,47,163434,2,pop | pop music
+44,2ZyR5hOnG5pyMrbqJTXgtN,Lauri Tähkä,44,161973,1,pop
+45,0ulKlNlo0iPx5ZS6VMTHWQ,Swallow The Sun,43,155973,3,doom metal | death-doom metal | metal
+46,5kwthnxNdfnqGk0nL35wDC,Apulanta,50,154826,6,rock | alternative rock | pop rock | post-grunge | punk | punk rock
+47,76BCq0XM9wlppqHy4pXmoS,Suvi Teräsniska,48,144787,1,pop music
+48,7meg3neLTT2WR1LDjL8jze,SANNI,48,144088,1,electropop
+49,2YPVtFn6SsYNntkmrdDpGF,Kalmah,40,138067,2,melodic death metal | power metal
+50,6PP1ZiMzBbTeRqGvhr3pV9,Jenni Vartiainen,55,135373,4,pop | art pop | pop rock | pop music
+51,79Pc4RR5E625J7dK543jDw,Mikael Gabriel,49,132712,5,hip hop | pop rap | pop music | rhythm and blues | rapping
+52,5fKs3wJDbfdrr7qLQu0JpF,Heaven Pierce Her,59,129625,0,
+53,3bAa4FKwIgwWYHdaUJicmE,Behm,53,126372,2,pop | art pop
+54,04UpsyroM3wyQYwhYd9mSv,Portion Boys,53,126086,2,pop music | electronic dance music
+55,0Wo2rgrMZVYn0u0uxlDPJP,Chisu,43,125612,4,pop | art pop | electronic | pop music
+56,5wVZvTmFDwXj7ZOc4AQZ7H,Leevi and the leavings,50,125459,4,pop | rock | finnish rock | pop music
+57,3XqH4FcUOrw2gw7L3BBaDn,Arttu Wiskari,49,122973,2,pop rock | blues
+58,3aD9K1zaLQ3G7yp9XV5E4D,Isac Elliot,60,122487,2,pop | pop music
+59,6KbCFHgM4basg1TvK3oEzv,Eppu Normaali,50,118096,6,rock | punk | pop | pop rock | manserock | finnish rock
+60,3c9CUpHeB5BCQOHp8uiPzY,Ellinoora,49,115294,2,pop | pop music
+61,5QeGMmMBYG14aeTzkVny1l,VV,41,113585,4,gothic rock | rock | alternative rock | rock music
+62,5jQPKWBobu6cJwGSbbqgCk,Sentenced,43,112800,4,gothic metal | melodic death metal | death metal | metal
+63,4l0zTor5S32Yly4uw96Bto,Petri Nygård,48,112671,1,electropop
+64,7DdW8Ert3Z36hb1FkaZWiI,Elastinen,55,107953,2,hip hop | pop rap
+65,5VXPJC0PNpJbzB10A39G8E,Janji,53,106964,7,dance | dubstep | electronic | electronica | house | pop | progressive house
+66,3YC5DVJDjyazvB8hxJSybr,KUUMAA,54,105943,1,pop music
+67,57ZjZU8vSOeP0Q2hbwh8wn,Jukka Poika,43,105192,1,reggae
+68,7daSp9zXk1dmqNxwKFkL35,Kupla,56,101452,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+69,1k0jnWb55QS6FjTU9LzMhi,Mors Principium Est,40,100170,3,melodic death metal | death metal | technical death metal
+70,2BFdLtG6ivaiRqPFTgV1in,Klamydia,50,97890,1,punk
+71,2Pn8JMNrnRnSpNRPPgtiWA,ibe,61,97409,1,trap music
+72,0NeC6ploeJUq8oDwYQjNPS,Bomfunk MC's,58,96384,7,hip hop | breakbeat | hip-hop | techno | drum and bass | electro | electro hop
+73,3erL8NEQbmmOXhO6yyVWxO,Celestial Aeon Project,62,96108,2,ambient | orchestral
+74,52xuvlUvnxqH0xzxGPKXSu,Omnium Gatherum,36,95861,1,melodic death metal
+75,4PdaU6ArZ8JTZvCX9ZWuTI,Moonsorrow,32,95697,4,folk metal | black metal | viking metal | metal
+76,5Vy1NbrZXTMTAGFa4Im6hN,Lost Society,41,94789,2,thrash metal | metal
+77,5fyBhURKALJ81CC9X4DvZP,Vesala,45,93838,4,pop | pop rock | hip-hop | pop music
+78,5CW2x4YosugZJZZCWA0kBI,Hanoi Rocks,40,93003,5,glam rock | rock | glam punk | glam metal | hard rock
+79,3MaQwUQBigrjcMYHk8bDKm,Pyhimys,50,91924,3,hip hop | pop rap | hip-hop
+80,4Q7d9egO7iMngBWfgvm57d,Impaled Nazarene,35,91828,2,black metal | metal
+81,76t3VPzCEYAlrZhVAY7yjg,Turmion Kätilöt,51,91448,3,industrial metal | metal | rock
+82,3KgHd8tKiKYsazNkydQgYM,Evelina,46,88959,2,dance-pop | pop music
+83,6LUnsRyqOZdHGTZqMlWVV2,PMMP,48,88391,4,art pop | pop rock | rock | rock music
+84,1OpHMC7Qo3lY1sVYaTUQrG,Axel Thesleff,46,87815,3,electronic | idm | trap
+85,4BMtxSIHPpG1WM2TbvNjiR,Old Gods of Asgard,45,86287,2,heavy metal | hard rock
+86,5m8QXFAKCuty66pOzy9aPZ,Mirella,57,86018,2,pop | singer-songwriter
+87,2bEPloIrEwXQwm9myrXW2P,Popeda,44,84757,6,rock | punk | punk rock | rock music | finnish rock | hard rock
+88,7FYqu76teK16FSlw4ZYFhW,Norther,31,79527,3,melodic death metal | metal | power metal
+89,2Bj3YsSKo7O5bj3Ku6z1Ny,Pariisin Kevät,43,78016,2,indie pop | pop
+90,3zh3U2eQ64EhBFbJuxgf1M,Teflon Brothers,47,77996,5,dance-pop | hip hop | hip-hop | dance music | rapping
+91,5MDNhC2R2lHAGrUg0ztgao,VJ,40,77773,1,hip hop
+92,3WGxBKuYawiVOmCwR8FIUC,Super8 & Tab,43,76400,2,edm | trance
+93,4gl9wpGYA4o15ykU2FBnd3,Anna Puu,45,76159,3,pop | pop rock | pop music
+94,7fsO7iJz8gv776THRffk0A,Johanna Kurkela,45,74092,2,pop | folk music
+95,01DQQFGEOzbFugH5FcVAgI,Amberian Dawn,35,73763,5,metal | symphonic metal | speed metal | power metal | neo-classical metal
+96,6TKvvwslcx2bKwiX2aBxbd,STIG,41,73758,3,pop | pop rap | hip-hop
+97,3n2bgWmlyHgwnd9aPmnTM4,Archgoat,33,73145,3,black metal | death metal | war metal
+98,2JSX0lIYekUp6F301cTHkq,Sexmane,59,72095,6,hip hop | hip-hop | pop rap | trap music | pop music | contemporary r&b
+99,4W6vvLzFQKixmJXSJK3wLp,Juice Leskinen,43,71838,2,rock | singer-songwriter
+100,5rn3BUzOWjGGWkCSHQsADZ,DJVI,43,71078,3,techno | dubstep | electronic dance music
+101,5H34mYQz0gLcqPWIOTyDaJ,Erin,44,70738,2,folk pop | traditional folk music
+102,3XFQRe2FsSOjrODygK4caW,Oranssi Pazuzu,34,70063,4,black metal | experimental | cosmic black metal | psychedelic black metal
+103,5kOwMqoAYEX24YgxEZP6K7,ABREU,48,69934,3,dance-pop | electropop | pop music
+104,2uNcfNhlVJUyEX0t0NG1m1,Eric Bibb,41,69069,2,blues | folk
+105,2A56suoU3YFYLIp7wHde6c,Behexen,31,68398,1,black metal
+106,0xbbe6a1x6g5eGBQfzjWSe,Cledos,53,68289,2,hip hop | trap
+107,3EHztVB0kFpqp0N8MlmD1X,Beherit,29,68218,2,black metal | dark ambient
+108,5vwAdeGaZIaAbxGhQ7BgyO,Trilogia,42,66653,0,
+109,6zl5IXVgj1nG1fqjUh68xe,Sargeist,29,66236,1,black metal
+110,0Nkyv1Zj8Xh7Lux3KzIQCl,Reckless Love,40,65941,2,glam metal | hard rock
+111,6IKJyoGeFRCRDb90U6AEzp,Turisti,64,65282,1,hip hop
+112,2mKiBiT7SkTNNgWqaZynfw,Northern Kings,30,65047,4,metal | heavy metal | power metal | symphonic metal
+113,6L77qXFnXb7Tac7xzPa0Y7,Before The Dawn,34,64608,3,melodic death metal | gothic metal | death metal
+114,3rdFnKhyWhTivuBFSH4YT3,Eternal Tears Of Sorrow,32,64124,3,melodic death metal | death metal | symphonic metal
+115,2eMb96S1ZJ1YQ7FhWAzWJL,Pearly Drops,47,63734,3,alternative pop | experimental | hyperpop
+116,11EAP8MX0cfrW9lzkK424H,Wolfheart,33,63607,1,melodic death metal
+117,5GETpZjqNPFTHpVOousGeo,Antti Martikainen,44,62423,2,symphonic metal | metal
+118,3m0tK2ilcQE0NkGlbxJ56q,Yö,48,62129,3,pop rock | rock | finnish rock
+119,4msm1QtpV7zMReePhbEQ6H,Wheel,40,59919,2,progressive metal | progressive rock
+120,1c30Y9mJTjoLZhkKxDQMaR,Ville Valo,38,59868,4,gothic rock | rock | alternative rock | rock music
+121,211cqZyaBD7Wk7fAcLjsDB,Samu Haber,44,59795,2,rock | rock music
+122,088hJWSolrJNzoNBo2cyOd,Happoradio,44,58529,4,pop rock | rock | rock music | finnish rock
+123,6MjCrl9trhi7rIUzI1FIcR,Shamrain,40,58155,1,gothic rock
+124,5UaXeIdkgIbWPwnClfQIU5,Hector,41,56451,2,folk rock | finnish rock
+125,56fNXc6wRoO6rkxs0mNtL4,Kube,48,56446,2,hip hop | trap
+126,69Sr8wyHst8byPxRXENs3D,Horna,26,56257,1,black metal
+127,1Z6uN0tVLoKb8RIqHQzdSu,Samuli Edelmann,44,56190,1,pop
+128,5BTRN678gL6XT4kv3TBopQ,Costi,56,56090,1,hip hop
+129,2E5rkwWAKphgpurncaoAyn,Nikke Ankara,41,55914,2,hip hop | pop rap
+130,7lQ9Wd0iz1gX0zdA1B2bHB,Ghost Brigade,32,53450,6,post-metal | progressive metal | atmospheric sludge metal | doom metal | melodic death metal | sludge metal
+131,3OrwN1mr1zEbdm0OqnPphh,VIIVI,53,53277,0,
+132,63RF3q8ejWJup6nAPb3KLw,BESS,56,50820,1,pop
+133,7sffd21zAdar6cigY9A1b7,Brädi,36,50538,1,hip hop
+134,5LbUBFEG2qciScT9kwFqmV,Olavi Uusivirta,47,50494,5,pop rock | alternative rock | indie pop | pop | singer-songwriter
+135,1Q0Vv9aJFSOCFFHsH3seWX,Uniikki,38,50139,1,hip hop
+136,7KHWXv1XVqqXuIZ8Ui5TDJ,Laura Närhi,35,49611,0,
+137,1iVTfRuCrTJJ7QudNpQatF,Gasellit,46,49062,3,hip hop | pop rap | hip-hop
+138,1hIZRiy8VLKDzZSk1SyjvP,Korelon,53,48813,0,
+139,4Qk8DhjJRW0Dwd039aVOfr,pehmoaino,54,48794,3,ambient pop | indie pop | synth-pop
+140,0r9Q7acXxkDPoqfRfAb9Aw,Kotiteollisuus,42,48739,3,heavy metal | rock | heavy metal music
+141,4yWabEiTzKShbBiy14Xx7f,The Dark Element,35,48726,2,power metal | symphonic metal
+142,4Li9XzqHb3KHgM423sA3nX,Xtrullor,34,48380,2,dubstep | orchestral
+143,5VqqouYMb1I1IZHzEGqkMh,Vesterinen Yhtyeineen,46,48352,1,indie pop
+144,20o7mwLphfnviZKGPw1gi3,Jaakko Eino Kalevi,37,48188,1,electronic
+145,01qfekYoPTQtu4vq8veHE6,Kari Tapio,42,47920,3,schlager | country | schlager music
+146,2FBDDo06NZR5B7qOzmMxq9,Charon,38,47602,2,gothic metal | death metal
+147,5Jh4UFOCWwleD3kcd88xyh,Fabe,40,47557,5,hip hop | boom bap | conscious hip hop | old school hip hop | political hip hop
+148,7DIW7zcnjQFBTMxhK6V2VQ,Bobby Oroza,40,47416,0,
+149,1mBXJUab9jbcHhYxMuWbxO,Poisonblack,33,46952,5,gothic metal | alternative metal | hard rock | heavy metal | heavy metal music
+150,1C3guep1CayLvcFFadeQBt,Vesa-Matti Loiri,39,46558,2,pop music | folk music
+151,3Yk2lTHJVFzRCwNdUCqCQ8,MBB,33,46508,0,
+152,5cvT1YrzMiVuHMg22UKIk5,Reino Nordin,39,46373,0,
+153,6odEUy7osvwibc1yNvxt5u,To/Die/For,32,46215,2,gothic metal | gothic rock
+154,05qPtpcSltJZLI9sj0qm3B,Spekti,45,46019,1,pop rap
+155,2tHIsowfInSrlyGfsOKwvE,Irwin Goodman,42,45947,7,folk | rock | rock music | finnish rock | pop music | folk music | schlager music
+156,4LhCodjo3UFI0Bu0ZYuOP5,Maija Vilkkumaa,43,45779,2,rock | pop music
+157,7pRRxojl7QoW1M7s4Zhxo4,Blacflaco,47,45622,0,
+158,2jW1i8fKDiIs2FYRDtSkB1,Dingo,48,45115,3,pop rock | rock | rock music
+159,7uGeDBa1LJ7T1X4fpl8mwk,Bad Computer,45,44589,1,electronic
+160,41nB823nb3wxEI25UeGHqG,Stam1na,42,44402,4,heavy metal | progressive metal | technical thrash metal | thrash metal
+161,291Vz2qC5SVLJSKA5mrYij,Nightstop,46,44393,2,darksynth | synthwave
+162,03WFRA66hsZpJ5rqylE0vQ,J. Karjalainen,47,43581,0,
+163,4blbIMKwfzTxHGvN0Est1t,KAJ,66,43438,13,comedy | musical | rock music | hip-hop | j-pop | opera | latin music | rockabilly | k-pop | pop music | disco | rapping | schlager music
+164,155cULXraV93ztC81ncvBz,Totalselfhatred,27,42863,1,depressive black metal
+165,025JPk5p3gZe5mDNhlCL8V,Belzebubs,25,42640,2,black metal | melodic black metal
+166,5Ul6r5lUSOraWUidNnsILZ,Michael Monroe,31,42373,9,glam punk | glam rock | glam metal | punk rock | rock | hard rock | heavy metal | pop | rock music
+167,4CvGI7cUCGi7gcG0X0nrwc,TUULI,48,42369,0,
+168,09EwLsoJmivFrBl0yisGDE,Cain's Offering,34,42338,1,power metal
+169,0c09mxGbMHuFLpPJMY6JdA,Arion,45,42015,3,power metal | symphonic metal | heavy metal music
+170,1vDg9KYrfgHzDJQGP2VQfe,Laura Voutilainen,47,42004,2,pop | pop music
+171,3nKO9WbvsGZEwcCSQgwtxZ,HUGO,51,41845,0,
+172,7ISARfXENNWqIhKcO6kyrG,Anssi Kela,44,41826,5,pop | pop rock | rock | singer-songwriter | finnish rock
+173,2LBteY4vnSD2zKwAgzOijB,Mokoma,42,41705,4,thrash metal | death metal | alternative metal | metal
+174,1tbhwOH5UBAJoqTx9Oak00,Marko Hietala,42,41363,3,symphonic metal | metal | heavy metal music
+175,77ZNPUSoDjoqlD44N0yETT,Neljä Ruusua,41,41218,2,classic rock | world music
+176,7c1LwhVSjP68zgMA7iqsC6,Samuli Putro,45,40535,2,indie pop | singer-songwriter
+177,6TvwiAPxsB2Zj2o8bNlogk,Dark Sarah,32,40422,2,gothic metal | symphonic metal
+178,5LDGgIxaWuRV4KlY6oob6b,Bloodred Hourglass,43,40331,3,melodic death metal | thrash metal | metal
+179,5CNgBVZXUEEGqyzgjUAgDj,Paleface,39,40320,2,hip hop | political hip hop
+180,5z9Z1vlOXGvDLBgKfzdswn,Poju,44,39974,1,pop
+181,37gab2kHkQ8LnCRXYRPHxe,Less Gravity,52,39907,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+182,13l03qv7mpBV432l5t8fpq,Zen Cafe,42,39819,3,art pop | rock | rock music
+183,4aglyvdJ7ApTfDC6aQ2LFf,Rotten Sound,26,39782,2,grindcore | deathgrind
+184,1RJAalQs0oU7mC5krUYvrO,Kirka,38,39737,3,pop | rock | schlager
+185,2UrciVPpHPc69m0FbRH08W,Irina,40,39607,4,pop | alternative pop | pop rock | teen pop
+186,41pdyfGuyQnEudG0jseanl,Rauli Badding Somerjoki,40,39571,1,rock
+187,7q12xW42JkVKEMFNQACZ3l,Viikate,39,39481,5,heavy metal | metal | rock | heavy metal music | rautalanka
+188,2qRxFU6TyYb3HCMIIq8npH,Satellite Stories,29,38952,0,
+189,5aF5rqONOxygQlthvJ5Wjr,KERZA,52,38792,1,drill
+190,2E93OTghhH2JKYUWt48gFK,AHTI,56,38531,1,hip hop
+191,6JVB6uiYxpF2K1PGsPRpWR,Erika Vikman,56,38505,0,
+192,2O6Va98fudK0E8rtu7Nm2Z,Kasmir,33,38251,3,pop soul | soul | pop music
+193,1ZP10xzJoQljzTHiaU2Gri,Santa Cruz,32,38131,3,glam metal | groove metal | hard rock
+194,0cBiR10Zh0R2zJJmcxhNFS,Whispered,27,37936,3,melodic death metal | death metal | folk metal
+195,6lFrRAoT64zvrLiL1edMhk,Averagekidluke,61,37851,0,
+196,3qy9C549vuJzgevoM0ZiRA,Redrama,32,37817,3,hip hop | pop rap | hip-hop
+197,0Vgpiq1dakiypT4bnwvYhb,Yölintu,45,37392,2,schlager | schlager music
+198,2sxei3CdEndzYe8zESN4Sq,Reverend Bizarre,24,37357,3,doom metal | heavy metal | traditional doom metal
+199,4QGKWF55nqfGYToZkoZPRF,One Morning Left,39,37012,5,electronic | electronica | post-hardcore | screamo | metalcore
+200,04wwRPFGcvENSA7EIQBJwC,Hevisaurus,41,36998,2,traditional heavy metal | children's music
+201,1vZsTsBd4VNRtk9gKOeZRu,Lord Est,39,36946,0,
+202,773p3GT2SYlZUbqTo1nXKI,Scandinavian Music Group,39,36840,3,alternative pop | pop | pop music
+203,7JHNSkrbx2b0w8psFeVE4I,Maustetytöt,40,36764,5,indie pop | pop rock | synth-pop | pop music | schlager music
+204,7Dw0RaAayqoGd0z2oHT4R6,Shape Of Despair,24,36638,2,funeral doom metal | doom metal
+205,02m8uwllqzlUrarvxcWO9c,Hurriganes,38,36259,6,rock | rock and roll | roots rock | rock music | blues rock | rhythm and blues
+206,75lPfGiZ6x0pFKz5oYfBXx,Auri,36,36174,3,folk | progressive folk | psychedelic folk
+207,7pDnkvo4I1Esv7dZ4WFKv7,Dreamtale,30,36163,2,power metal | symphonic metal
+208,5FgAhHocNrSCn7Ox87uyef,Benjamin,49,35970,2,pop music | teen pop
+209,4ohX8O3IjjDnsc4y2OBe1t,Tehosekoitin,39,35701,0,
+210,0FgPkjSOY3FoLQRXeNbkhL,Aste,42,35454,1,hip-hop
+211,3Lc2yroP05lRK5z9NtQTkc,Etta,52,34862,2,hip hop | hip-hop
+212,61VlyZc5xhwKzFCoTnCw3d,Demilich,21,34580,2,technical death metal | death metal
+213,7em66sKQ8BMUzCFr8zbSVP,Paula Koivuniemi,38,34350,1,pop
+214,5ffRhIFF1wJD3JJLDXt4hY,Jannika B,41,34187,2,pop | pop music
+215,7Ip1eXTDPgmMib2tTiJCyG,CMX,39,33315,4,progressive rock | hardcore punk | alternative rock | rock
+216,3PgNlHzp2aZ46SHJVQzdSU,Entwine,31,33085,1,gothic metal
+217,75Htm8Ro1hTU0sPemNONp1,Pate Mustajärvi,43,33013,4,pop rock | rock | rock music | finnish rock
+218,31kbXjb3FtYFfDGmK4INmJ,Torsofuck,25,32886,5,brutal death metal | death metal | goregrind | grindcore | slam death metal
+219,60Y18YWbhlUOQZZHYih2ts,Olli Halonen,43,32651,0,
+220,52k2KcEXIZTnYD2EpOoJiZ,Pikku G,42,32619,1,hip hop
+221,1xm7iJLJRw7lcRM4MeoebZ,Kolmas Nainen,39,32445,2,pop rock | rock
+222,4cmLVUbkth6BauCptSGKsV,Lauri Haav,53,32167,0,
+223,2QgzO1Z5XYu9zj3nOYsXUa,KAUAN,28,32167,5,post-rock | doom metal | post-metal | dark folk | folk metal
+224,0AK0qOs8ykb6CsaYks1xwK,Arttu Lindeman,31,32088,4,dance | pop | eurodance | rapping
+225,18KcOgLds5SUgIpQIveiJN,Keko Salata,42,31985,0,
+226,0KzoK9bz1M6R9cDBLAOF4q,Vesta,46,31961,2,art pop | singer-songwriter
+227,3I4GcOB25cSJHa9d7Bsgji,costee,52,31951,0,
+228,4D8m6VLd1ySVC6A2tzFvrE,Nelli Matula,51,31901,1,pop
+229,2ccokPZoXdXaj4yiZqMxIJ,Havukruunu,38,31725,4,black metal | pagan black metal | viking metal | pagan metal
+230,0kqafIf21Hks2EI9sSWywt,Azaghal,18,31530,1,black metal
+231,3hkOwPeGLYPraanLOYiYWV,Anna Eriksson,38,31321,2,ballad | pop music
+232,2xiriLbuY0O9BA4dJEG70s,Kingston Wall,31,31119,3,psychedelic rock | progressive rock | rock
+233,4JdNUmnUaGFg9kX947oHg2,VJ,51,31001,1,hip hop
+234,0PyeoSEt7RQPbjuzy3JK9O,Ege Zulu,53,30913,1,hip hop
+235,48wDYb8J9emrtnfRJvYEdZ,Lakko,26,30654,0,
+236,2CtOr8xZuOBC9LQlhMdUkG,MKDMSK,41,30339,2,horrorcore | hardcore hip-hop
+237,2gAcO16AKQdceAd36Oxe18,Ressu Redford,39,30175,0,
+238,7wpzJLl0ElNQwRRsALqUSd,Ilta,45,29986,2,pop | pop music
+239,4pR2IcLEPu4KFVAmanNG1f,Bee,48,29808,4,pop | pop soul | singer-songwriter | soul
+240,3YDtlBGmfvE2Xw0avhHeK5,Brymir,32,29612,3,folk metal | symphonic metal | melodic death metal
+241,5Ptz1xkszwS7JBksmx8gMt,Pasi ja Anssi,47,29605,0,
+242,1UdLtKAD4FbM7r2XCfAWAs,william,56,29374,0,
+243,7vdH23uIvKDe36XYLQZTeH,Shade Empire,27,29355,4,melodic black metal | melodic death metal | industrial metal | symphonic black metal
+244,0Nlzia3Zqp5ykzfWesDqQ2,Jess and the Ancient Ones,23,29149,3,rock | occult rock | psychedelic rock
+245,1wCF2kb75T3TaGZdQSLkdb,SATANIC WARMASTER,29,29122,1,black metal
+246,2IfvzNKtnV8PTAh7H6ZVfv,Katri Helena,39,28983,3,pop | pop music | schlager music
+247,3CsfzUptehCikRLWMHr1dB,Huge L,42,28891,0,
+248,7CPIskNnQ0GYgQa3NkcLMf,Jami Faltin,50,28658,0,
+249,60WI98KvQgbplg7Soa95e4,Tarot,26,28060,2,heavy metal | heavy metal music
+250,0MCx3EcBHDcEb2nFUCMxSu,Ruoska,36,27897,1,industrial metal
+251,4aTl7SzTjcnLBnsLaVfVIO,Matti ja Teppo,40,27657,2,traditional folk music | schlager music
+252,0cHbiam8L7O5hnf3Tzb88B,Negative,31,27657,8,alternative metal | glam rock | gothic metal | gothic rock | hard rock | heavy metal | pop | rock
+253,0hidKEfknd2aNabseugaN2,SHRTY,51,27332,0,
+254,10mjw8SFRZjS0d8tecdEW8,Hooded Menace,19,27212,5,death metal | doom metal | death-doom metal | metal | death-doom
+255,0FP1GVYq6WKexCiBkPftha,Brother Firetribe,38,27163,1,hard rock
+256,2OsS8RgsvMnTgDsbWVzzPn,Saara Aalto,27,27131,1,pop music
+257,0027wHZDQXpRll4ckwDGad,Disco Ensemble,31,27119,4,alternative rock | dance-punk | electronic rock | post-hardcore
+258,1s25YudYTrIRBOSsj917K7,One Desire,35,26961,2,hard rock | rock music
+259,5UViluSWA46D6qQcUFmWzT,Catamenia,29,26658,4,melodic black metal | gothic metal | melodic death metal | black metal
+260,6h03SuifBwUlydEkwrXVXF,Ismo Alanko,31,26595,1,rock
+261,5FLzywPMVGQ62kSD3X0M8q,Thunderstone,32,26579,2,power metal | metal
+262,1RJkmcXtvDdyhfn2PbrZzQ,Egotrippi,39,26554,2,pop rock | pop music
+263,3rLgIB7dHh2MGYpiOMajJI,Hexvessel,27,26437,4,black metal | folk rock | psychedelic folk | psychedelic rock
+264,02J7bo06ZZ1XmSGochlWak,EBEN,42,26420,1,edm
+265,5E3H2KyR31E2Dj3K6vIUe9,Vladislav Delay,25,26345,9,ambient | ambient dub | dub techno | glitch | downtempo | electroacoustic | power noise | electronica | jazz
+266,1Pk1wOWlZbizyfAptxFHxg,Diandra,35,26256,1,pop music
+267,4iIv1KxAdDsqfwq5XjcgQm,Windows95Man,38,26206,1,eurodance
+268,1C2v2ziraXuJkZGWej1FM1,Neljänsuora,33,25948,0,
+269,6v36LGGRNEleSpAd2zAeQL,Mks,40,25894,0,
+270,7ldEIhfppQqruChWjVKgeE,Dark The Suns,27,25808,4,gothic metal | melodic death metal | dark metal | death-doom
+271,69grVcN5UQeX34dKNyV1ut,Mariska,44,25702,2,pop | hip-hop
+272,4O7Wm9AH9fREqDYZHVXN76,Lauri Tähkä & Elonkerjuu,35,25251,2,folk rock | pop rock
+273,1QZB4c84BdcLM9MGD4EjBj,Likanen Etelä,38,24889,1,hip hop
+274,6nA097TpH4DgdzRYFXAXry,Cyan Kicks,39,24853,1,pop rock
+275,6NwYl6JuXxC9H8T0hkNg6Q,Herra Ylppö,31,24831,0,
+276,3rOOythoKLiiyXJYh3XIMu,Paperi T,42,24784,2,experimental hip hop | hip hop
+277,51a9tNe7LES2DTlofRA5ur,Torture Killer,25,24739,1,death metal
+278,7BLe6O1Q3UbUsAUh5x6wuv,Arppa,45,24613,0,
+279,4XNih4GTeMVeQmiXq3CqS6,Kebu,29,24533,3,electronic | synthwave | electro
+280,4rpsPzapLwm5LJPZmmWhFI,Tuomas Holopainen,32,24282,2,metal | symphonic metal
+281,0J6FzqgnUITrdlvJW8R7w0,Jesse Kaikuranta,33,24234,0,
+282,4vWgFBf8pMnDHVq2CTWvvL,Noumena,24,24187,1,melodic death metal
+283,5webehDlzqsSapoO8wmwNA,Chyde,54,24075,0,
+284,5QNCVy9VHxK37XuA3uaV2L,Hassisen Kone,33,23988,3,new wave | punk rock | rock
+285,3HKoyHD86fikvLBdecyl5j,Eläkeläiset,35,23987,2,humppa | schottische
+286,5zmBbgxO5dvb4sbsX6dL19,Vilma Alina,38,23956,1,electropop
+287,3OElmmR1D18e4dPTISAF5r,Roope Salminen & Koirat,41,23750,2,hip-hop | pop music
+288,1pbX4qbCZOyiRA0ih5jGfX,Ida Paul & Kalle Lindroth,43,23726,0,
+289,7Gbgr3pNct3IvdhQLO8wPU,Grave Pleasures,24,23717,3,post-punk | deathrock | gothic rock
+290,0lBdxuK0H39asKRIUxLzhm,Helly Luv,31,23689,4,dance | pop | r&b | contemporary r&b
+291,6jx8pM3d8dxQJbN63T1Ehu,Stepa,42,23452,0,
+292,69H6uUTI29XBzQXV1d3A7D,Jimi Tenor,36,23431,4,electronic | ambient techno | electronica | electronic music
+293,2510ceejHZpIpxbGpiovch,Mäkki,42,23281,0,
+294,0rWmH68lIyVOGYhhvayFzu,...And Oceans,29,23141,3,industrial metal | symphonic black metal | black metal
+295,6zisJbwMg53zsB4tgVf96L,501,22,23069,2,dubstep | electronic
+296,6sJ8TvVdY3NLFxtG4TESzC,Timo Rautiainen & Trio Niskalaukaus,32,22759,5,hard rock | heavy metal | metal | rock | heavy metal music
+297,6vDPwpGZIflBoW6Gy3FWFw,Battlelore,25,22692,7,symphonic metal | gothic metal | melodic death metal | metal | power metal | death metal | folk metal
+298,2wqpXHT8V0bE05VCjy8k3H,Leningrad Cowboys,29,22592,4,rock | comedy rock | folk rock | hard rock
+299,7qk18OMPkaekOJt2QUva9G,Pan Sonic,22,22503,3,electronic | minimal techno | glitch
+300,6jisxxsMSH9OExkRD3YkwG,Hussain Ali,52,22428,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+301,0oOzqM7AYuqx34YGcfaSao,DJ Oku Luukkainen,46,22377,3,dance | eurodance | trance
+302,4OgBPkr6oQbKSLx16RTbqZ,Ville Valo & Agents,25,22320,3,rock music | rautalanka | schlager music
+303,1nUMGeWGdshl9DQi022EJJ,Miljoonasade,37,22257,1,finnish rock
+304,3NI6ZOWTladyQrPqx5I02g,Nylon Beat,39,22207,2,europop | pop
+305,6CFUvBnAcbb5MvaDE8bwou,Uniklubi,37,22115,2,alternative rock | pop rock
+306,6UkYfNV9Y4kp00UT4D2djV,Timo Tolkki’s Avalon,26,22106,1,symphonic metal
+307,52krZkLn1qitIAHIeoji07,Diablo,32,22105,3,groove metal | melodic death metal | thrash metal
+308,727fejvRrrdMtMANSE0IfL,MyGrain,22,22057,1,melodic death metal
+309,6RbFulf0Q38msfpcgh8e0m,Ember Falls,32,21963,1,alternative metal
+310,6uD7fMzRa46LcvRCACEd2G,SAARA,23,21733,0,
+311,2E5oIWJKpGAckSxFSRpcE6,Topi Sorsakoski,38,21725,5,pop | rautalanka | finnish tango | schlager | tango
+312,7LL8ICMlnfeCxnXmKuGYwQ,Skandaali,42,21717,0,
+313,0hD2uZfgcwrRRMcPYQ45pf,Eevil Stöö,40,21655,2,cloud rap | trap
+314,5QA702pGd9qa2oWvp21ofG,Von Hertzen Brothers,29,21495,2,crossover prog | progressive rock
+315,28pvPjZ2n9xUBEHnMgupmh,Warmen,29,21409,3,melodic death metal | power metal | neo-classical metal
+316,3pcfIpTAeW7gE231DLRiiY,Topi Sorsakoski & Agents,36,21336,3,rock music | rautalanka | schlager music
+317,2inhO0GfiR0DhSGhPCwZZg,Tuure Kilpeläinen,30,21126,0,
+318,3FVIkWmqjcUbtIgS86bnab,Cemetery Skyline,38,21092,2,gothic metal | gothic rock
+319,4d5lT8L9TN7RfbYCs1sa8n,Mikko Harju,40,21077,0,
+320,7anjHetVbdSelRpDsZzWY7,Dawn Of Solace,31,21053,1,melodic death metal
+321,4iZxNhgzlVL6OP4x5g6IXm,Scandinavianz,33,20849,0,
+322,0aXrPFaq0OZY0Iv87lEWR7,Orkidea,33,20845,2,electronic | trance
+323,0KYGvSXrGDHlExTpandhct,Jippu,36,20514,3,alternative pop | pop | pop music
+324,3sowy5NnDPFuP6zrQOp4nF,Two Witches,20,20474,1,gothic rock
+325,6ckq60ZYOQgb3qpcBIWt1E,Horizon Ignited,41,20293,2,melodic death metal | metalcore
+326,13YYwTzXnUDHNi1UqWneHW,Warmoon Lord,24,20037,1,black metal
+327,4llgklsgAkSyZodT296smc,Ari Pulkkinen,39,19947,0,
+328,1pK4DWtAsZ6KSlIPwijXvG,Bodom After Midnight,22,19790,3,melodic death metal | death metal | metal
+329,4IRw3ME1D0lYOyFyXAjDv7,Lenno,42,19771,0,
+330,3q9eHzvlqNeRK43CWfHHJQ,Husky Rescue,26,19765,3,dream pop | indie pop | electronic music
+331,2ECoOJ3zAmnbZoCwTaf9A2,Kake Randelin,44,19760,0,
+332,03p1MQHjSpOnF92Q7OCy9d,Krypts,17,19661,2,death metal | death-doom metal
+333,1iRlPYW9AnnyLTPfy53Mj9,Ares,60,19643,0,
+334,7zX44fpv6srJt3HfBv0GCn,Pete Parkkonen,39,19628,2,rock music | pop music
+335,4rh9OYS6oUILiTsDgzIboL,Sinergy,30,19581,1,power metal
+336,3xDWzhtOet1qJ08MLimhSd,Michael Cassette,40,19434,2,synthwave | progressive house
+337,4KmUqzBGTHWlO46RpvMBUq,Fear Of Domination,31,19293,1,industrial metal
+338,4qojHFVaMgvpZZ1LW0L9To,Tuure Boelius,30,19153,2,dance | pop
+339,3fOcmIHywkQT14cxHPRgFA,Movetron,44,19129,2,eurodance | europop
+340,4NA81k2ZKIij7gs7oYksEx,Jope Ruonansuu,37,19054,0,
+341,6s5biOReFi1Oe9GQOG0nsL,For My Pain...,30,19054,1,gothic metal
+342,0rHtbK2pK4r67coo9EsT7D,Asa,38,18918,4,conscious hip hop | folk | hip hop | rapping
+343,1kaiQHeL8Na4dtRGOPA77a,Moonlight Sorcery,25,18717,4,black metal | melodic black metal | symphonic black metal | metal
+344,4wKjWfqZbq8A1iExbdFDXa,Juju,36,18691,0,
+345,4o8YZJFsViA32OE9WnG8Gt,Barren Earth,15,18492,4,death metal | melodic death metal | progressive metal | technical death metal
+346,6xr6YWVsGo5k0sqwjgRPhS,Fabe,44,18398,0,
+347,7rBp0ChNSds53ArYsOJNSj,Bile,25,18383,2,industrial metal | metal
+348,2zYmFMkDco03qam6Nx4uir,Frozen Silence,48,18275,1,instrumental
+349,7EuXVmTcFfpvmFbi1CTctP,Kuningasidea,33,18242,1,pop music
+350,7zBD3u7aYHxNPlLWc5CAdh,Tuomari Nurmio,32,18240,3,experimental rock | rock | rock music
+351,1SGvAkR4nsQoXdhHHFFuM4,Barathrum,20,18146,2,black metal | doom metal
+352,2EuQqDENk0vVonzvKya24Q,Heikki Kuula,42,18137,2,hip hop | hip-hop
+353,1gu9pTR4fuo9fSvMNWpHzW,Club For Five,30,18095,1,a cappella
+354,5QpDy6FRCWNpW90gL89wpi,Mamba,36,17989,0,
+355,4uXWoMQ5N4kmQdBW3nFW4i,Mouhous,50,17952,2,hip hop | hip-hop
+356,3FtJYLoCcKzBeLOmRkuR2r,Eino ja Aapeli,27,17926,3,pop | teen pop | pop music
+357,6XJqHE5BkDjsB6KAPmDosK,Celesty,21,17805,2,power metal | symphonic metal
+358,1Uq2a1JUnYXWUzrUGKyZwN,Hanging Garden,28,17730,5,doom metal | death-doom metal | gothic metal | metal | death-doom
+359,6yVCJmap0wrEq1d7TNAGJc,Cause & Effect,26,17689,1,hardcore punk
+360,1Nc6H2qbH5SljekjNBTX7m,Indica,33,17579,2,pop rock | symphonic metal
+361,61ZSrIBRin3VT35hbvS5UE,Tuomas Kauhanen,33,17545,0,
+362,7hsyLArBqyxYqQF2ODoT3c,Turbo Knight,34,17544,17,synthwave | breakbeat | breaks | chillwave | dance | disco | drum and bass | edm | electronic | electronica | house | pop | progressive house | psytrance | techno | trance | vaporwave
+363,2jBUgp0vh5pEIqeTLpWCgV,emma & matilda,53,17502,2,folk pop | pop
+364,4sn9fZDCAH3l0Pb0lGW1wt,Värttinä,30,17472,5,folk | folk pop | worldbeat | contemporary folk music | folk music
+365,6FJu9BhZBw8ZWFtFR3c9uX,YOUNGHEARTED,38,17434,1,pop
+366,5OdOZHljmANwGvN71E6KJm,A. Blomqvist,53,17419,0,
+367,3rYsb4Uy6nZNIl6Tg6TpAq,Jukio Kallio,38,17384,1,edm
+368,5ct2tHA32AT2MHnHdlURtj,Anne Mattila,33,17319,0,
+369,3eD1hrRRxWBwPsG92vTnht,Mika Vainio,21,17222,2,drone | glitch
+370,2v2h7Rs6h910kvmn8Y63IE,Convulse,18,17172,1,death metal
+371,3YobRyh2fVdR7XZm9xca9c,HurHur,23,17119,0,
+372,325i7BW7vMnVBl9YWdT6zN,Kaunis Kuolematon,30,17098,3,death-doom metal | melodic death metal | doom metal
+373,4F4mbCPv89JYvnS2FuIAEX,Circle of Contempt,20,17096,3,metalcore | deathcore | progressive
+374,7jVZdCfDRBucTwItD3nlEL,Don Huonot,29,17040,2,art rock | pop rock
+375,5I17kq37gUaHG6YeREMV0s,Reijo Taipale,32,16949,1,finnish tango
+376,2KVSnLE8OkCi50mbRsBtWU,Cvlt Ov the Svn,31,16910,2,gothic metal | industrial metal
+377,17v3lYLbmp9OhL8Sx3f1bq,Markus,37,16812,3,neue deutsche welle | new wave | schlager
+378,33BnCqtsMZSw7LlPBwzmmH,Atlas,26,16761,0,
+379,2LOxt6BxUzbi0NKK93z1yi,Sarastus,24,16757,2,black metal | melodic black metal
+380,3ZkW1YNkzBaPBvvzmxm6NN,Janne Tulkki,36,16635,0,
+381,3Ua7hkwc1gdzoUBx0fdt8o,Julma Henri,35,16626,1,hip hop
+382,5ztihvnD5Rio6dt2brPQEl,Hallatar,20,16616,4,doom metal | death-doom metal | metal | death metal
+383,2mZuhQebSc9U63QjaADtzF,Skepticism,16,16609,3,funeral doom metal | doom metal | metal
+384,7avn3rbFjFMyHqYYkdZBC9,Steen1,36,16465,0,
+385,4grOKb7qP9dH5FOhUXn3s3,JANNA,39,16344,4,pop | r&b | soul | pop music
+386,15GjKMmUls0IUK5Gz3KEF8,Fröbelin Palikat,45,16303,0,
+387,6cvfJNOW4ZAMiSVLEbeP8P,Kalmankantaja,18,16302,3,atmospheric black metal | depressive black metal | black metal
+388,3QhMkujlcwd5TqLp4p3KUR,Timo Pieni Huijaus,35,16265,0,
+389,7aaGp8b4O2FQUwHY23MV0T,ANI,50,16243,0,
+390,53kRF2DbU7dNLQYklttuPA,Sielun Veljet,28,16159,3,new wave | post-punk | rock
+391,7ecVEj3pJl9t5dYSnU0V5x,Tapio Rautavaara,32,16056,0,
+392,4FHSjUpacxrQeyXkOyX6hz,MELO,52,16008,1,trap music
+393,7FO3VDwx0lXarle5KWuNGA,Maj Karma,32,15942,4,alternative metal | alternative rock | rock | heavy metal music
+394,0kWknKjD7r2hNh8KntEx59,TIPPA,42,15903,0,
+395,7m7tqSW9C7alkliDAZYvF0,Raappana,39,15848,1,reggae
+396,3JUs0dHEgR0V993Fm5yWJI,Lovex,26,15747,2,glam metal | glam rock
+397,35ooFrlJDRGXeuI2fL70d3,Kaija Saariaho,24,15711,7,contemporary classical | classical | modern classical | spectral music | opera | contemporary classical music | electronic music
+398,22zsDWxM8e5bDZqD9J4Vw1,Vargrav,23,15484,2,symphonic black metal | black metal
+399,4HSQ4ALTUXgWlSrhfc4LNA,Muffler,32,15426,3,drum and bass | dubstep | electronic
+400,1F5luCKmbkRLdxkqPcZJOc,Juice Leskinen Slam,30,15394,2,pop rock | rock
+401,5BkXsfNLBm4G7L82WEBCfv,Yona,35,15380,1,folk pop
+402,5dP0K6UFJq6UOewk4qIKmL,Iiro Rantala,40,15368,2,jazz | crossover jazz
+403,3kKa5RWsRwK2f5Xu2RHBB7,Jore & Zpoppa,59,15234,0,
+404,1sQJfOZnTxWUPFb2wjgba5,Karri Koira,41,15217,1,hip hop
+405,6fCylnBqt47fMNEPaANT2B,Slim Mill,21,15208,0,
+406,2AHLeXCzAB77q0680DNtr5,Ruudolf,35,15121,3,christian hip hop | pop rap | rapping
+407,5xBXPAkSreD9xAYlpGfzwU,Beastmilk,18,15058,1,post-punk
+408,6szmr2d0QlRU7EOyXrqGnC,Nopsajalka,35,15019,0,
+409,6uf3ZHaIb3UlJlPvfbwUZ7,Turo's Hevi Gee,31,14927,0,
+410,3bLCTs7b0rXgPLsuRq1Wlh,Frederik,42,14899,3,pop music | disco | schlager music
+411,1fy2OEMI7TX9ayBKxErHK0,jambo,45,14879,0,
+412,58imfUscPVwuhuHt1MpBDA,Robbe,57,14826,0,
+413,3ilNZUdmNZ2nUcuAOIpsQl,Esa-Pekka Salonen,50,14681,4,classical | opera | contemporary classical music | classical music
+414,6G8D4xDyY4yocHtXiXxYmI,The Verkkars,39,14674,0,
+415,1KP3rfrlCPI7fNr7aTJK6e,Olavi Virta,32,14670,1,finnish tango
+416,1ZIrF0ZDNIdoTwt57VjkGI,Jonne Aaron,35,14650,0,
+417,4yJlK8mRoESpFoPq3sOAi5,Tupe.,47,14610,0,
+418,7Hi2YhLjJOk6XBTqW2dei0,Peer Günt,31,14598,1,hard rock
+419,3Z5GO6d7DMSBeSlNBophOR,Litku Klemetti,32,14595,2,psychedelic pop | synth-pop
+420,002oyMRzxTzEsBRLzACi8d,Stella,38,14532,1,pop music
+421,6YVaWx92qxstwulKJXqN2b,Ina Forsman,34,14464,1,blues
+422,1I98HSdBKIcRpCmd839ZyA,Megaraptor,38,14386,1,metal
+423,4Hqo0LI6ibbjWwRuJtBsrQ,Juha Vainio,34,14283,0,
+424,5iFuIxdmHNEiGJaR49TLL9,Juno,40,14204,1,hip hop
+425,0dHFcGliME1i2PL9ficCPY,Tapani Kansa,42,14014,2,pop | schlager
+426,3yke87s3oocT5my2YLulfe,Freud Marx Engels & Jung,33,13948,2,country | outlaw country
+427,5LqDX9Ip9ScCnen8Zbg5c7,Profeetat,31,13844,1,rapping
+428,2FK0OPnng20MwV4TCnm0Ei,Huora,33,13826,3,punk | punk rock | punk metal
+429,4uJ8CwR5OQcZvr0fTS9ZAd,Holder,37,13741,0,
+430,5XOFNBUv0d2HrBVyTcWCKi,Pihlaja,46,13715,0,
+431,1MQRPuoeTco2jn6bWzhV6H,Pave Maijanen,36,13679,1,pop
+432,5mNowcxxg3M2Iros4GTfXw,Ruusut,36,13612,3,electropop | pop music | electronic music
+433,1lDaPfGRA6miVIOjZbY50n,Lukas Leon,36,13459,1,hip hop
+434,2Kt9Sw1Kxo8aF32Lx1TpTy,Atomirotta,34,13398,0,
+435,55zt05Vx5iZkdxCA9wrYDK,Sairas T,41,13369,1,hip hop
+436,3bli2beEaEa8Uagcmkzde7,Kumea Sound,46,13266,0,
+437,2DQhBpMjHrXCMnFaVaQz8b,Hausmylly,36,13212,2,dance | pop rap
+438,4oIHNBoWWKtw1S49hktmD3,Teleks,35,13172,2,pop music | pop rock
+439,3KUc1iwMflU36B2qtCnt6n,Antti Autio,41,13086,1,folk pop
+440,4X76fYx1a6EmEvCqDudesG,Netrum,45,13030,3,edm | electronic | house
+441,1ioqz4MBbh2wkj5fRhTs6q,Finlanders,32,12990,0,
+442,4Ud558Fulcd3W93W1R00MF,Waldo's People,40,12967,1,eurodance
+443,0m0RB1rz2K4biPY7teHR6R,Tempo Giusto,43,12964,15,trance | edm | breakbeat | breaks | dance | deep house | electronica | house | melodic house | melodic techno | pop | psytrance | techno | electronic | tech trance
+444,1WaMjSlGHjvze1TE6LRpXi,Kikattava Kakkiainen,36,12856,0,
+445,4DpQueNEIhOottP5j70XqR,SINI YASEMIN,33,12810,1,pop music
+446,4plbeQ7a5US1Vq8OG5YDcN,Agents,38,12684,6,instrumental rock | rautalanka | rock | schlager | rock music | schlager music
+447,0GFEJvcMqGLuhOUUZJavP4,Nebi,40,12520,0,
+448,50nVKm0xa3p8KYXXssG2ym,Monma,45,12515,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+449,10phXQ1GPuNowsGsmZJaST,Markku Aro,35,12467,1,pop music
+450,2Hnqmn6bAxVSYf70M2aSkk,Adi L Hasla,35,12459,1,pop rap
+451,0hVN0MWgK3oTTBoqBVSRwt,Sliki,54,12333,0,
+452,6PqtTOqDDdBJQzgCW2TbwU,P.O.S,32,12315,1,trance
+453,6JY4kiB69ZP56y5s9m2XA2,Chorale,38,12305,3,eurodance | dance | trance
+454,0Od2brltKfcyVsFOLmJqGA,Ursus Factory,34,12216,0,
+455,31l5HEi8RuEjCwU46y49Hf,HesaÄijä,40,12166,0,
+456,2WSzphbmFHDqz6K17xLjcI,Örsten,36,12079,0,
+457,0bdhvnpKpN6rlgQnf2VC3h,Virve Rosti,35,11976,0,
+458,0NAdOnNnbIceBrlIVgNSxv,Aikakone,35,11900,4,electronic | eurodance | pop | techno
+459,4dPYdHTBZATnTYABJ39sY7,Misha,43,11765,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+460,6yTTkPtwPo2PEkQF4SScwM,Eini,48,11588,1,pop
+461,6zOyQHK37vQX62CFowxvWc,Sini Sabotage,33,11555,2,pop rap | hip-hop
+462,7FXHLGDZv4fx2vg3LHLoGJ,Chebaleba,33,11420,0,
+463,3o4qS8tQbXzvhqYXxgK0cv,Reflexion,33,11395,3,gothic metal | gothic rock | hard rock
+464,4QLBCc2W2uxqr6ZbBMjMBs,Beyond Awareness,32,11167,1,metalcore
+465,59YzmPPL4s9KUfV4kqWYS1,Memoremains,32,11016,1,pop metal
+466,1M2kfkavc3johSt9gQkpLQ,Arne Alligator & Djungeltrumman,44,10880,0,
+467,1O0ExECljjW2DpLZE8EPrI,Sicario Jr,40,10777,0,
+468,388BgNWjRWFHgJnsmBdJzE,Jokrates,41,10701,0,
+469,40S3a8Beijh7mZ7vTV5TmJ,DJ Kridlokk,31,10634,2,hip hop | hip-hop
+470,6VVSjZwPAHNbkKeMhTI2bb,VilleGalle,40,10528,0,
+471,1wlH8D69h341KyU3s83IJh,Matti Esko,33,10426,0,
+472,1CHnBSP2xS4bRyHRenc5aO,Maajo,33,10390,0,
+473,5Y24oYaTX3VOvtAcG2XlQR,Saimaa,38,10277,1,symphonic prog
+474,4e9ntSageEujJboJQBXtCd,Ollie,39,10116,0,
+475,6WhRNmekAnpW3ae3Nlu1xw,Yksi Totuus,40,10048,0,
+476,3yKaJcys5vfZv2nE2IURyO,Jaakko Kulta,51,10025,1,hip hop
+477,22MRXgWTSxSeQG9NLCMezd,Aliisa Syrjä,46,9987,0,
+478,0ZpIOvLXBgAdqQdG4FSOXc,Vasas flora och fauna,31,9987,1,indie pop
+479,3sMD9js59UX6gYODxbg1VV,Bizi,58,9656,0,
+480,2B97faqsVrAF7KGnS21TlY,Tohtori Getto,44,9626,0,
+481,0eNjd1MGYdXbMLHoMNu1NI,Nicole Willis,32,9625,1,soul
+482,6HT10ZbNJFIRYirBe3PTxs,hayve,42,9594,0,
+483,2GRNS6DnefxBzYSZXDc6ij,Gracias,40,9589,0,
+484,5SOucuuLuSueOSFgrxqWsX,Meiju Suvas,39,9561,1,pop
+485,6swg1JhIcRgZCqAHi3MDp9,Crimson Sun,31,9535,0,
+486,6B7tHfJGL5rnIxNQLN8Hp0,Aurora,35,9524,0,
+487,5YxFBIX6yyncauK1DmRPY7,Antti Ketonen,39,9253,0,
+488,4gwcqP9KI7qqpvKGLKBY6k,Faija,43,9227,0,
+489,3V4Bue9FhZRqff31XZotNi,Solistiyhtye Suomi,33,9196,0,
+490,11OHTUETXL6VR3cnv9KNF1,Mansesteri,35,9148,1,hip-hop
+491,5fd9qkcJWbNiFtlGGaoVIr,J. Karjalainen & Mustat Lasit,37,8985,0,
+492,3O54xlInQunBZcobe2MdvS,Mikko Tarmia,39,8908,1,dark ambient
+493,2Hu0h2qsnarFN33k7U0tta,MC Rambo,38,8907,0,
+494,7lGQNJ5Ypof1wZrM0ysNIU,Celestial Alignment,43,8881,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+495,1dehN8q9oFQkxyRvyCE872,ST,34,8876,1,drill
+496,0sXNaEi0XSZIEkCAOACaMI,Mikko Alatalo,34,8867,1,pop
+497,4rL7vju2zGQGrzqkpzkwOo,koira,44,8812,0,
+498,1zNcOiKaCyEKnoHpc8QNra,Joe L,47,8728,0,
+499,5v1NrlZC6GuQq2Ci8H1A59,Goldielocks,45,8447,2,pop | synth-pop
+500,456G65y2Uw68oOkxgGsol2,PÄÄ KII,35,8414,3,punk rock | punk | rock
+501,7eoFSuG70jwEpxd1LdKNxK,Arja Saijonmaa,34,8211,8,pop | dansband | schlager | tango | chanson | world music | pop music | schlager music
+502,1thzcI6KSWuEdFD35WJTtE,Lyyti,35,8115,3,indie pop | progressive pop | singer-songwriter
+503,0PI47Yot4sf9TVpnINMnPC,Ramses II,33,8090,0,
+504,5qVgYJUrdxe6jJIBqG6djX,DJ Ibusal,33,8076,1,hip hop
+505,6iGHnrxEjBwhHsZ65HVUiE,Klaus Mäkelä,37,8075,2,classical | classical music
+506,25gSGW8P5WC9C3vTSOYS0h,Emray,31,7969,1,lolicore
+507,4Mkkqyn486EFswOyka40ip,Annika Eklund,47,7945,0,
+508,17OeiTwrM3VeMN4c8Gp2h6,Tauski,34,7869,0,
+509,0g5BdWwyb5SWkGnz9p4neX,Something Good,44,7829,0,
+510,62cLJcsS4nppVmLCqIHAFU,Madboiali,32,7782,1,hip hop
+511,6d2cna6ab3mL140jbRNXqV,Dilemma,41,7695,0,
+512,1u4Mhf4gOHmuUl6jfhRrDn,Lyttä,42,7629,0,
+513,5LosISMzDQRNU8Y59rM5ED,Negatiiviset Nuoret,31,7575,0,
+514,2XvAlQuearzAh1HZAacD5N,Edu Kettunen,31,7498,2,rock | singer-songwriter
+515,2HvnW7Cp9P0d3lX5HIKNXW,Pyrythekid,39,7455,0,
+516,5UFJGFpQM3dH3Qk63nrdjg,Pilvi Hämäläinen,32,7368,0,
+517,5lrrAnWHek9LEQgB3MCfub,OLGA,41,7293,1,pop
+518,3zxooYS5gwpE15xpjX0N1A,Janne Hurme,40,7167,0,
+519,0XgaMJ0W8fkyyo9NXDu3sT,Antti Railio,33,7103,0,
+520,1dAW4QdA9RFwMhcMzH0uuw,Ella ja Aleksi,31,7091,0,
+521,16X4XStfwmDUkI98lVGj4Z,Are,38,7035,0,
+522,2dwdtOjnNg7wIZoUpPjY5m,Awake Again,32,6926,1,alternative metal
+523,1XyP3n6D0QLoslo4SAQ6JB,Yeboyah,32,6777,1,hip hop
+524,25SDUzCXVuk0Va1iinM5aB,Rekami,39,6742,0,
+525,0KXjJXTWZsTVzswKWbb2Xp,Petri Alanko,39,6738,0,
+526,6BPReCUBYOimAPOqJqQXLW,Digital Mindz,35,6710,0,
+527,6TBeJTfilwR1QNgWuHyB6A,Ex Tuuttiz,36,6702,1,hip hop
+528,6lUKvTepDl9SSeKb8TKC19,Retropop,36,6684,0,
+529,6AX3tB4bcTvWYY3paxxd0I,Tommi Läntinen,34,6612,1,pop music
+530,2ht5t9UM2tKfeHmBGeSeQh,Yaman Khadzi,32,6527,0,
+531,1M2HQFDJOOeMGbUkZIcfbb,Business City,31,6442,5,techno | acid techno | dance | ebm | electronic
+532,2ema1DJVrVL8ZzcNF2hRcj,Elias Kaskinen,38,6394,0,
+533,6GzV7OET1fJmHRgSLW2pwR,Lea Laven,31,6380,0,
+534,2sy77oZSFj4hGs76OQIsgK,Balance Breach,32,6305,0,
+535,1iq6EAgDzwAnEWe8DYEFyf,Jukka Kuoppamäki,31,6299,0,
+536,601yt0lWcEE1vS1bzAPwSX,Verneri Pohjola,32,6264,3,jazz | avant-garde jazz | contemporary jazz
+537,6vwlV3wAgLZpXIWfRvA0ao,SPURME,33,6251,0,
+538,3SH652OkhCjni8ksczeEdC,SØNIN,36,6220,0,
+539,70aIXAYbZd48wRhXJfa39r,Bloody Falls,31,6202,1,melodic death metal
+540,0MjMlJw6pfcaeDeVbhQgLC,Musta Barbaari,31,6111,0,
+541,49OC47dLyKYSl2EPaZLUaO,Senya,44,6042,1,hip hop
+542,3QYSNiMCfm1Roaef3WpmpC,Joel Hallikainen,31,6023,4,gospel music | new wave | children's music | schlager music
+543,227yfva6O3LBBYJWNJHC6a,Isaac Sene,42,5976,0,
+544,38wI9qgPMb7FoMu2IrzXht,F,40,5893,3,electronic | electropop | trap
+545,6rPI72mU3VRYb9YCKGi3ra,ELLIMEI,40,5859,0,
+546,5CwHjbHcbe0EEOd7aISldo,The Soul Investigators,31,5839,0,
+547,2Y0N42tFvxW32Cq6awboBE,Pauli Hausmann,34,5713,0,
+548,0CXfq61wfiH7rvmJ7O0Ct4,Tove Jansson,50,5711,0,
+549,3Es16vmqYL43ifHZR4YjbO,Lito,46,5706,0,
+550,2RttK43esYFkU4hD5BU0AT,Davy,41,5667,0,
+551,5j9mMB9gew9wNCvFJWiNho,Mira Luoti,32,5665,0,
+552,40PThXuHI1P1mrSb6MPD3z,ZARG,36,5594,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+553,5RFv0vIgbz020yHVboJQ0y,Lahti Symphony Orchestra,32,5586,2,classical | classical music
+554,1iwvJDlOpsKJlgmGSbrFky,Jorma Kaariainen,34,5561,0,
+555,3TjISn9d9gIsTasWGYtlWR,Mäk Gälis,31,5551,1,hip hop
+556,2HGPd1n5wmvFCJccRPRJ9k,Herrat,31,5547,0,
+557,5MJREYwNVcTl1ohELWlciR,Heatace,34,5539,0,
+558,3HsUIcPFt7JECvpSAevto7,Esa Pakarinen,35,5493,3,comedy | humppa | rock and roll
+559,3Vv7xjPc4LEyhHBSqHluTm,Satu Sopanen & Tuttiorkesteri,39,5371,0,
+560,3AmLhgSu80YTQarQMWXwna,Komiat,34,5356,3,dance | schlager | schlager music
+561,1sohI3zY96pI2KJICKOYBA,Noora Louhimo,43,5339,2,heavy metal music | power metal
+562,6WmsWPACSMLs5OfLjs0gSi,Karim B,43,5321,0,
+563,1gv2UQ0PpCHGnS1ozjAiHf,Ikuinenkesä,36,5271,0,
+564,5OMIs8tNddcCXVDMN8LLyQ,LUNA KILLS,31,5203,1,metal
+565,4Rd5Iqvq3TKgYYlYZO1Gfo,Ilmari Hakkola,36,5084,0,
+566,7MehfccyIPpVgcWmXA2gRD,Riki Sorsa,33,4937,2,pop | pop music
+567,7pQPSSRLhVEr3rNYfpSvW3,ADI,32,4881,0,
+568,2OQpMQGdpN1kb9vf7Sn9Em,Kooma,33,4874,0,
+569,32VAJ2ahhCt4hAmpzGLeFC,Matias Puumala,39,4870,2,classical | electronica
+570,47eOrmm0M2qY5atzSNNt2b,Cold Diamond & Mink,44,4753,0,
+571,5V8HGb7Pt982HEbpmglIYT,cocabona,41,4712,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+572,3SYPN6NzjSXO1QRXrocnpx,Ässät,35,4668,0,
+573,4YfzUV6h9GosDhtdLkwGwN,Pesso,39,4648,0,
+574,2CG2f1ImL6Nwdx38UXkcgj,Siru,42,4533,0,
+575,6I99Qbl0RcUqnSxDYw9T7A,Heviteemu,36,4510,0,
+576,68mk8GNhUjTLMw72RCBIvV,Pesukone,31,4448,0,
+577,3XB4IVNkzpc80d9qmthhl3,T Swoop,37,4441,0,
+578,5jemNidRiClsst6gsciQzw,NEEA RIVER,40,4431,0,
+579,5kvgJ8cZWc3pGpIHhksKTb,Sara Bee,40,4389,1,hip hop
+580,69pjn3Oxt0azUYEw9NE4S0,Ida Paul,46,4374,0,
+581,0zkoIIaqJT7WP0rly4rOMk,Roisto,38,4365,0,
+582,1Zr5kGpWfxy6auQn5bTpmG,90's FIN Cover Boyz & Girlz!,32,4353,0,
+583,5HZeWJteVCHn2PLNSIhoAy,Jumal Velho,32,4284,2,dance | hardstyle
+584,2Tw3Czv2kxEz8h3RILbzjT,Triple M,32,4273,0,
+585,7lqNZs4MdiiHmnO08Nlkp5,Röge,39,4251,0,
+586,5IQo6uI8DE3yq8WwBYeMBD,Kriso,35,4235,0,
+587,6lHf0qmlpXJdpRxaB9tuPG,Jumal X10 Lavis,31,4231,1,hip hop
+588,1pbxlp8DwtJROYvnt5PmRN,JÄNÖKLUBI,31,4180,0,
+589,5zod5X1F6ZTshIfpg2vVAF,KIKI,42,4176,0,
+590,6EbpHfQA5YHcyDKT0Ghaim,whereismike,35,4128,0,
+591,0lixXBzjyw24C4yrzzccGj,Ferus Melek,32,4067,3,dark electro | darksynth | synthwave
+592,5uO0iSpH2o5KCJfJI3oF2p,Pekka Ruuska,33,4060,0,
+593,0bYIAEOrNahTLQkecy5944,MD$,50,3962,0,
+594,6MV5ac176V1MCVMVPBhPLv,VITUN ISO ROTSI,36,3927,0,
+595,40GMyQ5sv1bfiui9CrEPME,Lawrence Walther,51,3909,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+596,69vemTfPojDRaDODOJHxAZ,Aston Kalmari,32,3907,0,
+597,2UgbdflH882huQw44mxzLY,No Hero,31,3873,1,happy hardcore
+598,55ueMDhpCYDmeffxXff2Aw,Överi,40,3856,0,
+599,76WgjU3n8tJGVxAA30gz8Q,2. Maanantai,31,3844,2,dance | eurodance
+600,0LjFLVs8xGlfyPxUZrG5NZ,RODEO,37,3785,1,country pop
+601,10VlMu7CdFYteROQQFbIBV,Aaro630,34,3759,1,hip hop
+602,2COU1tbZyozjUeGWBc1zn9,touko,31,3758,0,
+603,1p1Q1tRavrbMGCgJdf9G0H,Tomi Saario,36,3710,0,
+604,52DV34QxPxFRTgCNE1QTaL,Benny Törnroos,38,3697,0,
+605,3BH7RY390iBJjKx696bIpb,DOG HUSTLERS,33,3629,0,
+606,4hsmFru7NH14y1rtw59tsX,RIKU RAJAMAA,34,3570,0,
+607,0AIfzzVXSeTiPIXNOiuTlD,FUGE,39,3443,0,
+608,7irUub9i4hf8MO0hwUaxUM,ROBIN,36,3400,0,
+609,0VmuJa5WFTghyy3P2ng9HO,Peppsen,36,3293,0,
+610,3Zi91vuWAU6SUwcKDf8zDq,Bert,44,3269,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+611,6C81vSMobAZUiEdCytgolI,Michael Bleu,31,3181,0,
+612,5Lf1SAS15AisICBsyP1L0Z,Finnish Radio Symphony Orchestra,31,3105,2,classical | classical music
+613,5QZXagvKfzU8FznFvIQEOW,kia,40,2945,0,
+614,1eYxhCTOC3uHn7t0xiDlrt,Mandi,40,2926,0,
+615,7hmwVPq4RGI2LOUrqzlLxA,Jemina,38,2923,0,
+616,2C7LxnR76McEIkpEEUaZFe,Harri Marstio,31,2904,0,
+617,6HGBxfi4iHLhZsfPOH1Izx,Daniel Hagström,34,2867,0,
+618,7KmdcfQ5slIF0H8Smd0Tyq,Olli Mustonen,33,2800,2,classical | classical music
+619,17I0wkPmYMfhZXSmWrWX4C,Ville Veikka,31,2781,2,folk | indie folk
+620,6x70S4pPU0H7zmYSdRn6Ba,Pessa,33,2749,0,
+621,2UkgjMChHf3vFEwOzLE5o9,Ira,35,2735,0,
+622,0GB63Taq59i582Lr9z3K2f,Freeman,33,2696,0,
+623,68tgBoDueRzHJqVOHYSGVm,Aatulove,36,2691,0,
+624,2qwH6XfqxzOUiVTC3IXOom,Vepu,35,2640,0,
+625,2GhXDeZqUWAqSpz7So8yUt,Osmo Vänskä,43,2606,2,classical | classical music
+626,2zbQ8DbFuJiXSd8Sjc33qa,Joosu J,32,2541,0,
+627,2ty7kZyNViw7hnjjyTPEfb,NCO,35,2525,0,
+628,4FTRRytGfW8Zqry3OlTWKo,M//O,38,2508,0,
+629,3CFACRLG0nYcMfGB7wSvTB,Datskie,36,2498,4,house | melodic house | progressive house | stutter house
+630,1GYWQRP9SkDjt9a3CMRbsc,Nössö Nova,32,2427,0,
+631,2TXeAvWZHD0hW66yk5SZ2t,Pilven Piirtäjät,33,2398,0,
+632,79AE2ZiBtN7Qbcbr5dGIwd,Oskar Merikanto,35,2380,5,classical | incidental music | opera | art song | classical music
+633,1jp7cmyHDn5nuP3MMSwm1m,Fur:Trash,31,2368,7,dariacore | electronic | hyperpop | abhang | breakcore | gabber | speedcore
+634,4KuEJiNFPf7C6bAAl6G49T,Shakkii,32,2317,0,
+635,5sCoVcHMuOyIxhwrr0ZUoN,Panu Aaltio,34,2304,0,
+636,0L1eY5MVRiGxxfMa77yy3n,Jokujekku,40,2290,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+637,4M4iRyyLAlSbnDKOuldXIF,Karita Mattila,43,2288,3,classical | opera | classical music
+638,5jLdTpcCZRQIWiSbfKf2cz,Danny,32,2212,1,schlager music
+639,3mvjFFkdgBRCeaSu51XM30,DeejaVu,47,2208,0,
+640,1AZTVGOm7t5zkOcweZBivz,Leif Segerstam,34,2193,5,classical | contemporary classical | opera | classical music | symphony
+641,5ghRItoYhcGjBtH8xSGCC9,Sansa,37,2173,13,dance | deep house | downtempo | drum and bass | edm | electronica | house | melodic house | melodic techno | organic house | pop | progressive house | tech house
+642,3Rw9RAezi1FGQrglVYoU4J,LEWI,34,2141,0,
+643,1aCLiYz6Kl83key0zcgCxc,Tapiola Sinfonietta,31,2089,1,classical
+644,6IEH2DB0MSkCSY3uro9za2,Aksel Kankaanranta,36,2078,2,pop | pop music
+645,7jxDHM0eMYkiSXHc5tPqSr,Särre,31,2061,0,
+646,71dLaXD8sd1tV1LzFqUj3q,Sakari Oramo,44,1966,2,classical | classical music
+647,6pBVcV1vX0IUU9Rr1xtB2J,Alina Burnet,33,1927,0,
+648,7DAPaQ1znPk2QD4Y88WE8D,Aurium,36,1916,0,
+649,39KHP6jiqcSRQRO9KOXbBs,Kullervo,36,1880,0,
+650,0uRyoGMnJfoX8u1vDScXkk,Tom Krause,35,1866,1,classical
+651,77ErZnrAVkCSHMNTOjQwxu,Ellis,35,1831,0,
+652,57nv9UWhYTBijBLYigIH2K,Jussi Halme,38,1814,0,
+653,4CmFTG3y5YXHlV7vQ3jvH7,Yrjänä,31,1759,0,
+654,5ndSb0dw2ilXbSlUZ7Gm78,Juuna Chill,43,1625,0,
+655,1c95BYOdlXsboPZAhuf1XI,Hexia,38,1596,0,
+656,3wdskXeKN7qm405fWUvLIX,Santtu-Matias Rouvali,38,1593,2,classical | classical music
+657,49PPHx2WvBFfsk6RKE0lCi,Kalle Lindroth,43,1591,2,pop | pop music
+658,2biLvSI1dr6gdNAZAnq6z2,Julia Andersson,32,1529,0,
+659,4jbppZh0VPHNqYPYzkoCah,Sonia,31,1500,0,
+660,5xkRtoUiQ7UJ3WPEDZaKgx,D1 DANI,31,1460,0,
+661,2yJX6ev7Io4KagCeNdXFBB,Turku Philharmonic Orchestra,32,1432,1,classical
+662,177ZOBPSU9yqO6IdomgK3T,Linda Lampenius,44,1351,9,rock music | christmas music | techno | world music | pop music | folk music | jazz | celtic music | classical music
+663,6bge4X4r0wfWIDsAM1vcra,Leyla,35,1331,0,
+664,2sRQFLs62KkM8UTW3DjDFM,Axel Ehnström,49,1328,2,traditional folk music | pop music
+665,4QGD7gprTIdWcIIKW6lXtI,John Ozbay,34,1240,4,classical | classical crossover | contemporary classical | modern classical
+666,4zwj4Z93k8LjJMwaCw5EDh,LLow,45,1230,0,
+667,1ZOibsTXm4B3YZP8STNkai,Devinity,32,1225,0,
+668,7GJg4UXlhiqLUNXVQjNOoB,Crimson Peak,32,1213,0,
+669,1MKTpWgmy1GOLELKgYsSBz,Jk Beatbook,35,1165,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+670,3FW1fcyuFVakqhaKw1HC5h,Joysic,31,1081,0,
+671,1NjA7PsDaStxWBDIGsOcFJ,Ruuben,39,1054,0,
+672,6L3yCtVL0UCdOFzD1DxRjs,Märkä-Simo,37,986,0,
+673,6jFa0fLeBTANOdmD9171kE,KUOKKA,40,973,0,
+674,7LUt2H293nnM0f66ULFgUA,Midnight Purple,34,936,0,
+675,12EHoI6DNDCus6Vte4WopP,Dalia Stasevska,35,897,1,classical
+676,7jqvj8jfIMreNLAN8DJWlq,vhskid.,43,722,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+677,1B08DZQt5VNw92l8bm8jwZ,KAUKUA,41,703,0,
+678,6F5qpnsKmlsYVbh8iB4TCi,Jorma Panula,38,620,3,classical | opera | classical music
+679,33jNX20zbFQbqTGKt0wsF9,Tasis,38,611,0,
+680,2pDOEMG8cZjRjsf8sQWLeE,Danitello,39,600,0,
+681,2WR0rtZhH9gTe9sDeafqKr,Minttu,34,531,1,pop

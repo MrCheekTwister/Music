@@ -1,0 +1,98 @@
+rank,genre,follower_count,artist_count,percentage
+1,indonesian pop,336810789,390,85.7132
+2,malay,157545750,133,40.093
+3,indonesian indie,117964266,162,30.0201
+4,indorock,86235335,129,21.9456
+5,malay pop,51613432,83,13.1348
+6,dangdut,50959321,132,12.9684
+7,lagu jawa,37075437,46,9.4351
+8,pop punk,24138033,33,6.1428
+9,funkot,17131984,63,4.3598
+10,indie,11103301,11,2.8256
+11,batak,9234861,32,2.3501
+12,sholawat,8316750,18,2.1165
+13,maluku,6431159,33,1.6366
+14,skate punk,5097422,10,1.2972
+15,malaysian pop,4747715,29,1.2082
+16,punk,4077616,8,1.0377
+17,lagu timur,3170589,33,0.8069
+18,ska,2768581,7,0.7046
+19,reggae,2140116,8,0.5446
+20,city pop,995633,11,0.2534
+21,worship,777442,9,0.1978
+22,malay rap,483666,9,0.1231
+23,surf rock,301624,1,0.0768
+24,indie jazz,272540,5,0.0694
+25,anime,192826,1,0.0491
+26,j-pop,192826,1,0.0491
+27,death metal,177457,2,0.0452
+28,vocaloid,144846,2,0.0369
+29,salsa,117079,2,0.0298
+30,japanese vgm,101309,1,0.0258
+31,shoegaze,100924,5,0.0257
+32,doo-wop,99091,1,0.0252
+33,v-pop,89700,2,0.0228
+34,vietnamese lo-fi,89700,2,0.0228
+35,dream pop,87838,4,0.0224
+36,blues,85036,1,0.0216
+37,blues rock,85036,1,0.0216
+38,math rock,81304,4,0.0207
+39,midwest emo,81304,4,0.0207
+40,cedm,61403,1,0.0156
+41,christian pop,61403,1,0.0156
+42,bolero,58329,2,0.0148
+43,dub,56871,1,0.0145
+44,vietnamese bolero,56170,1,0.0143
+45,vinahouse,56170,1,0.0143
+46,jazz,56030,1,0.0143
+47,bossa nova,48899,1,0.0124
+48,grindcore,48198,1,0.0123
+49,hardcore,41460,2,0.0106
+50,celtic,37758,1,0.0096
+51,vietnam indie,33530,1,0.0085
+52,vietnamese hip hop,33530,1,0.0085
+53,champeta,32983,1,0.0084
+54,bedroom pop,29240,1,0.0074
+55,melodic bass,28192,3,0.0072
+56,traditional music,26994,3,0.0069
+57,breakcore,26724,2,0.0068
+58,stoner rock,26674,1,0.0068
+59,future bass,24795,2,0.0063
+60,jazz fusion,24211,1,0.0062
+61,psychedelic rock,23769,1,0.006
+62,bass house,22525,2,0.0057
+63,tech house,22525,2,0.0057
+64,melodic hardcore,22460,1,0.0057
+65,slowcore,22460,1,0.0057
+66,post-rock,22241,1,0.0057
+67,hardcore punk,21591,1,0.0055
+68,retro soul,20792,1,0.0053
+69,progressive house,20772,1,0.0053
+70,progressive trance,20772,1,0.0053
+71,trance,20772,1,0.0053
+72,bass music,18151,1,0.0046
+73,dubstep,18151,1,0.0046
+74,riddim,18151,1,0.0046
+75,experimental,17105,1,0.0044
+76,gabber,17105,1,0.0044
+77,singeli,17105,1,0.0044
+78,hyperpop,15824,5,0.004
+79,hard techno,15209,1,0.0039
+80,techno,15209,1,0.0039
+81,jungle,13458,1,0.0034
+82,speedcore,13458,1,0.0034
+83,manele,13161,1,0.0033
+84,arabesk,9661,1,0.0025
+85,turkish hip hop,9661,1,0.0025
+86,children's music,7343,2,0.0019
+87,bounce,7259,1,0.0018
+88,breakbeat,6765,2,0.0017
+89,g-house,6238,1,0.0016
+90,emo rap,6201,2,0.0016
+91,boom bap,4204,1,0.0011
+92,jazz beats,4204,1,0.0011
+93,jazz rap,4204,1,0.0011
+94,bhangra,2159,1,0.0005
+95,lovers rock,2159,1,0.0005
+96,lo-fi,653,1,0.0002
+97,lo-fi beats,653,1,0.0002

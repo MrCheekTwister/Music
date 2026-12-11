@@ -1,0 +1,485 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,3KcZf8BFeFBtnGyOZmUggd,Mad Clip,62,830487,2,trap | hip hop
+2,7AWAljMatr7bxddF4kWzXG,TOQUEL,69,803838,2,hip hop | trap
+3,6wN4QyhoM6fN49kEB25rnl,SNIK,67,785249,3,hip-hop | trap music | rapping
+4,6YYOTK6Qyv6PuFipPxCCoe,RACK,68,759495,0,
+5,5YquORfLTx6nWMlBzJstx7,Konstantinos Argiros,58,747351,2,laïko | pop music
+6,4P70aqttdpJ9vuYFDmf7f6,Vangelis,61,712360,13,electronic | new age | instrumental | ambient | experimental | progressive electronic | progressive rock | classical | rock | ambient music | new age music | film score | electronic music
+7,1MicVtcHS3vuNVCrd1un7s,Nikos Oikonomopoulos,58,616337,1,laïko
+8,6WzxopGY3sy97IeNFaDELc,Trannos,65,598877,3,hip-hop | trap music | rapping
+9,72qxDp6R6v22pai96pZioz,Yanni,59,537011,3,new age | new age music | instrumental music
+10,0WxSlQlue0fq99fXfGBmxA,Fy,56,520857,0,
+11,6BOprAXvUTWZjImX2dFdEa,Nikos Vertis,55,471963,2,laïko | pop music
+12,4NKSnDH3KS823DGnHDDDsy,Bloody Hawk,62,462737,3,hip hop | greek hip hop | rapping
+13,39E15l8zeCDYpSZwFNX4G2,Eleni Foureira,58,429221,7,electro | pop | dance | electronic | electropop | laiko | pop music
+14,6s26Q38Zqc4hY3xe7jrEBG,Antonis Remos,55,425269,1,laiko
+15,1gyBRbQACz4JJX2HRROigK,Giorgos Mazonakis,56,411463,8,modern laiko | folk pop | laiko | pop | modern laika | laïko | dance music | pop music
+16,2ra3quFhImLyv0c9XTnWFl,Melisses,57,400931,0,
+17,3xqrfI4xL7FnBawAoiOTxe,Dimitris Mitropanos,56,398504,1,laiko
+18,0J9mbwg4BquN4XlHzdMK3X,Demis Roussos,56,383845,3,pop music | progressive rock | variety
+19,1TubjoUgPPYHfMoUrvJxP3,Pantelis Pantelidis,59,358733,0,
+20,0bjdfjE8XbLa2Odstu6E1E,Maria Callas,55,355327,2,classical | opera
+21,4P4cATtI7ozt4k4oKho4uz,Vasilis Karras,55,354920,3,laiko | folk pop | rebetiko
+22,4hw4chBwI0fvJltPiQxPPD,Natasa Theodoridou,51,351116,4,ballad | modern laiko | pop | laïko
+23,3ObDUGvTK5W2QJqBQyIkm1,LEX,63,350158,0,
+24,3jPN2U65cMPzvozEBue5zp,SIDARTA,56,347927,2,pop rap | singer-songwriter
+25,4YiKEuOS5GwMujJMkIPGFN,RICTA,62,340902,0,
+26,0vUcZVCNG7i5OV0zb8Icfw,Hawk,59,314958,0,
+27,1zeAbUJAbLOWeYpgRVnYmu,FLY LO,66,310882,2,hip hop | trap
+28,1LxWE4LOhnqeaAx2tVUK6p,Saske,64,302618,0,
+29,2FTua3TeIGnmQQrN80DinP,Anastasia,54,297226,1,pop music
+30,6p7iFdv6Wn9iaS7AwVLvod,Nana Mouskouri,54,291511,6,jazz | classical | easy listening | folk | pop music | variety
+31,0JDrljGBQpzIKFIcZ4R1H4,Dani Gambino,65,290544,2,greek hip hop | rapping
+32,1s3DdqnSPErYk7xQkRFZ0s,Logos Timis,55,287637,0,
+33,3ef2an5giEP6Hc60lKEVEy,Wang,60,274655,0,
+34,7FhkwcO8Jd7BRWdllBpXBJ,Rotting Christ,47,269241,5,melodic black metal | black metal | gothic metal | metal | dark metal
+35,3qg78GGGWP04yTv0ZQMsXl,Anna Vissi,58,264895,7,laiko | pop | ballad | europop | modern laiko | laïko | pop music
+36,4cgCxnsmy9kDcl3oA2BYRY,Haris Alexiou,53,252192,5,laiko | rebetiko | éntekhno | folk pop | laïko
+37,0cy6ZMOTeautXRNJsR6PiV,Ivan Greko,66,249099,0,
+38,6QO0eQd1MX0UrX582zWYcN,Vasilis Papakonstadinou,48,218389,4,rock | pop | éntekhno | greek rock
+39,4aJpTCLUTPTeXfn3c9r9F0,Despina Vandi,54,217420,6,modern laiko | dance-pop | europop | pop | laïko | pop music
+40,1NaQOKgddaJipUtmptb7GI,Argy,67,213111,4,melodic techno | tech house | minimal techno | house music
+41,1RqOmrtivmvKrfBO81j1ou,Kidd,60,210997,0,
+42,6lO3fSdhsdpeOcrbqAJsRU,Aero Chord,47,210400,9,trap edm | dubstep | electro | electronic | future bass | hardstyle | moombahton | trap | edm trap music
+43,3MOXMqbM9HGr0zQgUOoVL5,Petros Iakovidis,50,205875,2,laïko | pop music
+44,1fAotS2jUxpI8bnIxd5cIR,Josephine,48,201461,1,pop music
+45,0NFb7EzMeIc7fZMsdDjlrf,Sokratis Malamas,52,196013,1,éntekhno
+46,1va4ozW68yYx2bjxzk29gs,Pashalis Terzis,49,193628,1,laiko
+47,5MlEt7qqXqNSReeX76xK6b,Septicflesh,45,189240,6,death metal | symphonic metal | melodic death metal | gothic metal | black metal | death-doom
+48,7D7k550IB6EszWmzVVCJSK,Helena Paparizou,47,184444,7,dance-pop | europop | modern laiko | pop | folk-pop | laïko | pop music
+49,5ETZ4zl1tAJe8zCTDEaoGO,Nikos Makropoulos,48,181396,0,
+50,0vLoXqcGEpgOgmCYshRsKt,Eleonora Zouganeli,45,181134,4,pop | éntekhno | laïko | pop music
+51,3ujPrFnLXVgRRelOhW1E2t,Natassa Bofiliou,46,177994,1,pop
+52,2W4apaxME2OLw8qqhZK7aJ,Marina Satti,54,176792,4,pop | experimental | folk | folk pop
+53,69EosSfMcqIxCMw7VeVPVC,LILA,54,171539,0,
+54,48h12D3cJbqfn1ReVL9qbw,Strat,67,165658,0,
+55,5z7uDSNrMNmtg7eikmaaau,Lavrentis Machairitsas,47,153083,3,rock | rock music | éntekhno
+56,6waWR57xXsgtWztHX1v8TB,Yiannis Kotsiras,47,150688,0,
+57,1SZwJYkX5jEm8xqZXSGXjj,iLLEOo,45,148530,0,
+58,6IDb1Sr6WglBeOZoqRT269,FANN,48,148061,0,
+59,6VzFvK9yRRZkT0L8kMmOXV,Miltos Pashalidis,49,147276,2,rock music | éntekhno
+60,68yjIBoc8l4GaliVFZDUcJ,Vicky Leandros,54,142851,4,pop | ballad | schlager | pop music
+61,01GDS9NmGwhzHm2VjbZFcG,Stelios Rokkos,47,141740,1,laïko
+62,0ZVAv3drBuIRSc88ATH6UK,DJ Noiz,53,140586,0,
+63,4ut0QJyQkh4mrh3Cu6diKz,Peggy Zina,46,140581,4,ballad | modern laiko | pop | laïko
+64,5VzicjuhIv0IwMz15hEORa,VLOSPA,50,136031,1,hip-hop
+65,0VuyN0xzSqykiDB2MxihTe,Sakis Rouvas,47,132990,9,ballad | dance-pop | disco | europop | pop | rock music | soul | pop music | rhythm and blues
+66,43LNzVQi3AUDm6NGSlg4BK,Stavento,48,129303,2,folk pop | laiko
+67,4664bpPyFIkTMQGUVnqeAo,Novel 729,51,121471,2,hip hop | political hip hop
+68,6YZmV2xFddssAVfrSu1sfI,12os Pithikos,51,121189,0,
+69,6269Im2Jeu5eS4729GuGwx,Giannis Parios,48,118175,5,laiko | éntekhno | ballad | pop | nisiotika
+70,7EgAHTw2PMP7a1tAEtue89,1000mods,42,118077,7,psychedelic | stoner rock | desert rock | doom metal | stoner metal | psychedelic rock | hard rock
+71,3dHMnH9LXTSuhfdcWfjnoc,Elli Kokkinou,45,117507,3,folk-pop | laïko | pop music
+72,1gZm7WtVj8XuaRWeN0Ft6s,Geoxor,45,117416,3,future bass | dubstep | electro house
+73,5BJ7GXyi2tVyoKMQM7cSpM,Stelios Kazantzidis,51,116250,1,laiko
+74,7bg4UOzqHiULOABzTycGyX,Immune,56,112263,0,
+75,3h3WR8UDyRk15U74xAXE7a,Arab,62,110759,0,
+76,2ADDZ2HbeOUSVsbRslcZ3X,Above The Hood,39,110188,0,
+77,5PBgnkHTjFwVM3eAhmh2EU,Maraveyas,45,107133,1,world music
+78,2XhhAWeUOlrZnGOB7aKEI8,Aphrodite's Child,41,106666,4,progressive rock | psychedelic pop | baroque pop | psychedelic rock
+79,70I9vE7YTwKmelfEplXc5r,Firewind,39,105446,2,power metal | heavy metal
+80,0eLU3EgFDZOFgd2Dwalfwo,George Dalaras,49,104966,14,laiko | rebetiko | rock music | opera | dimotiko | laïko | byzantine music | traditional folk music | symphonic music | smyrneiko | pop music | éntekhno | music of latin america | classical music
+81,4ONfSbgDnJ1fGfSRHKPbyz,Giorgos Papadopoulos,41,104760,0,
+82,7byYRTzcmi0J2EnoVgvNyt,Panos Mouzourakis,44,103887,0,
+83,1uENJBsvFjDUv7OrH3DaKR,ATC Nico,52,99397,2,hip hop | trap
+84,6lLBwuarTgj4GxTykLYCLo,Block 93,56,95512,0,
+85,5umiHIOleshDzh4h1ry41O,Lava,45,95192,0,
+86,6HN1s0JzLowapZ7nhOAJ71,Naxatras,39,94192,7,psychedelic rock | space rock | stoner rock | heavy psych | progressive rock | rock | hard rock
+87,5HYu4OrohE4gwR7IlHpbt8,Themis Adamantidis,47,92294,1,laïko
+88,2bucjueNUx2aVTUA7zj6w7,APON,59,91269,0,
+89,29Bl0nvClztM0dpgY2vvcc,Billy Sio,45,90581,0,
+90,5svarA8QyRUWetgH9ZouQq,Sadam,53,88746,0,
+91,38VfUvRpU0Tn6COM6AvMH0,Nikos Portokaloglou,40,88384,0,
+92,6x0pz3N2n51qG75kjMR4uV,Sicario,64,88294,0,
+93,4Dsd6cAcZNwLHc3Gjg59vO,Kako,50,88053,0,
+94,6fynenqBn7lrlAgVCw5YnB,Moderator,49,85778,9,instrumental | downtempo | hip hop | instrumental hip hop | boom bap | chillwave | lo-fi | lo-fi hip hop | trip hop
+95,0sTPMLGBv3QdhuZQw5ZMu6,Ilias Kampakakis,38,85544,2,folk pop | laiko
+96,71cZMt4XdCynLn983qeFow,Sigma,53,85417,0,
+97,7wdFPENV7NBZ4o3tHqsWhD,Giorgos Tsalikis,39,85330,0,
+98,0q6umZk2e14mheMLEQLFCJ,Melina Aslanidou,43,85085,2,laïko | éntekhno
+99,0VGybH10ziMPo99SYOwMoQ,Tamta,44,80950,1,pop music
+100,0aFk1wZrmQnSHmbSMiZUes,Onirama,37,80626,2,folk pop | laiko
+101,5Qb7CFfWNE9rlymfrFp5A2,Suicidal Angels,36,80536,1,thrash metal
+102,2tBWWgGv7H5ymPtJrT1rNu,Σtella,61,80326,3,indie pop | r&b | synth-pop
+103,32YyBhznrvsMy7KtZRZxU5,Ν.Ο.Ε.,30,79542,0,
+104,4rtNK25TiSGNcibilGWcQK,DIFF,60,78065,0,
+105,2OVFX90h8lDzPZ5L5Mu0Vz,Haris & Panos Katsimihas,43,77386,1,éntekhno
+106,6vgi3CIDWWdGEGJ6NMgQdD,Katerina Lioliou,54,76063,2,folk pop | laiko
+107,3nV0kq59WJOJRLNWpFR1m6,Dimitra Galani,41,75536,1,éntekhno
+108,6qauoV5X1im8m97xLsqZh5,Iratus,43,75099,0,
+109,4u5yrM5jlC3iviSQQXcMCK,Marinella,45,74681,7,laiko | musical | rebetiko | contemporary folk music | laïko | folk music | blues
+110,3UYmA19wyTX7ebx0WFzhDC,Eleni Vitali,38,74559,4,éntekhno | light music | laïko | traditional folk song
+111,3us9fVKGxelK4OfEMng997,Ethismos,56,73686,2,drill | hip hop
+112,0kw0RBxQ5PjqTePr8TrTI1,Negros Tou Moria,48,73649,0,
+113,0GBKwLQdkZ6tml0ssOSQ4f,Glykeria,47,73506,5,laiko | dimotiko | greek folk music | laïko | rebetiko
+114,1WNkrtDTdQ5izZf5L372i9,Mikros Kleftis,50,72557,0,
+115,3peCLl6eMLh8lJyRUt4jc8,Anser,47,72311,0,
+116,1StVGGYOC5FM3aNpJQ74Vj,Selofan,37,71452,4,dark wave | experimental | minimal synth | minimal wave
+117,2ojmPypSGMyKaRvknyxKKP,Eleni Karaindrou,49,70943,3,instrumental | film score | classical music
+118,3f3h06ii1hc3dmFiuLNAQq,Tzamal,43,70890,1,hip hop
+119,5yxZeKeX0FcaT6OlOnx52v,Elysion,47,70710,3,gothic metal | alternative metal | heavy metal
+120,5Zhz9yMdYnBBy6hH2AII46,Giorgos Giannias,36,70460,2,laïko | pop music
+121,4epy8uB6icBmTU3VoMwVzG,Manos Hadjidakis,43,69824,4,cinematic classical | éntekhno | 20th-century classical music | light music
+122,1tHNXjqv2f4qfAldD1hF5I,Fi Vita Sigma,45,69538,0,
+123,58EvYFzDGAQOmBpIOxujnj,Mikis Theodorakis,46,68317,9,classical | laiko | rebetiko | éntekhno | opera | laïko | sirtaki | vocal music | symphony
+124,6NxXHjmu44lrhxiQoMxKIc,Locomondo,39,68281,0,
+125,0N8D2mPKMd3MWIhqdfpTBp,Villagers of Ioannina City,35,67769,5,progressive rock | stoner rock | folk rock | psychedelic folk | rock
+126,1e4ICc9TtOUGHrhS4LX59z,Fivos Delivorias,44,66340,5,indie rock | pop | rock | pop rock | éntekhno
+127,63OPPk7uHFdcpTuOFYpNfV,Chris Christodoulou,51,66291,0,
+128,1OJxI4NQfY6osMvhfRMMEX,Dof Twogee,63,66024,0,
+129,1P2Y42avJKqxYP3ZrUuzqj,Konstantinos Koufos,45,61350,1,modern laika
+130,6OBgaDVTONTa4rkGpE7sVE,Sin Laurent,62,61111,0,
+131,1QZ7r36PUiIEvT05v1kKt1,Dionysis Savvopoulos,39,60558,5,greek folk music | laïko | rebetiko | greek rock | éntekhno
+132,14UUPeNxbwhi11v0iVSTR0,Thanos Petrelis,42,58493,1,laïko
+133,4RmCe8hPJC7w3SBku1VJ0W,Kostas Makedonas,39,57972,0,
+134,0YOHWBsXDveoGIFVKHkZ4V,Mariza Rizou,44,57645,0,
+135,6I62lkqyy7npSxNWgjQtwG,Ioulia Karapataki,46,57136,2,laïko | rebetiko
+136,7FqnImvZxoX6EIrUgR0IIk,RNS,31,55508,0,
+137,17PkxBXOKX2p2ydL1RTK75,Hi Profile,35,55500,1,psytrance
+138,2WpUXBjLm8j8tnrAZ4s9v9,ROPEX LATERIO,42,55193,0,
+139,6y2DZ77cHtrzVNHafsRPZr,Christos Thivaios,40,55015,2,rock music | éntekhno
+140,2bTXCQgBuhqdm0MAmgMnfE,Xatzifrageta,44,54924,1,rock music
+141,3Gk7fuRSYuQWqXGhRGPsG4,Eleni Tsaligopoulou,42,54895,1,éntekhno
+142,5NFeyNwaFGFHFycOg6zvs9,Oge,61,54635,0,
+143,0e6zgQKSNEPp2cArggmCOG,Tzimis Panousis,34,53062,1,comedy rock
+144,6C27P7GFMsRv9rvnVTXwR9,Daemonia Nymphe,35,52842,2,folk music | neofolk
+145,5RGKzOz28MArAdjtBu1oTS,Pantelis Thalassinos,44,51797,0,
+146,7nnEkZXiwEpKY4VAoNmc2f,Matoula Zamani,40,51342,0,
+147,4UivkNzFA9XPTr0coJ3x0y,Filippos Pliatsikas,43,50422,0,
+148,2BoYZXRotRYXi6ZVNlUt5Y,Bong Da City,39,50009,3,boom bap | hip hop | underground hip hop
+149,2t6NEGChLyMUnGnW1LupcS,Mani,49,49233,0,
+150,6mWpc739csxhfYUK2fiydq,Costa Cordalis,40,48348,2,schlager | schlager music
+151,2S6IpjPbMmKLJMhUJCIFMB,Tsaki,48,47854,0,
+152,1oxVf6OeX1x5R9VxuHZmFG,Planet of Zeus,40,47403,5,hard rock | stoner metal | stoner rock | heavy metal | rock
+153,5QAp0ErwctTK9NhY9F0TuU,Goin' Through,41,46913,0,
+154,7sqEbHUwpaJTFqLv8e0W0J,TAFF,40,45420,0,
+155,77irFxLoxDu0DkBWf8mK0i,Babis Stokas,40,44992,0,
+156,6P6FzomDMeM5mwj5AHBaWl,Eleni Hatzidou,38,44789,2,folk pop | laiko
+157,2paECBjEu5OjvT6tr5KQiL,Βέβηλος,41,44440,0,
+158,2GkzAz3xr5IasfL5ukwDb9,No Clear Mind,40,44390,0,
+159,1Y2TujuCl2jLHQGlbevTip,Valeron,44,44282,0,
+160,7xySz9OyEWxKC6RyDlo256,Angela Dimitriou,38,43960,2,laiko | laïko
+161,7KcIok6StqYSedgtjmtsqP,Beyond,69,43701,0,
+162,0N5uB0jyCJU5WBW8cQILrb,Sotis Volanis,38,43550,1,laïko
+163,12muvykhaMY3RlVrJQ2ApM,Demy,40,43300,3,laiko | pop | pop music
+164,21DdJEcvxk3t2u53LWUQ0H,Triantafillos,38,43189,0,
+165,5q2IdmHx3SBYq1l5IixqTZ,Leaderbrain,42,42899,0,
+166,5A4ExW2nMBFRy2JDoYUcUE,Imiskoubria,38,42338,1,comedy hip-hop
+167,1KAJV608oYCNcdjJwMRuzZ,Κοινοί Θνητοί,46,42163,0,
+168,15cJEqQvfVczJK2DVdY6DV,Keep Shelly In Athens,38,41605,1,chillwave
+169,6KVMKVZCXarNNhwKxhjCmo,Arleta,38,41246,2,neo kyma | éntekhno
+170,7zYmrye7LvmpMkfHWrENu9,Mike G,56,41185,0,
+171,3no2tb4sxgM2xJPRa1ZVhQ,Giota Negka,39,40822,2,éntekhno | laïko
+172,1baJfj5CCxPO9VEzlGSBLm,Grigoris Bithikotsis,41,40568,3,laiko | singer-songwriter | folk
+173,5EZmxPSk3RuSe9jda5RGxG,Long3,39,40532,0,
+174,1mZFVxRgAeVl9xKES2z0vp,Tolis Voskopoulos,38,40511,1,pop
+175,6x6jVrxZYv8bB6fwPsg79E,Beats Pliz,53,40024,0,
+176,4t0acKz54CB6uUA1PeB5wq,ATC Coco,46,39975,0,
+177,1ou8OtMKGI4xKvD0OHiP8X,Konstantinos Nazis,40,38971,0,
+178,1lqh5puCZTMsGJalV8Rjbe,Zoro&Buzz,42,38777,3,hip hop | political hip hop | underground hip hop
+179,3YSKQqV2uJpdbiiwowgOdD,Imam Baildi,38,38746,1,rebetiko
+180,6FffkdwR4hVKiG143YFJPb,Dionisis Shinas,38,38343,1,modern laika
+181,2rcsCDLsJw6erBukvjEsrP,Claydee,43,37975,0,
+182,5Wj4v7ri4aDONkGEIuo0zp,TRFN,51,37803,0,
+183,1p03eo7FG5sXEMs3lGFEwb,Pueblo Vista,43,37663,0,
+184,1s5ZfyjywLsAr7PY4pmldn,updog,44,37331,0,
+185,4SU6LvM9nyvqJqycIt1M0X,Christos Menidiatis,38,37314,1,laïko
+186,3KsiqBSJ0KWQ8dFNRmMUpA,Dimitris Basis,44,36720,0,
+187,4IcdTv3In6GxT24aAGKSSF,Anastasios Rammos,35,36708,0,
+188,16NpduEB1MO70qblBBj3GH,Ellize,45,36591,0,
+189,0vC9IaLo87ruiqkOXmPvPO,ZAF,43,35573,0,
+190,0iPmB3x32r1vp0nL4gsjMo,Manolis Mitsias,34,35293,1,entechna laika
+191,6VM0lR9Yr3VeXe4ZYB5f7T,Acid Mammoth,29,34517,5,doom metal | heavy psych | psychedelic rock | rock | stoner rock
+192,6l0GQT49HC5pM3Y2TZSLRr,Christina Salti,42,34020,0,
+193,7vqRhkyO8VkiMu39kEHizD,Mario Frangoulis,37,33975,3,opera | musical play | classical music
+194,7tHcWwUTkiKP3ohRo4ArWq,Sorry...,34,33865,3,depressive black metal | black metal | post-punk
+195,0LuYYFDRJd3PNTh1k4nFRN,GAB,39,33507,0,
+196,71kSWeYFioviuty6e3aj5k,Marsheaux,34,33345,1,electronic
+197,3ZUI362BbNMdNjI3GiGMPo,SKIADARESES,45,33310,0,
+198,5sMTmnLClGnDFZm4c1yjCP,TAF LATHOS,43,32926,0,
+199,63mVEANeXk1p622Ejj9rBj,Liva K,45,32238,0,
+200,243JHQ3NNp9Bhz9RnRVdCm,Giorgos Zampetas,34,31701,0,
+201,1Vt08HlFmHOFcUO4PCqP44,Katerina Stikoudi,32,31652,2,dance | pop
+202,3wuLkQuhEoK7byB0cfCCWT,Mc Daddy,41,31511,0,
+203,24Dj1piBfpK6bL3WwIFq48,Solmeister,47,31333,0,
+204,30zQQlVo7DhPWgFKhrDkcA,Master Tempo,34,31275,0,
+205,0KXaeXtsNNnfjoDZ86FLj7,Lena Papadopoulou,30,31148,0,
+206,5lZ8HC92jRDlyeq0vSxGeI,Detlef,35,30845,1,house music
+207,35QNo6nfps7vs25jpz5jl1,Rena Morfi,35,29556,3,laïko | rebetiko | pop music
+208,24GETi9IpzvcwHLVIegWwV,Mateos Nps,54,29508,0,
+209,1Bkxsw4F0k3dwgA1GtpPaJ,Apostolia Zoi,37,29313,3,laiko | modern laiko | pop
+210,45FQfgBXKsdtElNqmKeJTC,Mef,38,29141,0,
+211,0sCJq0aWIAWwGsNujLLnYV,Lena Platonos,32,28973,1,electronic music
+212,5qDpS8QhKjNRZ6aRrcpY1Z,BeTaf Beats,66,28531,0,
+213,6r1hgNm7KD4K81vEpgxCzo,Pitsa Papadopoulou,38,28413,1,laïko
+214,25xk4G8ue1fryBd3ac1Qw3,Paradox Obscur,35,27882,2,synth-pop | synthwave
+215,0dn2Cwr75Rl4bh7yTwTorv,Andromache,43,27797,1,pop music
+216,2nIUyFPGvJ6Wuj10rNowq5,Tus,42,27349,0,
+217,6zGGlsaQlrVasqaIfBWZoE,Voreia Asteria,37,27247,0,
+218,6LEttL8kbm67tcEy84Qh5O,Gus G.,34,27122,1,heavy metal
+219,4f9CLwNyJLXARRuRScNgOr,Pan Pan,42,26824,0,
+220,3qQbT0KRi9n6xs3dAd8hz5,Yanek,52,26820,0,
+221,3m5g6NUg2akZ9Vv9D8GYBf,Mihalis Safras,28,26624,0,
+222,3AXR0vckCgEwDz8jXHkcvK,Alef,35,26027,0,
+223,2wncReKlOaHiCAtgJiuZm9,Apethantos,27,25880,0,
+224,3ujc8l2JVYwGgAPU7KRRl3,Echonomist,36,25866,0,
+225,60YJi3abieLZxGxwtBv7Jh,Monika,35,25769,0,
+226,39MSMcTSVkk9Wy5X1Dozwp,Hatemost,47,25279,0,
+227,4JRInaGyykK9dRIaymPxJq,Klavdia,54,25272,4,pop | alternative pop | laiko | indie pop
+228,7fyyicH0HcrSE4GC6UmzEr,Smuggler,38,24994,0,
+229,2yCXS70BMsWAebyvC1j6E1,Pete Bellis & Tommy,49,24476,0,
+230,6X3GXU22qFQc0cbevQ03Cm,Vicky Mosholiou,36,24452,1,laiko
+231,4XPttwv3iZzydK67YRl8tL,Plàsi,43,24418,1,indie folk
+232,1WqBNjsIfFxCyYuAhLMfXd,Kostas Martakis,28,24406,1,world music
+233,2sodpTtk7UOG4z5ZtIHg89,duKYS,45,24320,2,hip hop | trap
+234,1g9oRHOADioiTom7aeC9rN,Manolis Lidakis,39,23989,1,laiko
+235,72psY0qma8uEbuSXL8LtT5,Buzz,43,23621,2,hip hop | political hip hop
+236,09E3lzgW2TIZZaDAB2y4nb,Retro,44,23202,0,
+237,0XWz3PvSdEaZMO72W00Xfj,REC,33,23057,0,
+238,6DSgvyDzMvtQ7dAkLdNwo5,sponty.,44,22890,2,hip hop | political hip hop
+239,0MyAm8pgx6zC6FGXUHHoUj,Dj The Boy,54,22622,1,hip-hop
+240,2MMdTWWDamS8wyZJ6Hosch,Teodor Currentzis,46,22611,2,classical | classical music
+241,08DSJJgXCbLcuMU5HHYsFQ,Nikko Culture,40,22545,0,
+242,7dWkdNWDP7qb2zH4LNVJhi,Necromantia,17,22342,1,black metal
+243,2WOOBiFlIFVqfzgr3zQhgd,TORO,34,22238,0,
+244,3V9JzR4lFUlNvRgRuPO8x4,Varathron,21,22141,2,black metal | heavy metal music
+245,6bOMu5AIVWYNULoOkLrIY8,Panos Vlahos,42,22090,0,
+246,6RTaV5nZWyOxWWHkvDlrV4,Stamatis Kokotas,32,22048,1,laiko
+247,5vcLO0kMM1sarGeTNRoQks,Styl Mo,45,21925,0,
+248,03AixEU0mG6V1xASZyQRPy,Evanthia Reboutsika,37,21866,0,
+249,1rxRotylejS3RfFQa2Wd1G,Antique,41,21640,1,laïko
+250,7nBopo3R1RwBXh6em0WtBg,Stereo Nova,29,21318,1,techno
+251,4TgsxeFPNtkZ5lneq9AceU,Elena Tsagrinou,39,21142,1,pop music
+252,16XP6b4v1MdN8UYRBlgVKn,Leonidas Kavakos,42,21112,2,classical | classical music
+253,1ES4Fgglz6Q2ySlPsCAcgZ,Eleuthero Pneuma,56,21095,0,
+254,2W1f3SIyBRnP7Cik07lVQC,Alekos Zazopoulos,32,20848,1,laïko
+255,7mM7NPWoI2U6RFWvuA5lOc,Valadis,41,20767,0,
+256,1vhL7DQsMAxapgKbSJEYJM,Lakis Papadopoulos,41,20674,2,éntekhno | greek rock
+257,2bI0N9ztQb3L6e9DIMdMuC,Lobo,46,20646,0,
+258,6fz3m9HgQ3s7171AZHvk0j,Krama,28,20601,3,psychedelic | psytrance | electronic
+259,2ZzxI2RmjKDMuKOOUEn70j,Vasiliki Ntanta,25,20597,1,pop music
+260,49D9GLjnzBcsaKiUByAMQL,Outliers,53,20554,1,alternative rock
+261,6cDYOQJoWdF9ywdE26YOFG,Manolis Aggelopoulos,36,20175,1,laïko
+262,68PM4Vpd3dwIQfEd2z1mZY,Nalyssa Green,33,20015,2,indie folk | indie pop
+263,5MveLSSy2uJw20qq12EQ94,KRISTINE,35,19549,0,
+264,1kJDew8PqYeDB4TT4QLMpI,Giannis Giokarinis,31,19462,0,
+265,29fVAQGPYv364YjafzbcNh,Κόρε. Ύδρο.,40,19328,2,pop | pop music
+266,00kScu3zCXW7vSCZRAjAws,Fotini Velesiotou,35,19214,0,
+267,23Xbt1RdcMA2glA3aeHtZ3,Mononome,37,19090,10,boom bap | lo-fi hip hop | conscious hip hop | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | trip hop | underground hip hop
+268,6dZKNyb9BRbax5HZUNsfka,INKA,37,19047,2,hip hop | political hip hop
+269,0upv3byr3DqJF5gYZcntAj,Stavros Xarhakos,32,18978,1,éntekhno
+270,3KNpAQtSKrxaoafYl6RRuV,Koraki,56,18957,0,
+271,0mGQfVACilxbziAemzyhq9,Melosense,46,18708,0,
+272,3tcBc9lN5ncBG7KNTKB1o1,Yoth Iria,31,18666,1,black metal
+273,3R0jQDaLYWSGpsRc2aBkrj,Spiros Grammenos,33,18417,0,
+274,21LErqG2pbCpgTm7QVRypU,Amaryllis,31,18371,1,pop music
+275,52gTlzX6XwOavvrAz8TxEz,Bang La Decks,33,18228,0,
+276,7nuSTNTAcDVJULc1be6vAZ,DJ Pantelis,47,18083,0,
+277,6fIBCdiEDMUziaNwDi2Awb,Kareem Kalokoh,48,17983,0,
+278,1NTEiH7TTY7IGwW9fbqgrh,Rationalistas,42,17892,2,hip hop | political hip hop
+279,4VMldqLa3majLarabWzuqk,Night Grind,55,17866,0,
+280,6fdduPsH5SyhiyEIttBAtg,Tzeni Vanou,38,17736,2,easy listening | laiko
+281,41VO6F1Bl9jOBTCevwZmMR,Nikos Ziogalas,38,17489,1,greek rock
+282,1VTsa5QAJvlbP6dFUd4gpM,Tiny Jackal,30,17365,0,
+283,0nYnGEECb74bc2xh9Y8LbU,Giannis Miliokas,31,17334,0,
+284,2mn8rZRXusYSE0pwQkVN7t,Tanto,50,17226,0,
+285,4caYcw8LODY0fjoS5k9lxX,Stella Kalli,30,17071,2,folk pop | laiko
+286,7Jc2M0BUaPwYqvWP6YpwIV,Katerina Stanisi,30,16989,2,laiko | laïko
+287,5oepsXDD0R9vmo2nijdIZd,Dionisis Tsaknis,32,16942,0,
+288,4fT0EFqj2Pifg9v6loy7Rd,Deaf Radio,25,16913,6,desert rock | hard rock | indie rock | post-punk | psychedelic rock | rock
+289,2Mbwnv9a97OLrSoClsRd9D,Sakis Tolis,32,16795,1,gothic metal
+290,1f1rxFbyGZ77El3CNyxeV6,Manos,16,16757,0,
+291,6RrS30NZDP1XqAoIXoPXw8,ΔΠΘ,37,16723,2,hip hop | political hip hop
+292,3pb0mN0l2oMj8RIkJFI2t4,Rammenos Assos,39,16551,2,hip hop | political hip hop
+293,10o4Z2HZG3tE8FVb32eqYe,Katerina Kouka,32,16543,1,laïko
+294,7drtlGb644Gyyl8nxGX65H,Spectral Lore,16,16461,3,black metal | atmospheric black metal | ambient
+295,5PYdmvWY1gtKiCvmJ4tgYW,Fer de Lance,31,16249,0,
+296,7CjTZ6jlSiUXlkFXmEPSGG,Christos Nikolopoulos,35,16147,2,laïko | folk music
+297,5CLeQ572ap28idGd1bB7JF,Acherontas,18,16110,1,black metal
+298,2ndz4ITQpCwhyBF4jJ2ZqN,Eleni Dimou,32,15999,0,
+299,2YFvN3qj5M2AMSQZ3jP1pD,Raps On The Run,32,15878,0,
+300,7yRdQVDlefMJhDk3vbhjah,Malu,35,15722,0,
+301,5Y3oDPCnbx1hf4MWLvK2Tf,Fluxion,27,15668,4,ambient techno | dub techno | electronic | ambient music
+302,3KqadO00DMt4lSqyEE5CTr,Bres,42,15626,0,
+303,0JygyrBVyE7APBHSMsxjtp,Nefeli Fasouli,41,15603,0,
+304,0uZ3J25gXOjQAfBi9XVe7j,Λεωνίδας Μπαλάφας,40,15601,0,
+305,01CCGjdXA4nIPeFM9hlT2B,FATME,25,15493,0,
+306,7cayVDvqoJgdZZtBELg0e3,Complex,22,15234,0,
+307,2USKlVp3zyNy76GJxEkmR5,Makis Hristodoulopoulos,38,14913,3,laiko | laïko | traditional folk song
+308,1sfjSIzbv2E8ZhT6UnbBm9,Cayetano,44,14681,7,downtempo | dub | electronica | freestyle | funk | jazz | trip hop
+309,3hRL14TJtJqr7i1IH3D1pU,Orion's Reign,31,14453,2,power metal | symphonic metal
+310,7r4upKMzJSsSZUrSBSBrwN,DAIMA,54,14268,0,
+311,0tHJO69AKpp9qz6a0Tg6Rt,Alkyone,32,14183,0,
+312,779QJkvhTmrxtUGaMo8QbK,SLVG,44,13898,0,
+313,2TiKeBKrbIRvvaEVxdoOBI,Vegas,40,13626,1,rock music
+314,0ydmHwy5hFIaJEoZWWcKxC,Sapranov,45,13588,0,
+315,50NpTshkrtjVH2ukLXMbjI,Sarbel,33,13555,1,pop music
+316,3TNpNnN7Y8QhtJJnQ08YeF,iRO,51,13412,0,
+317,6Cldqo272WFBK4GwDHO46f,Meri Lida,32,13285,3,laiko | laïko | rebetiko
+318,5caqmh5ZXnKSx8vmdsCA9v,Verde,38,13149,0,
+319,3eZXDyJChvCDzsAGtNeGLP,Sadomas,40,13082,2,hip hop | political hip hop
+320,77OQMkKBvHUwYyRCv6ossJ,Basement Freaks,37,12940,0,
+321,6hDmweft2NBTVSnCPJ5pMc,Billie Kark,39,12900,0,
+322,3WQuwa7Flok3CNsMTia7oK,Maria Papageorgiou,32,12883,0,
+323,46Pwdl99hYWTIpSLrraBet,El Jazzy Chavo,37,12564,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+324,3ppjSilJ2mCYvCq2iiU1Vn,Foivos,55,12556,0,
+325,1kTBGIBgFuqaxbdeXX3L6H,Levianth,36,12313,0,
+326,3TvatwVBsckmLkhtoaxp3K,Chris El Greco,39,12223,0,
+327,1LxC10tZiw6AYtRcemcvKr,Timewarp Inc,34,11718,0,
+328,62tV1e6rfkhuGPewxuOsjD,Nume,46,11579,0,
+329,0bWNsLp2zKgUNInup4gU9F,Mpelafon,42,11493,0,
+330,37vmuL2WrCqCOCk0VUVZsH,Katohos,45,11355,0,
+331,0hcPMmuJcGcRhzAzYRrWVF,Lost Son,38,11355,0,
+332,2N8Uavk9SIU6vIVAWSlo8O,Stolen Mic,39,11132,2,hip hop | political hip hop
+333,2FSYs9dEFVRoRk9JsYrEhE,Jaul,41,11100,2,hip hop | political hip hop
+334,3gOdqjhBRr5vxK85vY7on0,Vassilis Tsabropoulos,34,10927,2,jazz | classical music
+335,0rcsVVLEBwXv2uZ84fqmU2,Savina Yannatou,31,10825,1,world music
+336,356puk5By7WbXAFFZ8Uelf,Tone Depth,31,10805,0,
+337,3swt0iznObwokupYHCnzUd,Ripen,33,10718,0,
+338,3y9hQYlwNKqhdybIJTFzTr,Kill Emil,37,10704,1,hip hop
+339,1aRr1YCvofItUMebQWiT5c,Playmen,39,10532,8,afro house | dance | edm | house | melodic house | melodic techno | pop | progressive house
+340,4DCovF7ywxtJsviuldcV98,Pepe Frantik,36,10411,0,
+341,6FhgYlYyt9GFpcnS13nA4C,Sdms,37,10347,0,
+342,4k4ouEjt2ds7377yrY3mky,Dimitris Mystakidis,34,10306,1,éntekhno
+343,1ZvewXx4WAhSSrxoUDb4Nz,Stefanos Korkolis,33,10232,0,
+344,5xs1rri2ZKfDpkKLqreHlc,Ria Ellinidou,48,9950,0,
+345,7mhYUQiwGJiMPdz2RlsYMD,Nena Venetsanou,31,9824,0,
+346,0OFppp8Z3TaehuqGoC6BD1,Savv,62,9808,0,
+347,3eZNtTglU0mNPAClkoUrkZ,To Sfalma,35,9730,3,hip hop | conscious hip hop | political hip hop
+348,07OxvqfNqY6diXsGeVWVkA,Afroditi Manou,34,9677,0,
+349,0xP7gTMFElcSoYxVSdqFWz,Penny Baltatzi,37,9599,4,swing | pop music | éntekhno | jazz
+350,4xhGnzy0l7emjfvzK867iN,Stavros Siolas,34,9484,0,
+351,0m5PH8C1GjMk5ST7CiTBzZ,Dakis,31,9446,0,
+352,0Xk68OyHT2f2wWdKfO3juX,Eversor,49,9346,0,
+353,6nidPawoE1wPgAtFmeyXyR,Ortiz,52,9016,2,hip hop | political hip hop
+354,04BBCjrKMZI5U2wxRFXHmu,Dimitris Athanasiou,37,8829,0,
+355,6PzYc8xVsOpBgfGeGeUCEX,Kostas Doxas,36,8762,0,
+356,0a2t4vDouXARHc6c39QBth,Twelvee,40,8701,0,
+357,6xfmBXL6ndOsNpZPpxWz6w,Sativa,55,8465,0,
+358,0waKe2mZtEX5neUd12OksF,TNT,46,8301,2,hip hop | political hip hop
+359,4YoN5V5F6zpHFq5Z8unNk5,Thanasimos,31,8217,2,hip hop | political hip hop
+360,3FOcz0CoQjXRhfnKLqrXQq,Gerasimos Evangelatos,43,8213,0,
+361,4OQYDjyFWR15nf0L7QKLAU,Efi Thodi,34,8163,2,greek folk music | traditional folk song
+362,5j0ZtqEfRWZeQUWyTrwDbj,DJ Cron,35,8125,0,
+363,4itCx2QvYpVeSVxZdnC16G,Dim Zach,31,7859,2,house | nu disco
+364,0ywXBvMabVdbaY3UtsnBN8,Orestis Ntantos,39,7734,0,
+365,76MyK4HP90F4ech63lcUPb,0-100 seirene,34,7687,2,hip hop | political hip hop
+366,2z7bVSNugoW687HxM4eSa9,Chris IDH,38,7623,0,
+367,6blWAoncmeneII62o38gdj,Padé,36,7621,0,
+368,0Z3eLpFNzjJpfUWPu15b2T,Margarita Zorbala,31,7437,0,
+369,2EW4K87b5EjGuCbachzK2B,Petros Klampanis,36,7346,1,jazz
+370,6fJxi0zWcEG0argPVsSrXw,NTEIBINT,31,7282,0,
+371,6jyr8jHac3RvXIltjYqVJi,Yianna Terzi,31,7176,0,
+372,2h5alBjyxfubD2ci4vSc28,Display,38,7127,0,
+373,5psOWQpFPYKVGbadI35wzB,Spine,36,7127,0,
+374,2amF56vDuTTbZJQsqUgbuC,Agnes Baltsa,37,7110,3,classical | opera | classical music
+375,31z8duLz87iJxfXN5PoltZ,Papazó,42,7049,0,
+376,1pujt2kEecz5ystwtZxJ0w,Tr4cer,53,6884,0,
+377,6rdyRCKpxlwH5dMRYr1fUD,GXHAN,48,6674,0,
+378,6CdAVuqNOSOZ9KsZXMZwFr,Venom,38,6634,0,
+379,4lXKOXNDKm0C02LtNTOrtf,Electabaz,41,6490,2,hip hop | political hip hop
+380,5hmp0NIkvK7MBXw4lHNCZu,T.Markakis,38,6314,0,
+381,7emTBOtoCY4wkakcYrJ21I,Mimis Plessas,33,6220,0,
+382,5zWF4nQXb3UtlFtG7bHwRu,Aeon,35,6106,2,hip hop | political hip hop
+383,1Mk65POrKTGeOQDMfnv5Ry,Aleka Kanellidou,37,6081,0,
+384,4pyw1ZlB03snQmZeFhpjwj,Petros Gaitanos,40,6066,3,greek folk music | laïko | byzantine music
+385,7c3qqbDJKPEvTgse2h23Ji,Kled Mone,33,6046,2,deep house | electronica
+386,7wMpo9UvGYjLW5BMKiQ958,FREE.99,32,6039,2,big beat | experimental
+387,5DckhqA7dsg4K6d2Upjdfi,Michalis Koumbios,38,5988,0,
+388,0DTLDYZ7bYC0YAF1xV5VLO,Monod,35,5848,3,electronic | psychedelic | psytrance
+389,0EIcylomMbDZeLPBCy1z3b,Themis Karamouratidis,44,5697,0,
+390,0DO5J5jEP71YYDS3MLU0fm,Violeta Ikari,33,5649,1,pop
+391,6p5qNRLXkVrmKVRPMaL6qP,Evan Spikes,40,5628,0,
+392,03GzpL2janHl0iKZcBZXse,Ian Tosel,39,5526,0,
+393,3ll1Oo6EwG4s6xrAapzUVm,Th Mark,59,5508,2,hip hop | political hip hop
+394,4qqd0pfa5xSt05BaxL8B6Z,Niko Malteze,42,5448,0,
+395,5tGFJ9phnIOyiSd27007fz,Jako,32,5311,0,
+396,0jctFutxWwbuucO1HRhNgk,Andriana Babali,37,5136,1,indie pop
+397,5JpMwMEwVT41icKlR42VLm,Unwound818,33,5124,2,hip hop | political hip hop
+398,6YxjAAOm4MVd55JQM8ijbG,DJ PaCo,46,5123,0,
+399,5gw7flNXQt0oQ5taY1as73,Likeboss,40,5098,0,
+400,0DOulvDtnlwcmqwQggwln9,Zero-Project,33,5026,0,
+401,1fkIW88TYRoOZE6VLIfSef,Pink Noisy,35,4717,0,
+402,6kGcO1EimIND9dQBUcepuX,Pelina,41,4686,0,
+403,4XJPVnaKHtfPw75SomdyQ5,Acejax,34,4667,0,
+404,3Twks7X3LY2Dzjv8s3f49l,Hrwas,37,4662,2,hip hop | political hip hop
+405,1FhY0lBSZSzM8jcV0lqaLR,Kazal,39,4560,0,
+406,4bIKDIUQmRdbScZXFtAk75,Stanley,53,4473,0,
+407,3dRTRPZYK8Wa3hQuyHMs0A,Stolou,42,4331,0,
+408,0fo4hbtY8v9248tMgaR8i3,Mel,34,4282,0,
+409,2ow16avE4zUrWFBge23Hlp,Konstantinos Pantzis,31,4269,0,
+410,7wjYnJv8GkjAU4qxkGoLwG,Jessy Blue,43,4268,0,
+411,1QK6Nf6GwexYpCHj0JhK1r,Rsn,36,4236,0,
+412,3L6Ns4B66CSARAXP4Vf3FX,Simon Le Grec,34,4234,1,lounge
+413,4bwUniaSvto71vogPnv6zz,Dimitris Bakoulis,34,4205,0,
+414,0RBP72A07ZlcABxulw79FO,Thomas Konstantinou,33,4174,1,jazz
+415,3IsEJ17f7oth26dIROMhsf,Jay 187,32,4078,0,
+416,60O9j45XhRCkMUfRRHYwsq,Νίκος Οικονομίδης,33,4065,1,greek folk music
+417,6Bw1EqCw7PUlJVy3CCAgCk,Asto Pasam,31,4064,0,
+418,0nvVCoiYH184eR8CDXfx3r,Giorgos Zambetas,31,4024,1,laïko
+419,6DAImhimwKn8bCYuGyflgB,MUNEYLXRD,46,4021,0,
+420,08GTkgJXi9tedLqjbLDLCP,ObieDaz,46,4013,0,
+421,4lAYuj2FX6djIqkxuDNvr1,Bo,32,3979,0,
+422,1Hj13p1TFwirPlIxOdEgZx,Dimitris Koufoudakis,42,3829,0,
+423,7v5615g0bsYcu6u2KEJIiF,Sumo Beats,43,3663,2,hip hop | political hip hop
+424,5LVS5m0QCvkaOIW9SYQ9UA,KK,39,3630,2,hip hop | political hip hop
+425,6V6g5uJVLdrOUO9LLqMawh,Giorgos Orfanidis,39,3453,0,
+426,1sqLCBbu9hQESkdUn8hpfC,Ilias Katelanos,33,3406,0,
+427,733tGeoTlbTeRjKHm7HAvQ,Tokesick,56,3403,0,
+428,6evg3DBRRbN4YNlzbeS6VN,Drips Zacheer,39,3325,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+429,5WpPX5v61a9sDy6lXDkQiK,mi368,47,3320,0,
+430,7x4X4E8agWghoTDdHrUfLV,Greco Beats,40,3207,0,
+431,14Izm4KQK293Mpv3cC159O,Incognito M.,31,3163,2,hip hop | political hip hop
+432,29UQ4GkesjYSQw1mdD63HU,Dj Omonoia,36,3088,0,
+433,1EXpoSpKElvsvgaRR6J9rV,Hades,34,3007,0,
+434,4Xr7ffaXgF2bvcq203eEpV,Dreamers Inc.,31,2675,0,
+435,7aHDFeKOQ2mgSGb8DTQf8Y,Billa Qause,40,2653,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+436,3vWjlM4etTdyUSATHjqp8o,Supreme,33,2643,0,
+437,3O3JrDqhfzJ6kOdvIEJwXK,Notis Mavroudis,33,2617,1,éntekhno
+438,0QJpkcih10A8oQ1QTRhSuG,Klelia Renesi,40,2601,0,
+439,1I6jIaNlrFpFIfQUvZbj0j,Darkest,36,2553,1,synthwave
+440,33FKoUeAEFuzVHGBd9IhcL,Mindeliq,44,2548,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+441,2BvJxRn2Azg6z4K0BBlr1m,DJ Cutbrawl,33,2327,2,hip hop | political hip hop
+442,3BkpSBxHlwbVX1KZtbM2Qb,Osore,37,2294,2,hip hop | political hip hop
+443,4B1FJEe1z2XCDKl9J9MS01,Herc Deeman,31,2265,0,
+444,2B07rkNvWrYxV4Ieh7F3Ls,Don Salva,32,2235,0,
+445,4Z2XCo0JFVkp4r2g4WvVi6,Nosfer,45,2080,2,hip hop | political hip hop
+446,1DENl6mSR2p9reWTKIn2o2,TX,44,2077,0,
+447,5vOOJjfjpS2gQ2dQtQgdmu,The Distance,38,2009,0,
+448,7I0sQFPGijT9YIl0UFVZfI,Fotiz Liberis,34,1952,7,balearic beat | chillout | chillstep | chillwave | downtempo | electronic | future garage
+449,4j3tjX98PWp21sE1XWIBt8,Danae,39,1881,0,
+450,6KYa46jd4bu7OeKBpW4rFJ,Konstantia Gourzi,35,1865,1,classical music
+451,0ryXG4cu4Ac81CojYsKcTL,Akylas,34,1832,3,pop | hip-hop | pop music
+452,565UjtVObRIa1hdNFUJajr,ARCADE,45,1809,0,
+453,4Ke4cWvHCmm8sOlCcaeOlu,Grandbois,52,1802,0,
+454,4m8Ii85JYC5nIAD9RYE8iL,ZiZZi,32,1743,0,
+455,1C6qFLllWO9MTwNH6lK9Cg,Bayman,46,1631,2,hip hop | political hip hop
+456,46L0pH2TWTjzpnWeYhOfZn,Solid,46,1563,0,
+457,2HLhHoQMUR8IgfwIvbYBFX,Zero 25 52,37,1538,2,hip hop | political hip hop
+458,3ShqiMOXBCKGGz3X8NvGrT,Mike,33,1535,0,
+459,1SlJJwJtVLy0X1RjfDTmVm,Kostas Livadas,37,1507,0,
+460,11fgryy3efAf6uY7OOzGDV,For3al,33,1414,0,
+461,0V9aJqbq6g0Kgjdyrtbw3e,TNS,31,1413,0,
+462,6e5TFHHFWLHjX82Vwacq6g,Mark F. Angelo,31,1396,0,
+463,3yRQ9atnRYWSky76tZyxeH,DDS,35,1383,0,
+464,7AWCiynyk49LeiJtMCEJUj,Andriko,34,1341,0,
+465,3G85NIbs2Vox1KYCguH62c,Dj Mode,37,1334,0,
+466,2UUloMjgTaoxRyWKK9mK0f,Panagiotis Margaris,33,1309,0,
+467,4V0ywNkd8Ca96rMNhAem0G,DJ Marvel,50,1210,0,
+468,35suEWtnNRmI0px9rJjXv9,Arthur M,38,1151,0,
+469,6ONMIIeGOgkflffHvKLe0M,Ayman,35,1135,1,laiko
+470,0xPSUaZQvwBlyQplbWPWwd,Pelina,37,1105,0,
+471,081tiewtqFki2X2zWMzQGR,BretBeats,39,1092,0,
+472,7MwVmuOcKgfX62hkXlf6QJ,DJ Gzas,47,1089,2,hip hop | political hip hop
+473,2c02E542VXlCrl2pkV9Z09,Άσαρκος Λ90Μ,31,1030,0,
+474,4jQg4HgcZwWkqh6evsctpb,Odysseas Ioannou,33,997,0,
+475,2oQftHHbzwW2lMNxh5W5iw,Ioannis,50,918,0,
+476,6aa97Q0vFs8ig7EocFDjQ7,Vangelis Christopoulos,37,908,0,
+477,7Ktyjh9YMAD3YZYF7pyHdm,Bobito,34,902,5,laiko | pop | r&b | pop music | rhythm and blues
+478,0lNfBIsR4PHDhcqyNd2PXw,WhiteShadow,34,849,0,
+479,4imUIlkV0mdCbhSPRMyclz,Kaist,47,677,0,
+480,2Wt4l7cu2A5QctQ04QCR6S,DYNAMIS,34,668,1,psytrance
+481,21zky5Q21cXOpPlec8XnM6,SPUDB,40,640,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+482,5KJRGPvZ4vizdn8Zm60ySN,Xjay,36,597,0,
+483,34E7XSYuJQGWpBlVQS0jkv,DJ Waif,38,526,0,
+484,3L4ffGkzeEsDSgLXUPaA0R,Dolos,31,521,0,

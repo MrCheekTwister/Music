@@ -1,0 +1,178 @@
+rank,genre,artist_count,percentage
+1,argentine rock,195,22.807
+2,cumbia,120,14.0351
+3,argentine trap,115,13.4503
+4,cuarteto,108,12.6316
+5,folklore argentino,80,9.3567
+6,latin indie,73,8.538
+7,latin rock,65,7.6023
+8,turreo,57,6.6667
+9,rkt,55,6.4327
+10,trap,42,4.9123
+11,rock en español,41,4.7953
+12,latin folk,33,3.8596
+13,latin alternative,32,3.7427
+14,tango,29,3.3918
+15,spanish-language reggae,21,2.4561
+16,guaracha,20,2.3392
+17,boom bap,20,2.3392
+18,punk,20,2.3392
+19,reggae,17,1.9883
+20,trova,17,1.9883
+21,ska,16,1.8713
+22,bolero,13,1.5205
+23,latin hip hop,13,1.5205
+24,neoperreo,13,1.5205
+25,bossa nova,13,1.5205
+26,worship,12,1.4035
+27,lounge,11,1.2865
+28,nueva trova,10,1.1696
+29,roots reggae,10,1.1696
+30,children's music,10,1.1696
+31,lullaby,10,1.1696
+32,mexican ska,8,0.9357
+33,organic house,8,0.9357
+34,progressive house,8,0.9357
+35,trap latino,7,0.8187
+36,latin pop,7,0.8187
+37,cumbia norteña,7,0.8187
+38,mexican indie,7,0.8187
+39,christian rock,7,0.8187
+40,christian,6,0.7018
+41,ska punk,6,0.7018
+42,folk,6,0.7018
+43,melodic techno,6,0.7018
+44,melodic house,6,0.7018
+45,latin r&b,6,0.7018
+46,melodic hardcore,6,0.7018
+47,lo-fi,6,0.7018
+48,chicha,5,0.5848
+49,progressive rock,5,0.5848
+50,hardcore punk,5,0.5848
+51,latin jazz,5,0.5848
+52,power metal,5,0.5848
+53,brazilian phonk,4,0.4678
+54,heavy metal,4,0.4678
+55,classical,4,0.4678
+56,rocksteady,4,0.4678
+57,phonk,4,0.4678
+58,tech house,4,0.4678
+59,latin house,4,0.4678
+60,techno,4,0.4678
+61,urbano latino,3,0.3509
+62,mexican rock,3,0.3509
+63,colombian pop,3,0.3509
+64,singer-songwriter,3,0.3509
+65,classical piano,3,0.3509
+66,jazz,3,0.3509
+67,cumbia sonidera,3,0.3509
+68,son cubano,3,0.3509
+69,folk metal,3,0.3509
+70,groove metal,3,0.3509
+71,jazz funk,3,0.3509
+72,metalcore,3,0.3509
+73,post-hardcore,3,0.3509
+74,downtempo,3,0.3509
+75,electropop,3,0.3509
+76,jazz beats,3,0.3509
+77,ranchera,2,0.2339
+78,reggae rock,2,0.2339
+79,bachata,2,0.2339
+80,chamber music,2,0.2339
+81,christian pop,2,0.2339
+82,hyperpop,2,0.2339
+83,electronica,2,0.2339
+84,vocal jazz,2,0.2339
+85,opera,2,0.2339
+86,blues,2,0.2339
+87,comedy,2,0.2339
+88,progressive trance,2,0.2339
+89,trance,2,0.2339
+90,hardcore,2,0.2339
+91,merengue,2,0.2339
+92,brazilian jazz,2,0.2339
+93,smooth jazz,2,0.2339
+94,latin afrobeat,2,0.2339
+95,dark ambient,2,0.2339
+96,celtic,2,0.2339
+97,celtic rock,2,0.2339
+98,medieval metal,2,0.2339
+99,melodic metal,2,0.2339
+100,mambo,2,0.2339
+101,tribal house,2,0.2339
+102,jazz rap,2,0.2339
+103,post-punk,2,0.2339
+104,dub techno,2,0.2339
+105,indie dance,2,0.2339
+106,freestyle,2,0.2339
+107,synthwave,2,0.2339
+108,electroclash,2,0.2339
+109,minimal techno,2,0.2339
+110,afro house,2,0.2339
+111,lo-fi beats,2,0.2339
+112,hard techno,2,0.2339
+113,reggaeton,1,0.117
+114,mariachi,1,0.117
+115,rock,1,0.117
+116,rock urbano,1,0.117
+117,chilean trap,1,0.117
+118,mexican hip hop,1,0.117
+119,soundtrack,1,0.117
+120,bachata pop,1,0.117
+121,drift phonk,1,0.117
+122,art pop,1,0.117
+123,popular colombian music,1,0.117
+124,folk pop,1,0.117
+125,manele,1,0.117
+126,schlager,1,0.117
+127,schlagerparty,1,0.117
+128,electronic rock,1,0.117
+129,nu metal,1,0.117
+130,rap metal,1,0.117
+131,exotica,1,0.117
+132,free jazz,1,0.117
+133,trip hop,1,0.117
+134,reggaeton mexa,1,0.117
+135,jazz fusion,1,0.117
+136,shoegaze,1,0.117
+137,pirate metal,1,0.117
+138,sludge metal,1,0.117
+139,space rock,1,0.117
+140,stoner rock,1,0.117
+141,deep house,1,0.117
+142,medieval,1,0.117
+143,breakbeat,1,0.117
+144,footwork,1,0.117
+145,g-house,1,0.117
+146,miami bass,1,0.117
+147,bassline,1,0.117
+148,uk funky,1,0.117
+149,uk garage,1,0.117
+150,dembow,1,0.117
+151,orchestra,1,0.117
+152,symphonic rock,1,0.117
+153,cha cha cha,1,0.117
+154,salsa,1,0.117
+155,timba,1,0.117
+156,anime,1,0.117
+157,darkwave,1,0.117
+158,experimental,1,0.117
+159,brega,1,0.117
+160,brega funk,1,0.117
+161,vaporwave,1,0.117
+162,ambient,1,0.117
+163,breakcore,1,0.117
+164,chillstep,1,0.117
+165,hard house,1,0.117
+166,stutter house,1,0.117
+167,acid jazz,1,0.117
+168,huayno,1,0.117
+169,tropical house,1,0.117
+170,nu disco,1,0.117
+171,epadunk,1,0.117
+172,russelåter,1,0.117
+173,hardcore techno,1,0.117
+174,industrial,1,0.117
+175,tekno,1,0.117
+176,reggaeton chileno,1,0.117
+177,acid techno,1,0.117

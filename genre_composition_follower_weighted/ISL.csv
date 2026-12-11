@@ -1,0 +1,54 @@
+rank,genre,follower_count,artist_count,percentage
+1,indie folk,3676058,3,34.0778
+2,folk pop,3582146,1,33.2072
+3,trip hop,2703008,3,25.0574
+4,art pop,2297748,1,21.3006
+5,post-rock,1986219,6,18.4126
+6,neoclassical,1435867,12,13.3108
+7,dream pop,1395389,1,12.9355
+8,minimalism,953262,3,8.8369
+9,black metal,231109,4,2.1424
+10,folk metal,219547,2,2.0352
+11,progressive metal,193328,2,1.7922
+12,electronica,190681,1,1.7676
+13,j-dance,181056,2,1.6784
+14,idm,175870,1,1.6303
+15,classical,174757,2,1.62
+16,classical piano,174757,2,1.62
+17,doom metal,153267,1,1.4208
+18,drone,148821,1,1.3796
+19,future bass,124529,1,1.1544
+20,emo rap,99068,1,0.9184
+21,chamber music,76146,1,0.7059
+22,cold wave,70422,1,0.6528
+23,darkwave,70422,1,0.6528
+24,deathrock,70422,1,0.6528
+25,post-punk,70422,1,0.6528
+26,pirate metal,66280,1,0.6144
+27,ambient,63345,3,0.5872
+28,lo-fi,60106,2,0.5572
+29,lo-fi beats,60106,2,0.5572
+30,ebm,57023,1,0.5286
+31,industrial,57023,1,0.5286
+32,sludge metal,43026,1,0.3989
+33,space rock,43026,1,0.3989
+34,stoner rock,43026,1,0.3989
+35,jazz funk,40677,1,0.3771
+36,jazz fusion,40677,1,0.3771
+37,smooth jazz,40677,1,0.3771
+38,djent,40061,1,0.3714
+39,math rock,40061,1,0.3714
+40,progressive rock,40061,1,0.3714
+41,neofolk,35127,1,0.3256
+42,dub,26835,1,0.2488
+43,dub techno,26835,1,0.2488
+44,minimal techno,26835,1,0.2488
+45,dark ambient,20987,2,0.1946
+46,melodic techno,19062,1,0.1767
+47,breakcore,18986,1,0.176
+48,vaporwave,18986,1,0.176
+49,nu metal,16176,1,0.15
+50,rap metal,16176,1,0.15
+51,rap rock,16176,1,0.15
+52,orchestra,10916,1,0.1012
+53,dubstep,5218,1,0.0484

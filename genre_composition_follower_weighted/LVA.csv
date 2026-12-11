@@ -1,0 +1,30 @@
+rank,genre,follower_count,artist_count,percentage
+1,phonk,196457,1,35.1467
+2,classical,151055,6,27.0242
+3,breakcore,111153,1,19.8856
+4,jungle,111153,1,19.8856
+5,speedcore,111153,1,19.8856
+6,chamber music,92530,3,16.5539
+7,tango,43188,3,7.7265
+8,minimalism,40417,3,7.2307
+9,opera,33590,1,6.0093
+10,orchestra,24935,2,4.4609
+11,folk,21611,1,3.8663
+12,folk metal,21611,1,3.8663
+13,neofolk,21611,1,3.8663
+14,choral,17009,2,3.043
+15,djent,15670,1,2.8034
+16,post-rock,15670,1,2.8034
+17,space rock,15670,1,2.8034
+18,electroclash,14131,1,2.5281
+19,trance,7737,1,1.3842
+20,neoclassical,3593,1,0.6428
+21,children's music,3417,1,0.6113
+22,deep house,2899,2,0.5186
+23,disco house,2868,1,0.5131
+24,funky house,2868,1,0.5131
+25,experimental,2332,1,0.4172
+26,lo-fi,1886,1,0.3374
+27,lo-fi beats,1886,1,0.3374
+28,afro house,781,1,0.1397
+29,latin house,781,1,0.1397

@@ -1,0 +1,1031 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,7y97mc3bZRFXzT2szRM4L4,Frédéric Chopin,75,3470884,2,classical | romantic classical
+2,0TMvoNR0AIJV138mHY6jdE,sanah,69,2976527,6,pop | art pop | indie pop | alternative pop | electropop | poetry
+3,6EB8VE9f7Ut6NOgviN6gDW,Dawid Podsiadło,67,2265157,2,pop | pop rock
+4,0MIG6gMcQTSvFbKvUwK0id,Mata,71,2160932,3,hip-hop | pop rap | electronic music
+5,7CJgLPEqiIRuneZSolpawQ,Taco Hemingway,71,1700862,6,hip hop | trap | hip-hop | trap music | pop music | alternative hip-hop
+6,0LX2VNf5w4iOHW1yyIqb74,Bedoes 2115,69,1620248,3,hip hop | trap | hip-hop
+7,2IHoZ3RrDJIikMRsYgHjhy,Kizo,67,1439612,4,hip-hop | pop rap | trap music | pop music
+8,4nPxrGG7k7aEKmNLsfX4cd,White 2115,70,1402944,0,
+9,1fxbULcd6ryMNc1usHoP0R,Quebonafide,67,1345381,3,hip-hop | trap music | pop music
+10,1Kjs5u8GQf6zCFdTj6SI9E,Malik Montana,68,1285807,1,hip-hop
+11,56VhOZOF6hwqrbNYwkmcsH,Sobel,68,1278372,1,hip-hop
+12,6QfFTZJHFSe9Xyes6DkAli,ReTo,66,1113690,0,
+13,0QR764k0D36npmTMWx5bft,Żabson,66,1079429,2,hip-hop | trap music
+14,1oxn6cQ37twQ7yGnlE3ETd,Oki,71,1067443,1,hip-hop
+15,462yq5vpZnO172v3nK9ibv,Paluch,62,1021205,0,
+16,7v49oVVUhvIQG5EK0jkcF7,PRO8L3M,70,937031,1,hip-hop
+17,0Wi2fADbhwXlPUWxBmzo99,Szpaku,69,921055,0,
+18,0AEQNlJAZeghMaFyIYfrQG,SB Maffija,60,875889,0,
+19,1silJqJQfrrZNFvWWjAyhh,Tymek,63,862878,1,hip hop
+20,5GwdnlZaSwKpHmjcAijATP,Smolasty,57,805524,4,hip hop | hip-hop | pop music | contemporary r&b
+21,5vgHNLPDrYD3hztA8yKoxP,TACONAFIDE,59,779207,3,hip hop | pop rap | hip-hop
+22,0PkkQfDUJZuR2PcQ6uEV8j,Lady Pank,59,751779,2,rock | rock music
+23,1yq2JzsqbzFbJ1B7wGOXLc,Young Igi,66,744573,4,hip hop | trap | pop | trap music
+24,0I7VmE5LkRmWoHltutTUh9,asteria,65,735672,1,hyperpop
+25,5CkZIA3WpaEFxp0wSjMzRI,Young Multi,60,698095,1,trap music
+26,1MK0sGeyTNkbefYGj673e9,Behemoth,52,682837,4,black metal | blackened death metal | death metal | metal
+27,3U5Oag04Yl2WnvPULOlsMD,Kukon,66,678289,0,
+28,16UXmC2zY5ECiptfegWxFQ,Perfect,55,674103,0,
+29,1T4HxOYolAEb5PadIVKdWZ,Gibbs,73,673675,0,
+30,2ufQfSFDFXfMS7MEMzdGZE,Białas,63,659687,1,hip-hop
+31,0tdKRrbItnLj40yUFi23jx,Daria Zawiałow,63,655366,2,indie pop | pop
+32,3txlfIcKCNrKk5bJw1er3R,Kali,62,610467,0,
+33,4zvO09rVUIVTeALhs6xLoB,Otsochodzi,69,589806,1,hip-hop
+34,2TRVhYMkHV4jwB92R3McaS,Sylwia Grzeszczak,59,587725,0,
+35,0iBTVnJ1Sff92zCDujfvyJ,Young Leosia,65,574347,3,hip hop | pop | pop rap
+36,5ADo6yIOeD8LJglejYcuen,Dzem,51,572409,1,blues rock
+37,66NiiFgb74HLBN1A5ylO5t,GENZIE,55,564038,0,
+38,4waORdvuFnffJPrj784KeG,kets4eki,65,537600,6,hyperpop | electro house | electropop | eurodance | nightcore | hands up
+39,7uWyXPJ04ihdQdYGGw3xVV,Guzior,62,537496,1,hip-hop
+40,43yekIowVCHkR6TGGg9gSp,Jan-Rapowanie,63,517925,0,
+41,71tiWMKZ5wpl6E0BdwVQza,Blacha 2115,59,501966,0,
+42,5ic8bWWvZHWf0dDBi9ThNk,bambi,70,501566,0,
+43,6PE9YfygcKpsaMOqiBx6JG,Męskie Granie Orkiestra,61,500028,0,
+44,11ohMXkA2KIq5F1DoWH2jj,KęKę,58,488542,2,hip hop | hip-hop
+45,4z93wkjfGntA0XFqnv4wj7,Pezet,68,474071,2,hip hop | hip-hop
+46,31KykqmaPRWmV8PMHgWdE3,chillwagon,51,465354,0,
+47,53l3yjX8ITilPIlCRsVKEB,Kwiat Jabłoni,56,464310,7,bluegrass | indie folk | indie pop | pop | contemporary folk music | bluegrass music | pop music
+48,20akE7sZUTpZSC78lPhqvt,Cypis,58,463811,0,
+49,4rneSQYWhgIT9pMX2NwpeM,Ekipa,46,451107,2,pop music | electronic music
+50,3rnzk5HZE15IjAp0yiP41m,2115,55,434292,0,
+51,2r4agJg5M8a7lNJLIiLBNN,Paktofonika,58,433167,1,hip hop
+52,52XMlxvCIzmiNkzSqEw3Uv,O.S.T.R.,56,427856,4,hip-hop | jazz rap | alternative hip-hop | political hip-hop
+53,1fZAAHNWdSM5gqbi9o5iEA,Chivas,66,426421,0,
+54,3Mnrb43jb3hiASpyCvaZpy,Qry,55,423791,1,hip hop
+55,0hwjSlN7w3WWQY3mLdogAC,Dawid Kwiatkowski,53,420003,0,
+56,1Sdc6ySbIvzO0X9vbyHzWm,Ogryzek,73,397599,0,
+57,4Q3xLVaD2uBZGVxmCYuSkt,Kabe,63,362050,0,
+58,4MiKufcWLuX6KDLzqhUgQD,Maanam,53,361330,4,new wave | pop rock | post-punk | rock
+59,1FdfWn1DrRwWDtRK8faYKY,Zeamsone,58,361041,0,
+60,2GzZAv52VCMdVli7QzkteT,Kaz Bałagane,68,359134,5,conscious hip hop | hip hop | pop rap | trap | rapping
+61,0wm6v5GU6VbR1wtsm0YiTV,Słoń,61,353545,0,
+62,3sntDD4Y2K97qvDq3GPqZ5,Myslovitz,58,351500,3,alternative rock | pop rock | post-britpop
+63,5AmZdY72O0NVE0XxWdMfxv,Wac Toja,56,343300,0,
+64,3sW41aChSc5bBow0Folc1S,Sarius,55,338262,0,
+65,4NkE5k5xSRm6eVE7vMhqD6,Happysad,53,329369,4,alternative rock | garage rock | rock | rock music
+66,7J0bNA0LwyFpnuHjFGuOhX,Ronnie Ferrari,49,326339,4,disco polo | folk | hip hop | techno
+67,19zuiWthJYU6FCqnV4mJYC,Kinny Zimmer,58,322440,2,hip-hop | trap music
+68,03FgbE2vKKVEFBFHi8IfJG,Chada,51,318438,0,
+69,5NmRijhUHZnaADekOLcOyl,Avi,63,313890,0,
+70,14YzutUdMwS9yTnI0IFBaD,Hania Rani,59,305147,10,modern classical | ambient | electronic | avant-garde | classical | classical crossover | contemporary classical | experimental electronic | neoclassicism | new age
+71,7mC8Nb2rN3hM0v0bpxaMzL,Kartky,53,302278,1,hip hop
+72,5Kuxl5ZenCl9fYzmtin6ot,Sokół,58,293351,1,hip-hop
+73,5QWz0kPELXKHSiINe7mFjX,Mrozu,60,290991,5,pop | hip hop | r&b | soul | pop music
+74,3QrpmDKMmvcSUTHH8xED93,Kult,54,289446,7,rock | acoustic rock | alternative rock | pop rock | post-punk | punk | indie rock
+75,3RJrimoFyTK3SoTF4TaDSA,Skolim,59,286112,0,
+76,0WDJa0qnagyOnMaiD26wht,Kubi Producent,67,280921,1,trap music
+77,4tZpdFSfE7mkuwlWM2Y5f3,Mortal,49,278463,0,
+78,6aGmKxXoKrSdovRUn8MBhZ,Margaret,51,276209,2,pop | pop music
+79,0Gk98lHv6LlqbWPwdMiga2,Paweł Domagała,43,275045,0,
+80,24YUNOEuu3kf4OOtC8cQE5,6YNTHMANE,59,273845,0,
+81,0ZXDvZqBzwZLsHRXhuTbpR,Cleo,48,269343,0,
+82,5I8Y0U8doFLVCsSY88v4Vh,bryska,46,268865,0,
+83,1U1eSs7M2ENf09cDx4lavK,Krzysztof Zalewski,56,261182,3,pop | rock | pop rock
+84,17MbhJOaaPHuWnRaWU9xkc,Decapitated,46,259758,4,death metal | technical death metal | metal | brutal death metal
+85,2s5DSt9VBNzAn2TbtDHzFZ,Vader,42,253012,2,death metal | thrash metal
+86,7FwxJtVorL07N6kbqmkPr6,PlanBe,53,246404,1,hip-hop
+87,1FIoGhkDJAWOqXT1I85GRC,WERSOW,44,242540,0,
+88,4D22jVMhvZgzvt8Hh9AcKY,Brodka,54,241733,2,pop | pop music
+89,7008bv4QLo6eziuxszbjqO,Ania Dąbrowska,51,239539,1,pop music
+90,1vQskqJ0T1gttXzjpcPff3,SKUTE BOBO,41,237603,0,
+91,2L14uYIQePr3ZEutb6feZz,T.Love,48,230509,2,rock | pop rock
+92,2RIWb22QZmud0Ik6Ad7dS1,Kuban,65,229564,0,
+93,5IQZA1dxUd3Qv73mHNln59,Peja,53,228795,1,hip-hop
+94,1SKeSGQ3LMHYCEgqFGvJbE,Krzysztof Krawczyk,50,226850,8,british rhythm & blues | country | dance | disco | funk | italo-disco | pop | tango
+95,5yjbUO1Jocui7RKE30zfLT,Riverside,44,226356,2,progressive metal | progressive rock
+96,5zGmfucY4y53SMOp3lAzW9,Beka KSH,47,223886,0,
+97,070tdNOiP3pIsGlqNfVkG3,Bonus RPK,57,221864,0,
+98,5XGkLMcwitYFdwroktQs7o,Vito Bambino,62,220924,5,hip hop | pop | rock | trap | alternative rock
+99,68EJE3Q7SkpKvCUotVVthY,Budka Suflera,49,217660,1,rock
+100,3ClL18AtCAPwXVT6mUkBDN,Kaśka Sochacka,62,216978,0,
+101,0MGE7m2KV6Db6jOZFy93aD,Marek Grechuta,48,215954,5,singer-songwriter | jazz fusion | sung poetry | progressive rock | symphonic rock
+102,2aDaFARm4U9hf5DI9Fhbnh,schafter,59,215855,5,hip hop | lo-fi | hip-hop | cloud rap | alternative hip-hop
+103,4DXXg7xzgKAEYeFhh9wAtk,Strachy Na Lachy,52,215298,1,alternative rock
+104,1hxJUOxvX3SXaVYz4qaFyM,Wilki,51,213984,2,pop music | pop rock
+105,0lKCO7SCRiTCS4ZEU6l1zx,Sarsa,51,213174,2,pop | pop music
+106,3z5O1IzrnIQfWHAMuQEeZB,Hey,50,207481,1,rock
+107,76Uu7lnLuTOmH2eZsKZTan,Kubańczyk,53,206595,0,
+108,5xT1vs5QIozPsaUdUC5UjC,Hemp Gru,47,206483,0,
+109,79b4a4Bg30Y0RlO5de5jni,Alberto,56,206224,0,
+110,7kaEEK2cQh07aEfEEBd4Hn,Donguralesko,55,204441,1,hip-hop
+111,0kh9Gvy9lGZsq84x7I37DC,Beteo,56,203070,0,
+112,7l1IUcuGTEXMuD1aN3wFqw,Ralph Kaminski,48,202613,1,pop
+113,2wmdMX0w131ZumU30P5WZH,Artur Rojek,52,201796,2,alternative pop | rock
+114,4NtiLs5NpjgZDHNBEMbjKz,Popek,50,200724,0,
+115,2G8IXlvZR5PxsMAAg2ZG40,Yung Adisz,58,200422,0,
+116,0c5F4dAWCo7429DSHz0IhE,Przemek.pro,50,200076,0,
+117,61mjebytLODtxAOS9ULCmb,Jann,54,199920,2,pop | synth-pop
+118,3bS0MLzGAoO6lLUy7gguHY,Fukaj,59,194723,1,hip hop
+119,1FubVLCTjZx4PEEuWMrO5K,Palion,46,194411,0,
+120,3FQiN6DM4NiLN3T0wz8t2Q,Elektryczne Gitary,48,191172,1,rock
+121,1MZ1TtfmzMHEYIlynXsr1a,Gedz,54,189779,1,hip-hop
+122,3gm9b6AeMf2eGQTLashkDt,Deemz,68,189360,0,
+123,0kKd8tAFuoSpZ3zXe5vgkH,Hi Hania,43,187803,0,
+124,3Gln8Jmda3Nb94qAMPyn4A,Doda,51,185537,3,rock music | pop music | pop rock
+125,0lUa6o7QrvyJKszdaBnoAH,Republika,42,181754,8,acoustic rock | alternative rock | coldwave | new wave | pop rock | post-punk | rock | rock music
+126,77ie7EUxZYh8rjBIUC76S1,Julia Żugaj,40,179784,0,
+127,15LsRgSmN0t8VLcsUFYW5J,PATRIARKH,41,178536,4,black metal | atmospheric black metal | russian orthodox liturgical music | doom metal
+128,1jZNTB1uy71babTxJFEryZ,IRA,44,178091,2,rock | rock music
+129,4lS1f07YGBEKA9ai638UbU,MASNY BEN,44,177671,0,
+130,0V6p8nX4l2BQ68bjrZ4EPf,Kazik,44,176837,0,
+131,2t3aJxThQrMWaNJgqjMcU8,Lanberry,51,176255,1,pop music
+132,5UUsQ38YTugFjdLX82IDAE,Kamil Bednarek,52,175944,2,dancehall | reggae
+133,5iM4dDbBN6a4OqxKPuxgS6,Major SPZ,55,175105,0,
+134,4WNxiqxAHcXWK9jWdevCIn,Zbigniew Wodecki,52,175028,2,pop | soul
+135,3yCRvilOBzRkyxOsOi4tsR,Viki Gabor,43,174856,2,pop | pop music
+136,6VDUKPL50LjK2upB0R3SXE,Niemen,38,174345,6,rock | art pop | beat music | pop rock | progressive rock | rock music
+137,0qibngGI3EFCen6abY5hqY,Pidżama Porno,50,173574,2,punk rock | rock
+138,2UTeT9IOjc4x9MeQWA0Hrx,Kaliber 44,50,173272,2,hardcore hip hop | hip hop
+139,5Dhx2Dt5jkQDTORznqwjo0,Enej,53,171513,0,
+140,7afPAbg5jb45KFUSnHIMFG,Lanek,65,170263,0,
+141,2DhJauCHKgwVilZO9A8og3,Natalia Szroeder,52,169740,1,pop music
+142,6iqDK7aHVlwGGgPmcdSK5L,Tribbs,64,169232,3,dance | hip hop | pop
+143,1KyVviwmYP83FyOApt86K0,White Widow,61,168950,0,
+144,6Hf4rmzz9xnmrAEHS7zpY4,Sobota,47,162293,0,
+145,0CEw36eWG0dYKCXOX8eUoO,Agnieszka Chylińska,52,161763,6,rock | rock music | indie rock | pop music | indie pop | electronic music
+146,1ckVZCWKKoeh5GhtidoU4D,Bajm,50,161308,1,pop rock
+147,1nEmAvnOKMBYCziZQNb5B4,The Dumplings,41,160965,1,electropop
+148,3DPog7Ux8hRgsTWdlFDl7v,vkie,64,160858,0,
+149,2hbkBlGBgvJkC3tpUn9w4C,Mgła,42,159921,3,black metal | metal | depressive black metal
+150,7ChbI909duz2evHDqsYsSa,Grubson,52,159408,1,hip hop
+151,2F7PtF4lRVIufJd6Sjud71,Marcin,50,158253,5,flamenco | indie rock | nuevo flamenco | pop rock | math rock
+152,1SgvZBHUHMBqZe7PieKJxG,Roxie,21,156402,1,pop music
+153,1KJvuZHmkpnrjIyTLhhwpb,Solar,54,152361,2,hip-hop | freestyle rap
+154,2EJzUdaDAwfqcjpQcRAYdQ,Bitamina,45,150663,0,
+155,4wck1fvaBpmJNFaeDT1Laa,Czerwone Gitary,44,148421,3,beat music | pop rock | psychedelic rock
+156,0MaSZtK5rLCLPbMNdWQIL9,WWO,47,147120,0,
+157,5hqRsNHDZH1jHzI9LgxFRZ,Filipek,49,146631,2,hip hop | hip-hop
+158,2XsHanVw1onfSpTECII15X,Kacperczyk,58,142089,4,dance | hip hop | pop | rock
+159,1JsnraXeS2KK3dgwNR9ARf,B.R.O,45,141182,0,
+160,0VpXPTuw4wRvor9ZZq1hbB,BARANOVSKI,44,139772,0,
+161,0GykMtlKoc68Hj2jwZLXul,Nosowska,52,138217,1,pop music
+162,5N1GUHhFMRFFgMTjSOJDb9,Arthur Rubinstein,50,137887,2,classical | classical music
+163,5Q5WdRs96HgbxdVIfhHqt2,Borixon,48,137545,0,
+164,7HhC70MoKQYjd2lnF5Znhs,Oliwka Brazil,42,137132,2,hip-hop | rapping
+165,7jr5OpV6K3nyqwKbbwcYR3,Polska Wersja,50,134610,0,
+166,6K02Q2fEVl7WMmMqN85tIc,FRIZ,38,133951,0,
+167,5RGAUCWFZyymaMSAZJeice,Abel Korzeniowski,56,133905,0,
+168,5ON4u1xPXV7o5j6Spn0MKF,Kombi,42,130684,2,synth-pop | funk rock
+169,4TqlcgMFDryY96KWcvrhTv,Seraphine,51,129918,0,
+170,02Yk29Tllx7M1saf5PiAPo,Bartek Kubicki,50,129483,0,
+171,40jfFExOeNfuCWdGsr0stM,Gang Albanii,47,127779,0,
+172,67VM1TW9hWE9hlVYcmioaH,C-BooL,47,127726,1,electronic dance music
+173,5F4kzxLTvnEhhxRhvUHW6o,Sitek,44,127543,0,
+174,3FJhd0PPO9EhFYPYXRzluk,ZBUKU,49,127218,2,hip-hop | freestyle rap
+175,2JN7EU0IQBx2cWaHh23Mfm,Grzegorz Hyży,46,127086,0,
+176,4Oy0tTQfhCKKaBPkQJhZHK,Małpa,46,126284,0,
+177,5qpRZGcyFKPkQqecBMZ1wz,Kamerzysta,39,125194,0,
+178,2QhdFVWTX2oEpTJjYm8iv0,Anna Wyszkoni,45,125096,1,pop music
+179,28WXX79U4jzq1kfjx5QXPy,Opał,65,124866,1,horrorcore
+180,1s4U0KH826DemEVZgc4Iuu,Małach,48,124731,0,
+181,44FnIf8PhG6EQRIoENsXu3,Janusz Walczuk,53,122891,0,
+182,0YYxsW13yGiA2e80fu4VIA,Fisz Emade Tworzywo,48,122355,1,hip hop
+183,3mkFxndIYT1SyZg9hGcFkN,Lao Che,43,121877,0,
+184,1KoIf5DUkzaITPCCKAhgKe,Kacper Blonsky,37,120703,0,
+185,2TyQ1OI79kcdS0CLsNb3Ax,Adi Nowak,48,119342,0,
+186,0x4xJCGDyTlKr47RF2WXzu,Trill Pem,54,118534,0,
+187,2f0ffZ1gPxazVKo0TossWj,Natalia Nykiel,47,118149,2,pop | pop music
+188,726tAAHoBnNpFvjHLZHsN4,Miszel,56,116524,0,
+189,3LuYfF9A3UhXY4xqQkXjJ7,Trzeci Wymiar,48,116014,1,hip-hop
+190,1efYxTvCNTpqYqfiEsxawq,Jacuś,53,115392,0,
+191,6FPVb2p8k4LiX5VnOcnGWq,Rogal DDL,50,115286,0,
+192,3nVSvjNTDZJY9VTJ9Rd5UR,Zeus,43,115231,1,hip hop
+193,5k96hVqrpJoo0zmlVggVzv,Louis Villain,65,114353,0,
+194,1S9WnjiTrLaqPCJ8gWSWWq,Nocny Kochanek,50,113879,2,heavy metal | rock music
+195,39lKxb2ZHaygwUTthI92SS,Kacper HTA,58,111185,0,
+196,4lmMkf4tLyEKBslusiNZdu,Aleshen,58,108756,0,
+197,2h2nL9Hk4GQNcFm7fYV5ck,Fokus,42,107470,0,
+198,38iqZSGa2pvToKrMISU8g1,TEDE,53,105959,1,hip-hop
+199,46REMeONa7gBl4h2CIdO7Y,Boys,47,105953,1,disco polo
+200,2FTm53gPBRcAedc1rIFYn8,Intruz,48,104057,0,
+201,0Jl6TFKAJR7zIv2kvA1RNf,Patrycja Markowska,42,103993,1,pop rock
+202,1IYFJPQcbXYjgkyebYs1w6,Maryla Rodowicz,45,103947,4,country | folk rock | pop | rock
+203,5G2bin17kewcOvJbA5MHWx,Slums Attack,52,103550,1,hip-hop
+204,1MrKvFb6ie6bTXGpSEYx0g,Edyta Bartosiewicz,51,103406,0,
+205,6zKeUUQLwOtJf15g1OovdE,Big Cyc,42,103224,0,
+206,2Qk1uZpDnwDozHdxmB0dDx,Kleks,56,103192,0,
+207,7JFi4ROpWvJU9ZMmHn8Yp5,Mikromusic,43,103115,2,pop | trip hop
+208,1EIiX3fde2dGnFkYH3527s,Świeży,37,101321,0,
+209,60afMnL1mSfYcDUL39pAvf,Domowe Melodie,40,101246,1,lo-fi music
+210,2btodWRF2aoshNisaYZhMc,mgng,40,101012,0,
+211,6PcYcDQ7UCL4U5PopumiWY,Diho,55,100889,0,
+212,0zzP72k8pbLySGH1TPUZW8,Fagata,55,100722,1,hip hop
+213,6VKh8iOViFBI7R8Bb9AilZ,Kasia Kowalska,48,100266,2,pop | pop music
+214,5QQGdYIcd5A2PRcG42eNdQ,Rusina,54,100084,0,
+215,0EPzUAW8kwuPedmmVP6n9S,Deys,49,100029,0,
+216,41OErJWZbkNcNzYPoy0PWJ,Belmondawg,55,99707,0,
+217,4pAgH7ZVMfeEqm11iwwYjA,FalKKonE,48,98886,1,metal
+218,4QYitR7yrCaf5CLQ09hX1m,Bletka,61,98387,0,
+219,03KLzHVK6la8dVop1iVI5x,Natalia Przybysz,44,98077,0,
+220,2fpZqYlKXdf4A7AFZbbji9,Dedis,48,98008,0,
+221,3cBLJizprytrMpuFbnRnaE,MODELKI,57,97902,0,
+222,6Lf4vAUaFUR2jAsybC7cGV,Roxie,53,97876,1,pop music
+223,1sUtQyqYAxG0JBYX1GSxxU,TPS,48,97815,0,
+224,3aMZqYBkJSpuNf0dWA4C4V,Lombard,28,96845,1,pop rock
+225,6DMuRVdgTNmZCYRlekKWvO,Łona I Webber,48,96573,0,
+226,2HRF1rQF94wr5xbwQmPfg8,Monika Kociołek,42,96346,0,
+227,3eXp28Gf4fOTq0HH1wK2ul,Siles,42,95626,0,
+228,1W7atmONNi0mHTarzGEJMz,Ganja Mafia,45,95333,0,
+229,1HX9uYVwH6HHGyE8xSgtUD,Julia Wieniawa,56,95265,2,pop | pop music
+230,36PWgNPTOch41BGIEPTY3h,Piękni I Młodzi,53,94753,1,disco polo
+231,4RoVw3AbSvjr1KFpzjBZgA,Josef Bratan,50,94593,0,
+232,5FTwCviPCdkI7xBNsx4PW7,Kombii,45,94374,1,pop rock
+233,0ML3y0iBY1nq7HWAWP0EFm,BLANKA,45,93769,1,pop music
+234,2FtYzWBUVhZ2vfy8S207Zf,kuqe 2115,64,93644,0,
+235,6XdnqaETDFgrNMaeYmUx55,Varius Manx,45,93504,0,
+236,0Y0MpkBrGD02Cx3Mmhfa9I,Obywatel G.C.,43,93484,0,
+237,4vANIRmGaClLxlTLd1rr1R,Epis DYM KNF,48,93277,0,
+238,32ojq4MJxHtYDXaeb1LIzm,Anna Jantar,46,92406,1,pop
+239,6cAstWrYVb1BxHyRQJJskF,be vis,42,92204,0,
+240,1DjrwkyosB44sfSdm6fT6O,club2020,53,91679,0,
+241,5GTjrNnnlOPxOgi3JAW2Eq,Mela Koteluk,50,89783,2,indie pop | pop
+242,1gfxO9EsNea8tyDzrHexdp,Waima,56,89365,0,
+243,7y1hO3QeftnOJmWCbzeZav,IRyS,43,88544,0,
+244,7mlwqVTcj8bEk17NVEXfTK,Kaen,46,87617,1,hip-hop
+245,1gvmVN1i1F9MCzRW2ycCYN,Pokahontaz,40,87157,1,hip-hop
+246,3LnV4Ef0wfc2ATFF4IAW5z,Michał Szczygieł,46,87014,1,pop music
+247,5PJKbcbs3gm5tdePNo2eZX,Asster,58,86976,2,afro trap | trap
+248,4wJtkZRfieBICxs8onRjy6,Łobuzy,52,86675,2,disco polo | pop
+249,5P6XNi1r4QRmhacZ14sGw4,Rychu Peja SoLUfka,38,86625,1,hip-hop
+250,6vIPbNGbwdrg7LSpz4V2QX,Urszula,44,86131,0,
+251,509dS4Q0EfUQuG7KvaSsiz,Zdechły Osa,52,85857,0,
+252,4x2dSjOKPB7f2S5moqNGtV,PIH,41,85200,4,horrorcore | hip-hop | hardcore hip-hop | political hip-hop
+253,3gGbSXSwHWmrUBIG9IUAau,Zbigniew Preisner,46,84872,1,classical music
+254,4NvUzGnIZ4z0sSD4bnX3zi,OG ENZO,56,84283,0,
+255,2uxD55T4gdYlDMGcGtxmMP,Kazik Na Żywo,43,84244,0,
+256,07vycW8ICLf5hKb22PFWXw,Marcin Przybyłowicz,59,84123,4,dark ambient | electronic | folk | instrumental
+257,1CEONobXawu0XPgPhgTD5a,Dwa Sławy,54,84017,2,hip hop | hip-hop
+258,6flsK6BZEkCqoz4t3M4oeV,Sara James,48,83453,1,pop music
+259,5kL0FLCWlo2xLmyRI68bW4,Lunatic Soul,35,83186,5,progressive rock | art rock | crossover prog | experimental music | electronic music
+260,3sYr49vFJ6BPZnV5Ky1PLH,Andrzej Piaseczny,42,83150,0,
+261,2oRTLExi1ct74cVtfAwfhV,Gromee,41,82839,5,alternative dance | dance | electro house | pop | pop music
+262,3EXfNuPuR3OFEdlyoSutcG,Sikdope,46,82665,0,
+263,2us3I6vBlyMnrTztfFBaEl,Pięć Dwa Dębiec,44,81925,0,
+264,569FdhHZfMXaaCkF74Ok2x,Łydka Grubasa,45,81556,1,rock music
+265,3zhMQz4U8XeOPq1Nphrd6a,Me And That Man,36,81315,11,blues | country rock | folk | blues rock | country | americana | dark folk | folk rock | gothic country | rock | indie rock
+266,3BroLrMp9Q01yOnhLn9qxX,Miuosh,48,81042,1,hip hop
+267,6duZcnErFKn6m2kGyCAVhY,Arab,38,80289,0,
+268,2OFEXARoSZyZLR6S0oV2R7,Tom Swoon,35,80012,3,edm | house | electro house
+269,22lnnGKlaDxk8sfzCNRJuA,Diviners,49,79417,0,
+270,6e14dV47cVGbpJqh1SNyFX,Edyta Górniak,43,79384,3,pop | soul | pop music
+271,1rPf3UFQ9PzH7MafzfHTnG,TWISTED,56,79358,0,
+272,6gG1FOW5CoylM7858JYboD,Piotr Rogucki,44,79305,3,pop | rock | rock music
+273,0GF5CJ7nKXsMTiWHK4ZQJN,Beata Kozidrak,39,79266,0,
+274,2v295z585SM68pluEKXKSM,Kayah,57,79125,3,jazz | pop | pop music
+275,0bRV6QPqD18yNy76IeBr10,Ich Troje,48,79069,1,pop music
+276,7Ft8vHNJaxWX5n2Efkf2Iw,Maciej Maleńczuk,46,79031,0,
+277,0dJ5KNObzuV2aK76ucVV1l,Laboratorium Pieśni,44,77725,3,folk | white voice | contemporary folk music
+278,3sClSTI7akzD5ndUSCRGuN,Wiśnia Bakajoko,51,77155,0,
+279,6nw34R9syixLkjmcxr9qWK,Stare Dobre Małżeństwo,40,76482,1,sung poetry
+280,2bJ904AqmK8LRH9fGShlQM,Maria Peszek,37,75867,3,alternative pop | art pop | synth-pop
+281,3O9bFJBTRddC4HOsZixhuw,Farben Lehre,44,75672,0,
+282,3FG9apUVqIpXjhA9soXhgf,Grammatik,41,75122,0,
+283,2kJ63OVxHAPMMu0AfKa22d,Bonson,48,74240,0,
+284,4y484bkOThTJopbKXdp3qC,Mesajah,42,74016,1,reggae
+285,5gSWboNBgJZ060m1r30Xmg,Julia Pietrucha,39,74012,0,
+286,4E8L0A5xtDhcMaeBO7p0eg,Bovska,41,73779,0,
+287,1eDsBeoJTwrs7P7KiF0IXl,Sztywny Pal Azji,43,73614,1,rock music
+288,2fcIazWMq5XONzkuCwSSEr,Oskar Cyms,56,73377,0,
+289,55bqpWJMazkqj8A3iziuuF,Kobranocka,42,73050,0,
+290,7G7Cn1swPVhPV4V3PNNXP1,rów babicze,62,72706,0,
+291,0BBB9DjvskQV0oReJMxTP1,Jano Polska Wersja,53,71657,0,
+292,3QzCLiXmrHKt345V0NovaU,MiłyPan,53,71412,1,disco polo
+293,30HgsjsOObH4cjFMuQgqkw,Ewelina Lisowska,46,71360,2,pop | rock
+294,16TsNPlesuA1R9kPLS6nta,Favst,66,71206,0,
+295,3B4XG3HanBgkVOybc89Q3T,LemON,47,71113,0,
+296,4ZA66hsvIPVsSelQsobJ0B,Cheatz,53,71001,0,
+297,3G54kKR2IdE4t5TXrs2Y8K,Video,49,70493,2,pop music | pop rock
+298,5mlPiCqcoz6pDrRj90xbJ2,VNM,40,68782,1,hip-hop
+299,5rDWHA1JYXY31soG6Os9cY,Czesław Śpiewa,35,68735,2,folk pop | alternative rock
+300,4JbGNRHZzUZLWOWMTIXRdw,БАТЮШКА,34,68683,3,black metal | atmospheric black metal | doom metal
+301,5YLKYYoMNiA0VoOsSeA0Yy,Jakub Józef Orliński,41,68216,3,opera | baroque | classical
+302,7sYIwdHZoqVUh6i58SJrmx,GOLEC UORKIESTRA,46,68104,2,folk | folk rock
+303,3JeiPezS6s99ewTUkT5Ghs,Płomień 81,42,67608,0,
+304,6I5JdHLVup9pIjn9g5K20N,Igo,58,67184,0,
+305,5tYqFEuFELxnJZgGmmsfSh,Catz 'n Dogz,44,66849,1,house
+306,0xVBX4GFwLIjvIb5sQXwY3,Bezczel,41,66841,0,
+307,3HmvAXONzbbfk15Lu0VRw0,Sławomir,46,66440,0,
+308,0mGMdkeDynbGXSVd0PY8Oq,Shellerini,47,66410,0,
+309,0qp4NhoMGGrzCtWu4CkEsE,KSU,45,65958,1,punk
+310,3AU8FAva0w5qdrf5IVu620,Ten Typ Mes,44,65801,3,g-funk | hip hop | hip-hop
+311,0fK8tIJvuUipbExfySWTVb,Pusher,53,65205,0,
+312,1qllVSlovgjppXcIGG7phc,De Mono,37,65160,1,rock music
+313,7rRsXnU1mpJwuBNMwH0Tsn,Dj Decks,49,65006,0,
+314,6EtPFq0WhAq7kzcryE23b4,Ania Karwan,41,64832,0,
+315,2L5NIiBRiidSecXHHTB1Hm,Szczyl,48,64602,1,pop
+316,0244q9rIqAIzBFXKNNRN6O,Ryszard Rynkowski,39,64546,0,
+317,2GH5uRMxmuAWn90B8DEZU3,Pham,47,63903,1,electronic
+318,5bQZCiENsgmW4SvUOc86qI,Grzegorz Turnau,54,63643,1,sung poetry
+319,4U3Mh4fpzJb7XD1CR1ZbDx,Mery Spolsky,40,63470,3,hyperpop | pop | rock
+320,4K8wRpyAE3Cwq4q5Jpgpdh,SVM!R,57,63143,0,
+321,51GeNlazymktHPTNn8aEyn,ZetHa,47,63016,0,
+322,2FBmYj55zZwng9GlsCCn9j,Włodi,48,61323,0,
+323,7dlH4L7i8CtRUZMQDSuXqH,Hubert.,59,61042,0,
+324,4vATWjWf6AYUj0tyKD6sDM,Percival Schuttenbach,51,60826,3,folk | folk metal | medieval
+325,43wuPaPcZVMJQWLRaPR4Yz,Krystian Zimerman,51,60373,2,classical | classical music
+326,7wljsIwScBNShUPFULDCB3,Jamal,51,60182,1,ragga hip-hop
+327,6WIjuTnfwFnp9GAU8dIMrU,Kaczor,36,60001,0,
+328,3JIRLDbCJ55I5nevDYiasK,Anita Lipnicka,43,59708,1,pop music
+329,7AaIefldjBlsC5GD4RMyvY,Poparzeni Kawą Trzy,43,59657,0,
+330,3KK1cO0sCWl01U14rS7wwN,Julia Rocka,43,58699,3,electropop | pop | singer-songwriter
+331,40KrdFUYJgw31acL5TH9zD,Baciary,49,58306,2,disco polo | folk
+332,3qb0oGqshqtUmp7AMfKoZi,DR. VODKA,45,58215,0,
+333,1ADzqaqcbKegWHVOzRecNw,Defis,53,57718,1,disco polo
+334,2X2OaPjiLVmwNtnldiUcyS,Daj To Głośniej,49,57427,1,dance
+335,3e8V8NqZf6jsUjDEI6rwst,Majki,55,57052,0,
+336,0D5kXlS7UOApMpTyuSrFAW,Luxtorpeda,37,56945,2,hard rock | rock
+337,0FlpBojQwomu07ckcyz3wr,Clarx,51,56555,0,
+338,6ZNzdFWBlmXZ6PqHuV72bg,Jula,44,56457,1,pop
+339,4NMgXxIMZeiJ5PqxdA0t6q,Skalpel,36,56275,1,nu jazz
+340,43EA0mCA9Iiw33kdPtMa1q,Jakub Zytecki,34,55968,5,ambient | djent | instrumental | jazz | progressive metal
+341,6AxRCJHHlEGuRQMP1mBwVL,Alicja Majewska,41,55896,0,
+342,1o3ck5WMNcRSP9Khfy5o7u,Daria Marx,40,55846,0,
+343,00ekfPE5ZS3NwF8H8o8GBk,Mig,53,55724,1,disco polo
+344,0awWNjR5qmSZsQVFAo2NsR,2K,57,55714,0,
+345,6FK0azeTwe5RwhUAkpkhnh,Nosgov,50,55689,0,
+346,5qgCrzMzASs1YpEMSp7tGt,Rasmentalism,35,55504,1,hip-hop
+347,1CzKORB9IN0EjPEyeKBIkf,Tides From Nebula,36,55244,2,post-rock | instrumental
+348,3B6UKFIsDwnJUKlJp7qQyU,Hodak,45,54548,0,
+349,1EJK4R00yYXkh3fW8cwDGW,Czadoman,45,54415,2,disco polo | eurodance
+350,4wiuQi8pMd9fwJxreqT5H1,Michał Bajor,45,54388,0,
+351,1B1b2jSXksHwmmorhmQ8AF,Dopelord,35,54134,4,doom metal | metal | rock | stoner metal
+352,7e6iH8brpvXHIcxlK8WHZK,Floral Bugs,48,53943,0,
+353,0kvWmRCN4FQ1g8BLWVapv9,Onar,45,53920,1,hip-hop
+354,53p5kiC47oEvG9E4VKDNl2,Jacek Kaczmarski,43,53784,3,contemporary folk | poetry | singer-songwriter
+355,5x6cTvPgF2D3w7IhrjTpRM,Chłopcy Z Placu Broni,28,53745,1,pop rock
+356,7ntlRmHlTFId8K07kOsxTY,Xxanaxx,28,52947,1,electronic music
+357,2FhI5QfUYl5iIlUog9HHEw,27.Fuckdemons,51,52935,0,
+358,3gQDpnU208VW54WF9EMsuw,Budda,51,52447,0,
+359,0qEO82Hj3SvjoNyEfKpRku,Krzysztof Penderecki,38,52234,4,classical | contemporary classical | opera | symphony
+360,0sKdZaAhTTobH1I6OHB2tY,Rahim,38,51966,3,hip-hop | dubstep | alternative hip-hop
+361,14M41VoNuxxvBXaigqZ9D9,CatchUp,54,51204,0,
+362,2E2h76dKcZsiyHgrQqEeyL,Eripe,44,50928,1,hip hop
+363,0bnklE4AY6Jf8Y3gfDSli4,Baba Hassan,52,50755,0,
+364,5CbbOjtGnLPHyQj6ml7WLL,Cyrko,45,50744,0,
+365,496pM4hEOqlmH2QwgZeaCv,Szymi Szyms,46,50382,0,
+366,6qazBOuLsgY4Bud1x4IwIE,Kabanos,39,50116,0,
+367,4juHU2gKtlipJQkKDUBSuw,Kasia Cerekwicka,40,49953,0,
+368,41sRkYTgCw2nfpLrdvii3l,Róże Europy,34,49936,1,rock music
+369,4MIxXamGReTuwap0g2OdZc,C0PIK,49,49694,0,
+370,51ZRGjjJPnTZrHuMKSHSIZ,Wsrh,39,49417,0,
+371,6BqCCSNavmsoUg5WLnQGhd,Eryk Moczko,51,49264,0,
+372,5XKQ8fa0WdWBmgMFDmctCO,Vixen,50,48578,0,
+373,7zdVXqEouAJwLWJBVLxYho,Macias,59,48222,0,
+374,4qvXg7WxzF9JImuoRt3yGl,Dezerter,37,48102,2,punk | hardcore punk
+375,6okfEEQ3JSQMpjfChbWit2,Hunter,39,48065,1,heavy metal
+376,6R2e6FSXY9vhgOulV08FO3,BOKKA,33,47660,5,dream pop | electropop | shoegaze | synth-pop | alternative music
+377,3MffQ9fJsgtOEqW8GvzJW8,Belzebong,31,47563,4,metal | stoner metal | stoner rock | rock music
+378,5NpwJ9XcZH35RxF2PUIqs2,MIÜ,49,47555,0,
+379,4fCtCAiaIqqRuUiSjIYPMX,Julia Pośnik,40,47052,0,
+380,2zioaq2d7svakjWZV5FDXm,przyłu,50,46854,0,
+381,4YT4KZPvKUyqgSgtXAJeS4,Michał Szpak,33,46654,1,pop rock
+382,5PIshNx38qyLggwpqRhRRI,Henryk Górecki,38,46648,4,classical | contemporary classical | modern classical | minimalist music
+383,7DY8ZetujZ6nO16jjCdj5X,Long & Junior,47,46403,1,disco polo
+384,28eErqvdX4IwmjYR0El2md,Studio Accantus,38,46388,0,
+385,5ZoVDOQ7QxFSqawoJdb6nL,Sliwa,42,46340,0,
+386,4vC1DrwqCb43puGttDWlwL,Voo Voo,34,46268,1,jazz
+387,3BIY6gCmugR5fIyHsi1ll3,Sheo,29,46179,0,
+388,2VF2TyrEMWX4IajxwKNPkX,Monika Lewczuk,38,46045,0,
+389,0RprDFOPQg38NEJXqnwxUn,Kumi,50,45945,0,
+390,4PpHZwqxdYMMnLkYJ83vUJ,Bisz,38,45885,0,
+391,66oYsmmE9s0K4CJuPX6WVK,Dycha,40,45816,0,
+392,6b0zhKR2SEvi6k02qTqT1f,Kobik,39,45694,0,
+393,60OrXSXmz0grUK0KrD2O6i,Pikers,50,45530,0,
+394,5KTMtd3GnDdcWnwxcEBwKX,Igor Herbut,47,45087,0,
+395,6amixKL4YtGVOijRLEhWNz,Afromental,36,45074,6,hip-hop | soul | funk | pop music | rapcore | rhythm and blues
+396,3FsSVftcI1h7LpH1NYI5nS,Bracia Figo Fagot,46,44989,1,disco polo
+397,2LKT9YGEiIoMAxtCjAJ6Sn,KONIEC ŚWIATA,40,44836,3,reggae | ska | ska punk
+398,52vstSwpIEImkm06cG6kJD,GOMBAO 33,57,44701,0,
+399,7rPv4DjafGL4EBCatx4t8U,Skaldowie,40,44156,6,baroque pop | beat music | pop rock | progressive pop | progressive rock | psychedelic pop
+400,71ADVpJx1rN662ENAJIcUZ,Natalia Kukulska,45,44103,0,
+401,13XggX75z0Hk0VNvOuTJoB,Hate,32,44097,4,blackened death metal | death metal | black metal | heavy metal music
+402,26JVnujQQ3lEML8t9p3X1J,Blinders,42,44077,0,
+403,3jDEqxckloWOCT1l7l1hJT,Andrzej Zaucha,41,43662,1,jazz
+404,7kzqfJaU9Ci3UaIQvWtwPm,Kalwi & Remi,50,43031,0,
+405,3bSbo5ZCbrTle7S2q8nqf8,Kazior,55,42971,0,
+406,1C5ZTNk21JUdd7k0mPu6IC,Jorrgus,41,42906,2,dance | disco polo
+407,5OmsTK01l53sNIbzHbZbNK,Extazy,43,42666,2,dance | disco polo
+408,2dLhpezBEgAELn73fiMEak,Jonatan,66,42537,0,
+409,2JPfhjtR4ZrfpcFgEszZmg,Dj.Frodo,39,42005,0,
+410,4iJve8QGQMl0PpIDmRG73G,Leszek Możdżer,39,41919,1,jazz
+411,6LwJ1zgqEFyIwXzDD44Qsn,DZIARMA,42,41893,2,hip hop | pop music
+412,27VhXJzIph9c75cBh1e8XM,P.T. Adamczyk,57,41881,0,
+413,3LDKqGmw6GyxO81YdtMAgl,Belmondo,48,41719,0,
+414,3BiFZY6zbND5L3MEM6niE6,Emapea,48,41711,8,boom bap | chillwave | downtempo | hip hop | instrumental | instrumental hip hop | lo-fi | lo-fi hip hop
+415,4XDpJZEtbNEjNPRCQEWFJS,HIFI Banda,33,41696,1,hip-hop
+416,6epDO0nPVXpbXBUt4Otiik,Coals,40,41669,1,emo
+417,3aFYj6FGcydk00aILTUEbh,Jeden Osiem L,46,41527,1,hip hop
+418,0TwM0vzeyhAMTegVdIq8rx,Lor,44,41333,4,polish folk music | slavic folk music | alternative music | folk music
+419,7adgheUEf2iOUaJaz0o1YI,Miyo,44,41224,0,
+420,2l44fu4tcANWLpmKk2I0x5,Marta Gałuszewska,24,40897,1,pop music
+421,2obyllmx54A5zB0yZe5ikt,Zuza Jabłońska,34,40699,0,
+422,173ko01vSVOZ1opooANOvk,Kinga Glyk,29,40601,2,jazz | blues
+423,7aD1kSF3KjJCUXNhqW8O2I,Brathanki,44,40484,2,rock | folk
+424,1nHXvuz8vqBejejplSPahf,Rezerwat,32,40337,2,new wave | rock music
+425,3EYuaOf6w8uTG7eM8vpMLH,Żywiołak,39,40023,2,folk | rock music
+426,0WX7MXOUx7elCFdxdgvdBU,Sorry Boys,36,39826,2,rock | rock music
+427,183C4P5B8pmW1zmI4himpF,W.E.N.A.,38,39804,0,
+428,5spFDEIIv5V1yEHxIBStKH,Zamilska,34,39765,1,techno
+429,2MdRJ4qSgSQk9uA95FITj3,Postirol,35,39601,0,
+430,32qNyW2sjyjjPDQamC2f9O,Robert Gawlinski,38,39496,0,
+431,2bbmhDPNneMVFzA2dmvpVQ,Magda,17,39461,11,acid techno | club | dance | deep tech | detroit techno | electronic | electronica | minimal techno | pop | tech house | techno
+432,4ZqkZhFSFECbgemBC6ILUC,Mezo,46,39356,2,hip-hop | pop rap
+433,6A27cda26ajAto55kfbtUH,Jacek Stachursky,48,39137,4,dance-pop | disco polo | europop | pop music
+434,6f3oixxZSgRKOW2CSqOFqM,Gruby Mielzky,50,38971,0,
+435,3OFZwEYEAKMEmUheZ8TKso,Magiera,59,38957,0,
+436,5YRNJ1S5R6pJIeb7PHkyna,RUSKIEFAJKI,44,38369,0,
+437,5WueU5rl41UJePlysv2ZON,Piotr Rubik,43,38057,0,
+438,17TxUtKcfnsMuLJ7GF0gBC,Dawid Obserwator,47,37967,0,
+439,43CscN9BMaLKwgyP8XlSmW,Stanisław Soyka,38,37889,4,jazz pop | pop | vocal jazz | jazz
+440,1OVBHv4jFhX06TWRCm7OSy,Lej Mi Pół,45,37857,1,comedy rock
+441,4DPdJVsnD20hzE5msh7SvP,The Analogs,42,37812,4,oi | punk | punk rock | rock
+442,5o7Atiia4I0WLFuN2qAu6M,Marie,42,37783,0,
+443,4MsYwVS6MBpTDgCzqLm8z6,Anna German,42,37714,4,estrada | pop | opera | romance
+444,6v7jmixV5xmTHA1l6NDpYn,Yugopolis,47,37204,0,
+445,2CiMCmeBorjSa1ppz6wY6s,Liber,46,37192,0,
+446,77QIEno3j2L5WkrHkh2OnP,Sir Mich,59,37172,0,
+447,38uLydKe68e7BayK8UcDYn,Siekiera,31,37106,8,coldwave | hardcore punk | neofolk | new wave | punk | post-punk | punk rock | street punk
+448,1g8ymDLzZuSX7H7QGY3mGX,RYSY,38,36840,0,
+449,7zS5tiJbiIYFsqtDHx8UFU,Bayera,42,36801,1,disco polo
+450,53UpeT3katrOaJmhSiRp2a,@atutowy,67,36631,0,
+451,0eVFGwSvttHQvGrdcKXbW2,Da Vosk Docta,47,36249,0,
+452,4Kr8tEhZ6ecAQnqxd7WkTb,Crypsis,38,36177,1,hardstyle
+453,1EzvfumDDDz3rkI2EE1fXo,Graveland,25,35775,3,black metal | viking metal | metal
+454,0tmTvcGSgfSn6dLFNxC3Sd,The Bill,41,35726,0,
+455,3kN56OQRz8gn4h79K43uFe,Lil Masti,22,35676,0,
+456,45YERUZVQOedUFX24vFcvc,Ochman,36,35550,0,
+457,5BoG8WljgEsbLOtoK5IAok,SKUBAS,38,35372,0,
+458,5RwiBwEEW5dOXGUlEVA0LT,stickxr,51,35369,1,pop
+459,0aVtz2xOAWpDgiTS6k2rDN,Instrumental Core,38,35326,1,dubstep
+460,6I7UMvppwGHHf3a7mZIqvo,Sound'n'Grace,31,35109,0,
+461,5jIMSlGidlmS3NmLKio9Wa,Fismoll,31,34923,0,
+462,3IOQb4Rr7w1LuESgHnZYjm,Spaceslug,32,34803,6,space rock | stoner metal | stoner rock | metal | doom metal | psychedelic
+463,3PAedjyX7ckOhAdlhW5BmG,PianoDeuss,46,34682,0,
+464,1AnN7D0tGyWS5d3l38oqR0,Łukasz Zagrobelny,41,34595,0,
+465,2DoJIKB2QiJffsp3EeKoFS,White House,40,34458,0,
+466,5mk5cvluGcQc8liUhNc8nO,Oska030,50,34233,0,
+467,2yBf6Fa7M4au47AL1u1N7r,Gosia Andrzejewicz,35,33972,1,pop
+468,3kLH6xiJVhBa6JOqS3x7RS,Bajorson,41,33469,0,
+469,5Satj77nMnZ5GfN982U7I9,Joda,36,33465,0,
+470,6vwNLXmeIyQ2fE2fguHjxU,M0LLY,44,33400,0,
+471,1GRpnNhXWlNMgnFf3NqEjv,L.U.C.,48,33278,2,abstract hip hop | hip hop
+472,1PIZDmfLkhmYb8TbyY2HeF,Wanda i Banda,45,33163,1,pop music
+473,3QyqTTQgSUaa449m8u6vpR,Smolik,43,33089,2,electronic | pop
+474,5370ZRL4QLnYElDr8sjDzC,Kuba Badach,42,32941,1,pop music
+475,3DKTNlOU6skvh6xwCDpkxJ,Artur Andrus,39,32754,0,
+476,1HD6q5dxREv64GOc3H7vBs,Maestro Chives,64,32744,0,
+477,6lhrwZITKYJgZE3y7QUk1O,Renata Przemyk,36,32571,1,rock
+478,6HdxibJzoNkDUUDHagx3Ko,francis,71,32480,0,
+479,49MhEXYycGHSAmmy8GiBio,Anna Maria Jopek,42,31791,5,contemporary jazz | jazz | jazz pop | vocal jazz | world music
+480,5Ucwb48hBmaTemwO30vVXa,Kuba Knap,40,31656,0,
+481,6NaOhgiHgKdbBk1SUaAt9d,Magda Bereda,42,31476,0,
+482,1H8lEfbUpbcXWFqbW9BMro,WŁODAR,40,31162,0,
+483,2UGL8QDKTSVXMqZqQR8DRL,Marcin Wasilewski Trio,37,30879,1,jazz
+484,0bfBH61NEvZOmVTUyUL1yO,Mateusz Ziółko,37,30484,0,
+485,2OVLyI3dZjmbV6jUNenhEt,Popkiller Młode Wilki,42,30478,0,
+486,5VnJPtvfHh4fPlHDzXjvLP,OIO,56,30477,0,
+487,2dsPS2b35AIzajDCQWJrYA,Małgorzata Ostrowska,41,30444,0,
+488,7LYblPlk3VgtAKXzUlEhAd,hubithekid,44,30400,0,
+489,4MoS5osilxUivShOUtUoZP,Justyna Steczkowska,49,30323,3,europop | pop | pop music
+490,6gOet6ki04ZkASl49nF37y,UnSun,23,29977,1,gothic metal
+491,0Fp1lykJGk1eInmWFbSwoK,Regain,44,29833,3,hardstyle | hardcore techno | rawstyle
+492,6wX80LLylzviIaxow8IDf0,Armia,33,29809,8,punk | alternative metal | avant-garde metal | hardcore punk | metal | post-hardcore | progressive metal | punk rock
+493,6hODpsM4hhIsyOLkYKXxdK,Sumptuastic,42,29740,0,
+494,5yGoMjmASLRvhNL7jZndxG,Radikal Guru,30,29713,0,
+495,6QFvg2hQPuKANoGKZAwoRG,Lipali,27,29659,1,alternative rock
+496,1lmjruOcvyQRZNIKUOlf68,Komodo,41,29626,0,
+497,4PSVYeo0dqy133iK0TLIZu,Weedpecker,32,29487,7,stoner rock | heavy psych | grunge | progressive rock | psychedelic | rock | stoner metal
+498,7EfEUegVv6Va8Rwrov8opq,El Dupa,31,29466,0,
+499,1x95fYBLV8dI26ECivQ4DT,"Meek, Oh Why?",40,29326,0,
+500,5OOod2arCuD618edu5MXCb,Czarny HIFI,48,29203,2,hip hop | pop
+501,5nuF8QjV4BtabUeBaXzzwK,Eldo,46,29173,0,
+502,6NPTNhxwqCO1vFQ2Zpuut7,Kriegsmaschine,23,29085,1,black metal
+503,1pcqvyaAhDwaJ7tDf2egSf,Illusion,27,28948,2,rock music | hard rock
+504,4jPwc1E9EXPQbryc1YKbjl,Weekend,48,28774,2,dance | disco polo
+505,5UQXUSiWPn8CJIhTvok8fE,KAT,37,28667,4,thrash metal | black metal | heavy metal | metal
+506,2LI7lXaNJU420lffFWJUcT,Pedro,65,28234,0,
+507,2VpxjHYo2ULDggRZs5gbrG,Piotr Cartman,41,28129,0,
+508,3voEWhgzTvdrMTwJDmUUG9,Japczan,38,28118,0,
+509,7E5FxSmZclVL7goPlQXQIe,Brygada Kryzys,28,27876,2,post-punk | punk
+510,336h2dtQrcQycozDnwH9GC,Kamp!,31,27843,0,
+511,7FauNoLr3HWvWfsaBlFPhs,Wiktor Dyduła,53,27717,0,
+512,4j7qmwO3sxGd3qUQ5wsOOB,Diox,37,27636,0,
+513,4SCH2LpYYD5iKpc1xtDJ4Y,Krystyna Prońko,36,27542,4,jazz | pop | rock | rock music
+514,0u8gysXBF7y75wIYt65zFH,Kajman,33,27451,0,
+515,2F32eK7jV8oTHcqqjFyQdH,Paulla,33,27438,0,
+516,7BIHYaTeyOxOKV7EyHF0Z4,Oskar83,56,27196,0,
+517,3vpxedkfZPVaw6vN54WzIv,YSF,41,27033,5,drill | hip hop | pop | trap | uk drill
+518,6ajp0mepNWwjGZ9ivlqqaT,Jan A.P. Kaczmarek,46,26813,1,cinematic classical
+519,0AZgkXW6n0zfyOhVAnIopA,LUNA,48,26783,4,pop | singer-songwriter | alternative music | pop music
+520,7IGQhHioiEXLsSCBt0ZBID,Filip Lato,31,26717,0,
+521,3ivtXosZwKwE2sWrcjZZYi,EastWest Rockers,31,26491,0,
+522,4Dne2BHkrim1Gr7hkqMsfq,Widek,27,26370,3,djent | instrumental rock | progressive metal
+523,1jWDblyJH2DelrPyt87yZV,Donatan,45,26246,0,
+524,7wEcQTGkugQxXzikls4izh,Henryk Wieniawski,33,26229,3,classical | romantic classical | classical music
+525,0uLlQXi1cUNUPQCisz30ph,matiskater,44,26220,0,
+526,4kOWvyAkvmkCrIHwW3bODd,WaluśKraksaKryzys,40,26133,0,
+527,5OpbwO25KnXFv2nUYlMwOu,młody klakson,45,26041,0,
+528,6BoLqGW2NuMvgHqiDbyfOC,Krzysztof Komeda,30,25940,3,jazz | avant-garde jazz | post-bop
+529,7IRnDitYnXmIpoClQ0XspK,Kasia Lins,48,25854,2,indie pop | pop
+530,58PAYlZ9swIJ50dcMNSMaT,How to Disappear Completely,37,25821,1,ambient music
+531,1qyadEaAHlRgdtf5F2YA4F,Sidney Polak,43,25502,1,rock
+532,4WCrEOSlJ9Biskfh8SRmXe,HuczuHucz,21,25370,1,hip-hop
+533,6w79TLiOorVtyvGHMUrOo0,Tulia,37,25312,4,alternative folk | rock music | traditional folk music | pop music
+534,65WFsTQhFYVqbovrVZAOd7,Tomasz Stańko,21,25168,3,jazz | avant-garde jazz | free jazz
+535,1gy83FHMv1GVuqYu3sxYxY,Frosti,48,25106,0,
+536,0gOwRicMmlIZsHeAMXRhFS,Mlodyskiny,31,25050,1,hip hop
+537,2zMuIX3oULQyv8mwTXrPkt,Mafia Gang,35,25009,0,
+538,004reCzVFOidvBuYrYia9Y,Zielone Żabki,31,24981,0,
+539,0jNyGycjZJJUipcQCrYLOf,Pull The Wire,43,24928,0,
+540,2srZF49xeqWbN9srRp4JI6,Disperse,23,24819,4,progressive metal | progressive rock | djent | progressive
+541,4I27OgvXt7ILLX2AtbQHO2,Daria ze Śląska,50,24673,1,pop
+542,3rwE7hh0DnwpsapVBpzofH,Beltaine,36,24604,2,celtic new age | contemporary folk
+543,716FAfHQEcUgeHYzGf5h0V,Furia,25,24463,2,black metal | post-metal
+544,35vsCsMdgbOroCgADBadfR,Marika,35,24084,3,reggae | dancehall | ragga
+545,7ipF6efgwi4IXIGUWDVN4d,Zakopower,40,24056,2,rock | folk
+546,65RQbLHJIWPfWwxYJ5a5BZ,Rosalie.,44,24037,2,r&b | rhythm and blues
+547,0VaACj4wMJWji3wRiHrByq,Obscure Sphinx,27,23784,4,metal | sludge metal | experimental | post-metal
+548,1vsnNf1Q1J7HXp6O1lwIp4,Julia Marcell,23,23781,4,alternative pop | anti-folk | baroque pop | pop
+549,5K5oJ8X8BLDAF1PVCRBaYq,Mikser,45,23757,0,
+550,5eqb0tj0WmHh3EUj4ZPP3C,Siemek,35,23741,0,
+551,2Lp4rVUJ5ZRZfT8wkWF81K,Dawid Tyszkowski,50,23710,1,pop
+552,6CDM8i1eI2OkPmruOwwQV6,Distant Dream,30,23601,9,post-rock | ambient | djent | instrumental | metal | post-metal | progressive | progressive rock | rock
+553,2h6cWybrTZpzrWMX6srXgV,Indios Bravos,21,23504,3,blues | reggae | rock
+554,2CMnpQxKHA5w5wGo6F0yEK,Top One,37,23454,3,disco polo | eurodance | italo-disco
+555,2EDuB9vkyj1RHTFvBZCklE,Crystal Viper,25,23447,3,heavy metal | power metal | heavy metal music
+556,0p5YayfdhmkAd0rtiu6mlP,Izabela Trojanowska,33,23408,3,pop rock | rock | pop music
+557,4WrzIcfTrK5U6UcDp4cX6L,Pawbeats,48,23314,2,hip hop | pop
+558,22Hb8KWTIUTq3WmUBwXWoJ,ditro,29,23225,0,
+559,7li6R0hKFXu7496e0Yialv,730 Huncho,52,23163,0,
+560,2to3ZaZpHnXNEvAYkbSpHs,Klaus Mitffoch,32,22994,2,new wave | post-punk
+561,1PKW5LFWjU0jJGK2dYS1IE,Miły ATZ,43,22917,0,
+562,2FkgKcXTqukAQ9GuXFzgN3,Okekel,52,22824,0,
+563,0NRJ3fz8s0ghIVciOUvnfm,HAŁASTRA,48,22771,0,
+564,4PCOizPKIqh6TnlGcx3mDb,Żwirek,34,22770,0,
+565,1uAQR5uku7pQGEiaG7VqiE,Arctic Moon,35,22683,3,trance | edm | electronic
+566,6McH9ZlRL24gW6Bt4fpqad,Wojciech Kilar,40,22668,5,classical | religious music | contemporary classical music | liturgical music | classical music
+567,0pxcJDyDV7PVKfmFFMgGpy,Borys LBD,39,22630,0,
+568,3VKQYnCpM6ofG8QUmlnW6d,Zalia,53,22592,2,pop | rock
+569,03rREATXGWcD2CfG3OXDZY,Bober,42,22570,0,
+570,25OooHA4rUJ098aTiVGtTx,Agbe,41,22462,2,latin music | dance music
+571,35OQRudM9QhrLnHPtiiXwo,Madis,40,22223,2,ambient | chillout
+572,0ij2PQYebfZF0UuitRTeyh,JIMEK,31,22168,0,
+573,7GTDYl4iOKyUUdQVJXlmy0,Wojciech Golczewski,39,22102,3,electronic | ambient | synthwave
+574,6MlVGjgieHwMJCPBjU41dN,Maciej Musiałowski,39,21977,0,
+575,0UJQXkmx6GjqUxugf7zzkR,Nitrous Oxide,34,21958,1,trance
+576,5tV1Vm3Zn8D0tmPHohokmC,Reni Jusis,50,21945,0,
+577,6hZYddpRlNr42XnhZwcbgb,UNDADASEA,38,21881,0,
+578,7aRGJ9ObeepYAoKb9f1szV,Hewra,27,21861,0,
+579,42ZQcu4ciEscZIXmdldg7j,Votum,32,21837,5,progressive metal | progressive rock | heavy metal | metal | traditional heavy metal
+580,4tGnFjmjmMdZZh7NxWjNaw,wiv,45,21791,1,breakcore
+581,4nOJhl27dVniTozwVZYa4c,Holak,43,21782,0,
+582,1mAoRpDy7J3s5jX96Bm5jF,ĆPAJ STAJL,44,21631,0,
+583,3gd9XZQnyJXTVfLZh1BF6v,Ewelina Flinta,41,21514,0,
+584,5YkOoDfxepfrbbyuimbo8c,EABS,26,21362,5,instrumental | jazz | jazz fusion | memphis rap | spiritual jazz
+585,7FXTirgSWxaPY9k4mrYChs,Miętha,39,21329,0,
+586,10iF348LBI6gOnLue1qnG5,Te-Tris,32,21308,0,
+587,3v1IRbZ6ie7qw3flUny9RV,Fusialka,12,21168,0,
+588,7wFpB8b5ALTKo9IwK3Y5Tq,Vienio,31,21038,0,
+589,4ICmAwm6K72rQS966Jj28F,Sistars,34,20987,3,blue-eyed soul | funk | pop
+590,2aXhqekAnUb8dGCbHd7M7b,2T4,45,20957,0,
+591,6ZnVK66TWa0x1BvSqM6ZUi,EULE,33,20946,0,
+592,1JW9Q2DToFLptGpxXNKHWp,Bryan,42,20827,0,
+593,5BsWrVOkWrvgFPUQQRDNpR,Kasia Wilk,42,20627,2,pop rock | pop music
+594,5aUdEtXbJeOjAuNXLn9lkX,enjoii,36,20477,2,dark wave | witch house
+595,1uHMNXVaAUGxl23xsBWzTA,Pyskaty,30,20348,0,
+596,73H8JOCla1oYmdXbGoURAr,Bilon HG,38,20045,0,
+597,0G6miz5dLrc3NZWi4ZYdJK,CamaSutra,43,20034,2,dance | disco polo
+598,4zO6WqG8mu49ek0ZDIptTk,The Returners,55,19868,1,hip-hop
+599,6E6qou5XcK7fjR7Ikvq0AP,Ewa Bem,29,19854,1,pop music
+600,4illxVu43vK6CgfzDhfunc,Cool Kids Of Death,31,19692,3,alternative rock | post-punk | post-punk revival
+601,4ccurDUZ48cXNrcrLsA9ub,IGNACY,38,19575,0,
+602,2AmnNqd09wy952ousHeWvf,Stan Borys,33,19571,1,rock
+603,58QcZdfYvMMR3ErdgytWy7,Breakout,40,19496,3,blues rock | hard rock | psychedelic rock
+604,7lRC2ICJeiCyz2wSU6BVkH,Marissa,48,19474,0,
+605,2OVuhUWWZnZ9KQMBKiFd4e,Pink Freud,20,19441,1,jazz
+606,3k4IXngEeRFfKiBNiUn4qV,Tau,34,19342,4,hip hop | christian hip hop | hip-hop | christian hip-hop
+607,6ASsF4ZKpJlpeRF7HarDfe,Linia Nocna,29,19338,0,
+608,0vvjZE6C2BC1YBzp4tZJTp,Ferry,37,19286,0,
+609,2D8oQzi2Q9HRIjo3bLyDC2,Ozzy Baby,42,19222,0,
+610,1AwsGshxYxnzTLJANBNcHC,DKA,40,19180,0,
+611,2hrv8LH8cTOXdHEiPlrFfg,RY23,29,19163,0,
+612,5zh5P52zjFXaJM5YxVTn0B,Magda Umer,50,19092,0,
+613,63Zfzws3zct6H4L21p9WBT,adaś.,40,19091,0,
+614,1ulO81VOUFqMTv0suMjXOS,Wroobel,57,18807,0,
+615,2EuxycvT7R4nOhdAt3OoyM,RIP SCOTTY,39,18642,0,
+616,7oh7mTYzawdNRu5kz6D8Ha,Szad,31,18613,0,
+617,7LwcltdU3zse45PYaNR29i,Arne,47,18551,0,
+618,0mnfjy5rfAQk4dFCiKeaAI,Kiełas,53,18502,0,
+619,2MFdUyGa1eKDvMT6wCOlhT,Marek Bilinski,29,18501,0,
+620,5puIJpEBWYS37qD8TS8gZq,MYSTXRIVL,29,18498,7,downtempo | electronic | future garage | hardwave | post-dubstep | wave | witch house
+621,1IIrmj7nKJuaYXi47RZKGz,Gawryle,41,18434,0,
+622,1bOTP9P3CS97UwhBm2WekK,Młody West,50,18400,0,
+623,6J2uYw9Hf0spyvUuwvEP1l,Karolina Czarnecka,32,18203,0,
+624,58HrJf2URKRHTdaB28FcLh,PSR,62,18188,0,
+625,6YpCzWpIXRTdLlpPgDcMJZ,Łona,38,18055,1,hip hop
+626,3A5WAEfurSDxZ5c9hp5CK2,Seni,44,17816,0,
+627,1wPiBVE6krwOdOEd5LRR6O,Junior Stress,30,17634,0,
+628,38PwQcgwI68zaUWFAc8EFf,Gaba Kulka,17,17501,2,dark cabaret | singer-songwriter
+629,7aIbYf49waEyLNCyBG4BsG,Perly I Lotry,47,17376,0,
+630,79h56VcePe4n1k0DCuQpX7,Maromaro,40,17331,0,
+631,06UcKJxYJXthEwn0c8XOCt,Blaze of Perdition,13,17211,1,black metal
+632,5oxxdyb3stTvWUtlisvfyD,Dj Killer,41,17105,0,
+633,7rp5EvHp460huD1jkfRM15,Clödie,32,17099,0,
+634,5qeq8REEH84JmnUZh9U9P3,Siwers,35,17088,0,
+635,5cA6nGWK1TMPP3AM0pNCPc,Rokiczanka,40,16989,0,
+636,28k8arToA1cflcvaH5T4Zv,Błoto,29,16848,2,jazz | nu jazz
+637,4SbPzV12NmiqoWBMCvtP3X,Rafał Blechacz,41,16487,1,classical
+638,3wlYEOHZHxMKPAyoGC1BFz,Adam Skorupa,45,16476,1,classical
+639,1eM6e1AlokGVGhjjhxIRKH,Pod Budą,32,16418,1,sung poetry
+640,0RJFDLwgrFQxvmhxxt5Cwc,Kasia Popowska,41,16355,0,
+641,25WbZtX77NIXh8p041gASk,Roland,35,16275,1,manele
+642,3MblUyzg5WUKZQhWGpyk5B,Hades,40,16184,1,hip-hop
+643,4MN26u2qtgKWYmml8F7BXx,Dj Soina,41,16172,0,
+644,3AmoQwovebcJO1fS2AHjjl,Kasia Stankiewicz,42,16160,2,electro | pop rock
+645,5RYLofQHxZcrEl9Bl23MCS,MaRina,28,16143,6,dance | dubstep | electronic | pop | soul | pop music
+646,4k8QgTeCBwedPSM2zOFkda,Katarzyna Groniec,31,16131,0,
+647,4OKOsK6RUI0hFfxEXjt1kH,Małolat,45,16062,0,
+648,5t0a0G7mTrJxW2kpEQCX63,FrontSide,27,15996,1,metalcore
+649,0U0gFFWxrl8aNyCJaLaglC,Kora,39,15911,2,rock | rock music
+650,2ZVhkGdeedqMVD3oQM0O6N,Sztoss,39,15790,0,
+651,18Nf0Zf2Qu2tGRAfg8aqLI,Kwestia 07,40,15744,0,
+652,2PowY1osU1K9Qa8d1fn0PF,Carla Fernandes,44,15739,0,
+653,7H1Oxs7cJMX3voAnPTJK2Q,Młody Yerba,35,15631,0,
+654,3sGNDVudT2bLsqlGx2yyJv,Pawel Blaszczak,46,15599,1,classical
+655,4IVoqcr2G4cE9tH7crHsfE,Piotr Musiał,52,15514,0,
+656,3uGlyGgYrMUAvqTSR8132Q,Planet ANM,28,15511,0,
+657,1RklNDIiYVZ3dYdEUnB0cS,ANDROMEDA,60,15499,0,
+658,0PN0H94fqF9G9FiJrw1R3Q,Hellfield,50,15396,0,
+659,5BndU3xioxu02gpARK3ssF,Tomasz Makowiecki,37,15368,0,
+660,3WBMtdfUovcHV8yXkTHkQx,Szesnasty,27,15365,0,
+661,6falXnqZl5haCK7laExiL3,Azarath,16,15365,2,black metal | death metal
+662,6oHuHx6xpW7IfamYXWFfmy,Sunnata,23,15351,5,psychedelic | stoner metal | post-metal | rock | stoner rock
+663,3bUgfVWuVeBLcMjNSnGHyN,BOWNIK,25,15307,8,alternative pop | electro-disco | electronic | electropop | experimental | hip hop | pop | pop rap
+664,0z7S5ov9ZjkDrVUN5ds9BO,Pustki,21,15267,1,rock music
+665,0KNOQSBwQim4GXpZHekrvu,esceh,42,15125,0,
+666,7MGiKChvryqRcU22Kf1p2X,Hazel,36,15014,3,edm | house | house music
+667,0CNfs9pEtUEZSwo0QUuom3,Skyper,33,14775,0,
+668,58n40EtcUlarXICnPb9ohx,BeMelo,58,14767,0,
+669,57pfM207v6fhVwHXErBMxx,Berson,37,14625,0,
+670,3iXrMGww8ozzbsPVkoysgG,Koneser,44,14529,0,
+671,12iXISZeZrZcnlYzn7fwnZ,Hamulec,32,14281,0,
+672,2PlWtRtsOofohkow3Ht1Co,Kosi,39,14157,0,
+673,46O01Gw9HMk3vQtS9VvyGG,Szaran,48,13972,0,
+674,217g6UPKLNKLuJmZK9nDDE,NOON,52,13971,2,hip hop | trip hop
+675,3CIcRH4j4mWpUv8n2UrImj,Faustyna Maciejczuk,43,13899,0,
+676,6OwnHoDYszPivlUgbApZbR,Satl,33,13873,2,drum and bass | electronic
+677,5soQDgFW3XzGBLRyCy7jmk,Sundial Aeon,34,13681,6,downtempo | electronic | psychedelic | psytrance | trance | ambient trance
+678,4DQwIMWbnUU6mV7ZtEoWWt,Loverboy,36,13646,2,disco | eurodance
+679,3YlEeL0EQzHRemZbozaulb,Adam Stachowiak,34,13578,0,
+680,75wMNgYkzacOI08FN7BaG0,Vłodarski,59,13532,0,
+681,7I82CsIAyE2RTFwtP6gcrP,Guy Arthur,32,13496,0,
+682,4jQpFmqd6D0rDJChVwKkM8,rich disease,43,13408,0,
+683,0yz9lVc98Tji7yjwkUe7l7,Marta,38,13335,0,
+684,4g7qv7lHOtGfUio9BMBE1u,Steez83,43,13242,0,
+685,5xm2Kq2tx2ARcQXXboxbgy,Amar,43,13094,0,
+686,24QgYKvd5QN6QFX7ZXEl40,Marek Dyjak,31,13088,1,sung poetry
+687,0x85f5ZhAe1Oj4CTnWEPtv,majtis,50,13051,0,
+688,37Pprth5H294i7rSnIkVVV,charlie moncler,57,12960,0,
+689,5vd5bcqLmwJKYag1wil888,kidzlori,51,12928,0,
+690,1yHuIobOmFg6Fjo9OosOip,WoLa,43,12915,0,
+691,6YFFJXCSmDv4SJEi0JSp2S,Matheo,48,12863,0,
+692,6H38O4b9x7V56MfLOpfNZt,Marta Bijan,35,12809,1,pop music
+693,3Hgo2ye4zQMdhy12obSRqU,ailie,43,12779,0,
+694,7bXYYWnAtHMVj0lSOHryno,Natalia Zastępa,34,12755,0,
+695,6oiyvsyWed0CUGZvOKRXJE,Adam Baldych,34,12721,2,contemporary jazz | jazz
+696,3TdTIJZRSl7qY55bs6jxms,Kasta,39,12682,1,hip hop
+697,6p0joBE2P2Ho4dsNtFaPQF,Blaga,41,12670,0,
+698,2WfziyvfQ6eZG7iL9h7SVx,Dominik Dudek,48,12638,0,
+699,5mHmKPBFWx5DZWUtb2xGJg,VAE VISTIC,50,12576,0,
+700,2ePgEQHzJJkNTLb2Q95Eh5,Kosa,46,12565,0,
+701,719plHUneGIpNF9cAWXEf2,Paula Biskup,43,12494,0,
+702,1tWY5EJcOod5ZhW3Lwg9D3,OG Olgierd,43,12448,0,
+703,6KwSnGuV9Dq7GTF0WYZPJj,Feno,37,12370,0,
+704,6EjCs0fSiq0HvAbCzIPeq1,4Money,63,12278,0,
+705,1QoKB19XVwnNwlKDjyYYe8,Henryk Szeryng,35,12189,2,classical | classical music
+706,2dYknSy44veSRSUq19AOMo,FUNDACJA 420,36,12071,0,
+707,0gvoKJbY0q97HgBvPRmjMW,Chris Carson,55,11840,0,
+708,3OBZFNaAHGXOZ7PWgbkwPT,Tomasz Bednarczyk,38,11760,0,
+709,2kwgxgJT8XYGfHjWDp2API,Paulina Przybysz,37,11600,0,
+710,2sPoeeI506cJZySd6q81RP,MŁODY DZBAN,35,11466,0,
+711,1QT9ikfzDS8KIZYkfeVKJV,Krzysztof Kiljański,41,11427,0,
+712,5yx3ksMAPQgeaCbT7pgko2,BSK,46,11425,0,
+713,6rzOP8pWzUuXlniCGCtrcE,Cassetter,38,11371,14,synthwave | chillwave | dance | downtempo | drum and bass | dubstep | edm | electronic | electronica | house | pop | tech house | techno | vaporwave
+714,4wKbEwlRYNLlwUu9OCgLBr,Jeremiah Kane,35,11324,0,
+715,2sklN95nQCwgpfPikUHPjP,ŚWIĘTY BASS,35,11260,0,
+716,7htKxTVi444ObFAOU0ahS9,Ka-Meal,51,11209,0,
+717,64javKUlz2LAoOMtQfUFj9,Novika,32,11146,0,
+718,7A5EBB4tls8HDFroU2Cm5p,Dobrawa Czocher,41,11132,4,contemporary classical | classical crossover | modern classical | neoclassicism
+719,7cpXJIW3DMvOlUTHyIm4wx,Diiya,42,11069,2,hip-hop | folk-pop
+720,6qd8lEX85wvX9Jalbt22wd,Nullizmatyk,31,11028,0,
+721,4n44SROLP2vIR9HkYvwv8s,Limboski,32,10987,0,
+722,3WLh1Qe8WgEBbb2QJWYYal,Karol Szymanowski,37,10930,7,classical | impressionism | modern classical | romantic classical | opera | classical music | symphony
+723,5IuugmUXbSoEUqwwUA7Fxt,EMDI,42,10817,1,electronica
+724,6o7RJSQNRyx5ChgbgoTx22,Kasia Moś,39,10814,1,pop music
+725,0GPJYkHJm0Fpbhjovpm1h1,Felicjan Andrzejczak,43,10754,0,
+726,2xFvycgO8RcKhdZPo5hMmp,Alchemist Project,32,10753,0,
+727,5mRRBVuAcuXIpJkqQ6KEOr,Majka Jeżowska,42,10722,2,pop | pop music
+728,1tHDTkTyImy0M6zaGCV3qY,Guzowianki,46,10500,0,
+729,1AGR5KsqctsAYgxxINt5xi,nita,32,10440,1,pop
+730,2NzaO6O0ijqU2a0Cbt1cY3,Balsam,42,10319,0,
+731,25s2Sk6d3WP7G0ByfPTZRU,Mario,43,10174,0,
+732,7Djt5FHbKywvcpV4yplfcF,lohleq,65,10156,0,
+733,34wHojIYy5Nrua9isD46O6,Arek Kłusowski,36,9912,0,
+734,0o6JrdV7AuUZZCj2CIFqyG,Pięć Dwa,42,9701,0,
+735,51SyK4nKSL5ul6HExZCY6x,Owca,31,9625,0,
+736,2VZTBcS7ecOfaEwIfkak2r,Nocny,54,9558,0,
+737,2w0eJvcbmitlDiYDu9ABOh,Jarecki,40,9479,0,
+738,3lSnvqZegxgUxopOE6MUmR,Ramzes,40,9323,0,
+739,4UcIjZwZDS7epHIoNUtwzu,wiśniosz,36,9246,0,
+740,6tYBCqcCBnGoSm93Zx1cWM,Mokra Jolanta,46,9198,0,
+741,7jIDRyneRCnRsLQyuO91pS,Michał Anioł,47,9079,0,
+742,71WExccCBN2mw0klSzfYzz,Gia Koka,52,9050,0,
+743,3vsRnplSphnC5VPIJgvUl0,Sergiusz,60,8950,0,
+744,1Ko5JbViSPjQKlh7q54BEH,DNF,37,8881,0,
+745,6hs7DlQVJTvFgN7DyzkdnX,OVSKY,31,8843,0,
+746,0MeUJOSv5a75mNQzh266Ay,Janusz Olejniczak,48,8838,1,classical
+747,18Q7WIzhegYavOQpEHURUB,Eleni,32,8836,0,
+748,0lsX001HqmMz76XifjjAit,Atum,44,8720,0,
+749,5ynSJLaMOekhm2xGFlK08a,P.A.F.F.,35,8716,10,electronica | electro | hip hop | house | progressive | techno | trance | hip-hop | trap music | electronic dance music
+750,5hxkmR1SqWzX1fj0Z6kDBJ,I.GOT.U,35,8662,0,
+751,1nwcBZHeNpgC6OnXGl3wEz,Łajzol,44,8604,0,
+752,4ItzpHZ9P9ckJGLNYUxrvc,Denis Impulsywni,46,8578,0,
+753,6DlY4cWd9bU4huCgoqQ665,Monika Borzym,32,8558,2,jazz | pop
+754,4AUxF5JzWvu6fYvro26Yxt,K2,38,8540,1,hip hop
+755,6Nlyt1MUEBe1jN0h7F4hn0,INDEB,49,8524,0,
+756,0VUlwZP3CE5Nfjz1fYJxVr,CrackHouse,54,8507,0,
+757,7JVB1NU2XgRA0lViT3HPrt,Dagadana,40,8487,5,folk | electronic | electronica | jazz | contemporary folk music
+758,1wCHHmt2SQiCP7aajyxhYh,Mandaryna,31,8484,0,
+759,2lSeKGsCWN1QtTg6YYPknl,Alcomindz,32,8476,0,
+760,3vgdTroZ4H9ynPQTheek1t,Karolina Stanisławczyk,32,8462,0,
+761,6T3v6RRLeCWcs4Sb47blaJ,Jakub Skorupa,32,8408,2,alternative rock | indie rock
+762,0ZNccuEBKdhBSKC9myinEx,morch kovalski,31,8313,2,outrun | synthwave
+763,3I2TrNuMnizOVgZzlG8myL,DMN,48,8247,0,
+764,3h2KfwDI84ltSSJtBoL9MI,Transgresja,34,8190,1,alternative rock
+765,2h3G0Qhu1g1XiG10wOOFQu,ksiaze700,33,8169,0,
+766,4MQ0aW7922qB3p1f335bDv,Patokalipsa,32,8108,0,
+767,74BcHC0oHVSwJySCVT8pz7,Sokos,37,8074,0,
+768,0c8U4E4Lkp811ASVtvEvWz,Rewizja,31,8031,1,oi!
+769,56znIsN2NyCMzIctR2xknQ,Flexxy 2115,53,8000,0,
+770,1k4FU2VP9e8I3yY9tz3Stt,SHDØW,55,7906,0,
+771,0w4Aq0WaH6XNbg4Lfd4ZWz,Dreamsun,35,7878,0,
+772,0ezCMQkF2T041b8HA3pnwQ,MBrother,36,7838,1,dance music
+773,0OKAbT9yu1vGsbjbayHATK,Zbyt Mocne 2,39,7831,0,
+774,4QXo5C5MyU5monLYHsJOG9,Gottastral,46,7761,0,
+775,5PWnUGbA3SNGNE7U9YPnXH,Pejzaż,40,7634,0,
+776,06ArYqAbmoKAgWvJDZeipI,Taito,34,7588,0,
+777,77rH9w8wnkKGNrKDSAFOsU,DJ Gondek,46,7526,0,
+778,0ndw1tUehEV3tnnYUnqFw9,Piotr Anderszewski,37,7447,2,classical | classical music
+779,2xfueKLrjIZ7z2lvwjJMHE,DDOT,38,7427,0,
+780,679bh9aOPasg9egwIAJKU7,PurpleHaze,34,7412,0,
+781,1IvuqaKdjkwwTzepomiQSM,Jutrø,32,7387,2,electronic | witch house
+782,00o5eWNk5MqreQLbngsikb,Worek,55,7353,0,
+783,1gHY7d1BsJjxJ1VjAnqm5M,Misia Furtak,40,7307,0,
+784,0cok0udh8093N9RTG2BSNV,Hukos,31,7276,0,
+785,7KYseTkErcYMRvcIqacxUq,clearmind,57,7112,0,
+786,2pRsq9sIRuLua9GATrUlYy,Ardo,48,7093,0,
+787,5TuXFLDQxzMWVqBtMEON60,Barbara Wrońska,34,7029,0,
+788,4Ub4q8OJR6JCKZbxpXvW2U,Gverilla,36,6949,3,hip hop | pop | r&b
+789,12RbToPJopBHcXGKez6EDQ,Trzech Króli,49,6940,0,
+790,4Bkz15h2Rj6fphdjxB7GaT,Pan Savyan,41,6870,0,
+791,7Im00DCJCJrFrC1Ho6vjD6,Ignacy Jan Paderewski,32,6834,2,classical | opera
+792,1Gygg1P8PrFbLLOvBBcEqp,Lubin,38,6826,0,
+793,7Myky2n7ro7FEMaf0HyHtE,Urbanski,54,6766,0,
+794,1g9e5uwqOiqTC4rZJULLO4,Kathia,41,6691,0,
+795,6saU4WOQFf2JMuZZHNVqWX,Prometh,32,6682,0,
+796,2eAGAlFGR0gf55YXTRnQRU,GØTHBØYBABY,33,6661,0,
+797,2mJaMgykjhvCzdLp8jltpu,Expo 2000,52,6621,0,
+798,56469LYr1fIjQHvs1c0Mjp,Laudividni,31,6534,0,
+799,4NJA8jbfxc4daVM2wi9ybd,Kaptur,52,6521,0,
+800,0wOt8jeUJ5usZySUWYa1KZ,Wyguś,56,6475,0,
+801,0eWYWLizN5us1MOF1rdyh9,Livka,44,6443,0,
+802,3K9F67zinkRZv0KQ24v35c,Polskii,48,6394,0,
+803,6aWXxZlSCw9FVzVgIMT9i8,BENITO,43,6393,0,
+804,46nannj2VJWVBAgoh7EvSk,Piotr Odoszewski,40,6389,0,
+805,2hnyMG1DuXarlHFJDITc3n,Zeppy Zep,52,6314,0,
+806,4eI1QUuWhfhQwOSr98b9Ro,slowez,50,6214,0,
+807,1Dyn3KxMNqGRpIEeXekqhf,Wiktoria Zwolińska,39,6106,0,
+808,4F3X9OYQhZkUfaniE6u3NI,Kosma Król,42,6024,0,
+809,2zNZ34akT59w1oQQ7T50yf,Koldi,43,5997,0,
+810,6W1NclX9rP93bkhQEOQtm4,Frank Leen,38,5985,0,
+811,5p3mHQbJWYUWSsYtfjwada,Brodinio,31,5925,0,
+812,0HhTlXTodtJWGbba2lbazC,AIDA,43,5877,0,
+813,03jLJnyfZXs1ssrIALfGRm,Krzysztof Daukszewicz,31,5856,0,
+814,1sLgQ5wyEouR3KvEnrfybM,Paprodziad,35,5786,0,
+815,2rbgb3tDxDpfhaN10sQzzE,Szamz,45,5648,0,
+816,5bjlaptdRxdTCicOIX7k2P,LEEO,44,5638,0,
+817,10PLt1zAFo8GDQlo0VD4iL,Wiktor Waligóra,38,5557,0,
+818,3Gx5Yd5lrRmQ6hZpd4r3X2,Grzegorz Ciechowski,34,5547,1,rock
+819,6Jp92LpLedWW4faZ9EF1ci,popiół to kot,37,5546,0,
+820,43QBxtuscxneLyKYYEFfEu,Ania Leon,34,5484,3,electronic | electropop | pop
+821,5TuV5KauTXLFX1ODD7mEb0,metro,31,5463,0,
+822,5nmW2FD84UdLOIj391WVQ4,bvdy47,56,5390,0,
+823,1KRKI7k97irgsPXubRMkyq,WRONEK,33,5308,0,
+824,6Sw43ZkxX0u3t4cjxlzbzs,PAULA ROMA,31,5270,0,
+825,5gRF8qKtqjvQJZ38pCsJfj,Sw@da,41,5240,0,
+826,3SmlmvX2qQzGJDn2QZkMFW,shhieda,48,5230,0,
+827,3Ap6T22pdtSlivZiRCuVXd,Luzkan,40,5227,0,
+828,1I6Mw56K10rObkhBIomvIW,ByErik ヵ,50,5223,0,
+829,1MXcqijfBhhY1WznU6X2er,Kacha,35,5174,0,
+830,1JNj4L9dFFnptBKFKpUaFL,B.R.T,53,5169,0,
+831,2kk3YwIOrWbZHk9O3HKNY3,po prostu Kajtek,42,5089,0,
+832,1PFMCqDezh9wVkmmWZlv16,Def Jam World Tour,56,5002,0,
+833,6TMvLRR8hD8RADUX9aqz3L,Kuba Więcek,35,4929,0,
+834,3cUZ9nX6HR6iVtoC7PcuS3,Marysia Starosta,41,4842,1,pop music
+835,3rAJTu78f8RNNNTN8LqnVk,Pola Chobot & Adam Baran,34,4831,0,
+836,50O2wVTMMBqWDXVl7infgZ,Tabb,46,4829,0,
+837,6mHsoKwXCaQ3TCWBBPu9Dy,mop,35,4802,0,
+838,0EK2nCt5jxbkN2HCmtKy4V,Fafaq,43,4789,0,
+839,413WU2eol6xPjgigGX5ee8,P.I.WO BOYZ GANG,36,4784,0,
+840,2ER2H5ZCb6dRBZmYXdtb86,Natalisa,45,4760,0,
+841,6NUBt2nj5uT4iLLTIMRxra,Duit,50,4749,0,
+842,6o1HvE0HE1CZJSBIVyNcKg,Natalia Grosiak,35,4749,3,trip hop | pop music | jazz
+843,5yUvntXwc1otvnZ8Bhxo85,emi,47,4743,0,
+844,66cMjcY2f2B1omrVfxHIlG,dreem,43,4733,0,
+845,5AKZimIhSv9dORIVH1MChg,Ignaz Friedman,47,4708,0,
+846,4WsiLOvvpCEdV40Wg1kzui,Zuta,33,4678,0,
+847,7gvFmAp7UdmJNM1U3hAm1C,Survive,41,4666,0,
+848,1p9gb5cprkEk0iZShbcRas,Zui,35,4659,0,
+849,341YxZymIptYdlevNQQWou,9Lives,40,4604,0,
+850,07EyVrrbqIAHNLw9FEnQUs,Lotta,32,4568,0,
+851,7FUSTVgPrNPjB3I3QYPby3,Anastazja Maciąg,31,4559,0,
+852,5upYH7rY7XhDuDIzzGuaIE,NAJA,48,4533,0,
+853,16VLZykOWwmhqR60Y5n2z9,SecretiveSuicide,48,4500,0,
+854,31Sw8RRROaHLjst7yEXwZF,TYNSKY,36,4473,0,
+855,3EUN4LsI1ugZFwctcyVxM3,Katarzyna Łaska,42,4454,0,
+856,1O50w1bZK5APgtWSD0qVjv,Milkwish,33,4429,11,afro house | dance | deep house | edm | house | melodic house | melodic techno | organic house | pop | progressive house | trance
+857,5JOpa3JPt7eVvPRFJmamex,Ziomcy,37,4395,0,
+858,5nqa17OYrgbn9JX5ra4EgS,sapphyre,31,4359,0,
+859,49lQtOKR5qR5Td63sbZUN5,Lazy The Loser,31,4341,0,
+860,0suD5l3wWM0EdjkhrBfUxk,Swizzy,54,4300,0,
+861,4lCKdDYfYtpgUqdgfGHBSs,Kobra,34,4299,0,
+862,6aHb6wqILOV17hDGM0uhZx,Kamil,40,4289,0,
+863,4134TXTLVwvAo2oe3lMVCJ,Mblue,38,4256,0,
+864,69GMxMopRsP8mWpieBd9Q1,Meeting by Chance,43,4238,9,ambient | chillout | chillwave | downtempo | electronic | electronica | idm | instrumental | trip hop
+865,47RTV4mRN9dDNbqxB1IMXF,Krzysztof Wierzynkiewicz,44,4230,1,classical
+866,5beSF8YlCK4dml6zRZOHN7,Szczepan,56,4191,0,
+867,3qOQ6qtinNdXLqBGprfw6q,ANATHEMIA,37,4180,0,
+868,08AkoNEWCc8MeFeONaqAKI,Premixm,51,4149,0,
+869,0zyCqozvkguRfOVFgQayol,Karol Krupiak,33,4050,0,
+870,6m4TPomVwYgFtvzRDjaaF5,Runforrest,46,4048,0,
+871,7CyMpvAC2CTnxaZVFh9aO8,Dominika Płonka,32,4032,0,
+872,4z9oiedO8ugGNpfbJcg0iq,Nolyrics Beats,53,4026,0,
+873,5KQOO1nMW2y16wX56EDZep,Klaudia Szafrańska,43,4001,0,
+874,30AY4WR8v4YL1XN2mX1dzP,David Tango,40,3963,0,
+875,0HC5DGqdUzXorIXUudkeWG,Leopold Godowsky,31,3944,2,classical | classical music
+876,5VqhAnuP1aw5jeRZV4Gi4U,Tęgie Chłopy,41,3920,0,
+877,2hS1vuDY0SccMXUeiZJeZd,Ramzes,48,3912,0,
+878,6DFpXEOsxD5MHDnglPQlk9,Szwed Swd,44,3910,0,
+879,2rXNDwn76DVzIrU2ytI7nW,Dj Remo,45,3894,2,house | trance
+880,4vPl9qrPOZ1pMJNPXIPAzk,Sinfonia Varsovia,48,3861,2,classical | classical music
+881,46l56iJIbp8BjUiNb9tG4b,Flawless,50,3846,0,
+882,7ruGjTmqO10lSqHWRIchnU,Daniel Godson,50,3743,1,pop music
+883,6tpxFh5TlBxnHzrAfFlCXj,Kajetan Wolas,31,3667,0,
+884,7hwkYGtvw8dtGvxncSwlez,Marcin Januszkiewicz,37,3646,0,
+885,36QG3hiEBVgBswptwaDnw1,Arkadiusz Reikowski,31,3644,0,
+886,6AatL3YtstbqZymDDoxLYm,Odys,48,3595,0,
+887,6jSShb0II1n6RNMCmqBSSM,Phunk'ill,53,3486,0,
+888,7zEAk5n8v9NSYl4joNuGFu,Lex Clockwork,42,3475,0,
+889,47wUnbsZ2uFResR6Mhkeo8,Chubeats,43,3399,0,
+890,4q06j2wJJG6LmjdDg2O4pk,Kwiatek HAZE,37,3353,0,
+891,4YZ4ez3imuoabYA9WyrRIk,Niczos,41,3252,0,
+892,3e4aLWouBXjJXSFwU7ilQA,Piotr Wiese,50,3250,0,
+893,1qJPIWsxxzTulBOb5kFllO,Koder,47,3221,0,
+894,1nTmCIMHvIwOKuvn5d1aLD,Rafonix,32,3174,0,
+895,2W0PvL5xnsP59i2dgTkRF2,Wilku WDZ,32,3100,0,
+896,2MRSNbEPY2YKzkgDag5fzg,Leśny,53,3092,0,
+897,3emdMklnOiAGEhBHXf2PxP,Kosjusz,31,3088,0,
+898,6g2jl1lzwac64Q6pAI2PEt,Borucci,46,3068,0,
+899,2F9grKyrjes3vaNiPIvyWg,Piotrek Lewandowski,53,3039,0,
+900,1wb1K9VIqbfdavYI0PZwKR,Bardal,44,2921,0,
+901,2ahqO5ra5nDrvVfvR851Xj,Gmeniu,48,2909,0,
+902,39ycziDyXzRblGDq5L243I,Kuba Karaś,44,2895,0,
+903,5Hl7L9269pJl3yP7iUeXNc,BBX,40,2884,1,pop music
+904,5cgM3Z3Lp71ESK7UQLRVdS,North Side District,35,2879,0,
+905,24DovCnJZjHXUGPqZpcZ9V,Phono Cozabit,43,2858,0,
+906,1LfiLUmDS9wRdLiXtaKI6M,SHEXPIR,31,2825,0,
+907,4rWCTuiE7boKCQa5p66OrP,D-Bomb,40,2814,2,dance | disco polo
+908,5zGqNbkY4vQhWk57uUDbEZ,Bungee,42,2813,0,
+909,7M5QLYpzgeunQvZiJWMOiy,Raff J.R.,45,2807,0,
+910,7hEBNw2SURfYxssk0LPjND,Numer Raz,31,2805,0,
+911,6bbsYS6Md0rRnPuIUCyMZ8,Anawa,40,2755,0,
+912,4gAAZZN7ZC7WrExFPXg8yT,Jędker,44,2733,0,
+913,3sL2SS5bJCNJyVMUuLTWa6,Monika Stunner,38,2662,0,
+914,4epWIBkEMw64xoaz1rXAs3,Divix,47,2651,0,
+915,0FSxeJLcijNvwkHuNcmMpl,wxrrior,44,2650,0,
+916,68dw0lrJCaRisguXq9rHpZ,Marek Janowski,34,2627,2,classical | classical music
+917,7uYbHPpvar4PXV2XgXDZq4,Malarz,44,2608,0,
+918,3Wqs5ZgX7Orq4YKtPhHdED,Warsaw Philharmonic Orchestra,40,2605,3,classical | orchestral | classical music
+919,0a4JQnACDOHdDlzzspL7oP,Leny Da Fam,37,2600,0,
+920,1Ww4X8PlwRBiocjYoAoQ4N,Universo,50,2576,0,
+921,7kmdO5b6Pk3bCPPTzbMgys,Skumaj,40,2537,0,
+922,21wBpKqWBjOZA1lERaq4lb,Olga Jankowska,43,2526,0,
+923,5r7hanNIrLe99HTjW5ksF5,Dizkret,33,2497,0,
+924,6wx85VsfJllWxCspzoRlMT,Flory,43,2469,0,
+925,3EuvhZC5FUrLAOhA4HtLjs,KC,31,2463,0,
+926,3AU6gvuCKvoBeMWWXCxa8z,Cooks,37,2417,0,
+927,63jAQP9ShBaM3RH9CocHkZ,Choina,42,2412,0,
+928,2yafXsdiWqzr4iDmqVZ2le,Jordan Reyne,32,2410,4,folk | folk rock | folktronica | indie folk
+929,6BanFN5Xaq11YYRogYOtnD,Miroff,47,2406,0,
+930,3gqe40iqu7z1fOa6QC9qq2,HVZX,44,2392,0,
+931,5IFLOBk9uRlmlQ4shdsLjz,Bela Komoszyńska,41,2379,0,
+932,4rnsFcRvo1aa1k4gIyUKtD,Nocmar,31,2376,0,
+933,7ubpSmIID5osd0LZkksfnQ,Gory,47,2359,0,
+934,0JIgW2OFhm0hH8UdCMU5SU,Jan Marczewski,34,2338,0,
+935,65KzmKTmARM8EBVoxki2gn,Mercury,48,2307,0,
+936,0WvOprQ8IaFWR5L76Czhww,Tosiek,39,2267,0,
+937,6xSvbD19SYZJ2T1bhoYuJR,Cyter,38,2253,0,
+938,5LObVYVi0keR5Eplsk6Od1,pieruun,41,2197,0,
+939,7mqX0sJOYDEc8aXlTV3f2r,Funky Beatz,39,2197,0,
+940,1TMuRToXVLIjYsYYg3jmp1,Seb Skalski,35,2180,0,
+941,0D1dy93lpu5roucE7RzblX,rivoices,31,2138,0,
+942,61OiK85G3liQ764VKRLJPk,Adash,46,2137,0,
+943,2OJaTm0rPZVyMA5k5s8vbh,Antoni Wit,49,2114,1,classical music
+944,1L5AeU29DkU2LbVhLIzRk9,Bazgrov,48,2075,0,
+945,3JpTQlfLa24QIfumUq2XCf,Jacek Bonczyk,32,2020,0,
+946,4jnJA6v62HXFktScoZQHIw,SOULIFY,43,1958,0,
+947,5iRHlWVQoS8kPIlZEBwA8K,Blu,31,1954,0,
+948,6bXzsEdDVMZZjiHr4Opst1,The Obsidian,35,1938,0,
+949,4QdIbNe6CEKwlaucgaLnA2,Matt Dybal,39,1906,0,
+950,6Em3ZrtfeNlVv8kyJcHcZt,Yana Couto,39,1894,0,
+951,57uA41c5h8M3FSaceJOwsQ,SecretRank,50,1889,0,
+952,5kKtBm0XgwJnI8oudcaupR,Sem0r,51,1887,8,instrumental | boom bap | chillwave | downtempo | hip hop | instrumental hip hop | lo-fi | lo-fi hip hop
+953,1Tu9rC3IB2HkhbZZkCOarp,Maksym Rzemiński,42,1886,0,
+954,6jrT1IVZHZJ5NP2pPvsdyQ,Wawa,31,1876,0,
+955,3txITmpi5Y5yUnangRGPn5,FANTØM,40,1863,0,
+956,6C3KMofGcxnVUqmg8jPgp4,Pers,36,1825,0,
+957,54FDfzo1I8n6TBqm9dkBWl,Kuba Hejz,31,1802,0,
+958,1x5ThUhPQnZRAlpK4ROh6p,Kosmos,43,1787,1,rock
+959,33qtxvzP4D4rDpSCqGTPCs,Sarnula,43,1685,0,
+960,3uT7FdWh1z2ATzC6K4UAGT,Syru,45,1676,0,
+961,1gGoEoMd01jlEPtxTJo3jQ,K!llx,49,1667,0,
+962,6Ljo83mu1FFbzjc8XytCZ4,Nobodyinfact,37,1647,0,
+963,6iz52ADwFl483ghAI7NuS1,god.wifi,34,1631,0,
+964,5f0sTF0SaVN5hbNYAJFSPV,Cool P,44,1621,0,
+965,6lAdHrwad3QyDb70RvvM1g,asl33p,35,1617,0,
+966,6vkZyofPX0Tl6yjLGKho0R,Sergey Yenanov,39,1592,0,
+967,5y79U6ikVqnS3iLwZ6MKCD,DJ VaZee,45,1581,0,
+968,6b5VWyfQbsAaYfBqiZJy8D,Ania Szlagowska,32,1536,0,
+969,0cCuYYHtLT5cQJsdIj04Tq,Maciej Skiba,38,1521,0,
+970,3Hmg6jjXn5TzGRwrsjGn80,DJ Eprom,41,1514,0,
+971,5FhjSSoKazHVr8mWpiwW6R,Dj Taek,46,1481,0,
+972,3ZUkXGT2dwFiEVEV5JfD6K,Sequento,35,1472,0,
+973,24e9tg5qHaeZzPRiVRBZva,SUSH1,40,1416,0,
+974,0QYXoK7cFNjYurpMDWHlPb,Grzegorz Skawinski,40,1403,0,
+975,5ySH1SGdybbpB07zl03goY,Suwal,48,1377,0,
+976,3kYr92dBq4lMT1lsAKGGiN,Czeslaw Mozil,32,1354,1,alternative rock
+977,5jdPPKSFmxmRLFubteqYV1,NBALVCKY,41,1341,0,
+978,5WS3maUUPaPuXJlu467MFO,Olga Bończyk,33,1300,0,
+979,10OSCZe5VI36g5KB44hZ7w,PaSt,46,1297,0,
+980,20qNnKTaDZLfm97aGmTXmH,LOAA,35,1226,0,
+981,0dwyNWcKXC4ICyjFcuEI91,Małgorzata Kosik,36,1184,0,
+982,6ZGqNbBtVrSU2EgalYQksc,Linds,31,1169,4,bounce | eurodance | hard house | trance
+983,5jcdsaKY2dOyiAVuePI4a2,Beyond Time,36,1159,1,ambient
+984,4nbmVqLTMQ5urUAbCwY7zT,Imitation Zone,31,1149,0,
+985,17JCC85voZ1MBLTWU9UbJz,Kacper Krupa,35,1116,0,
+986,0hydhEXYglaiCLK9QkP9Yt,Palar,46,1115,0,
+987,5onsLljR7FblexEfKIhZnD,Trooh Hippi,47,1109,0,
+988,1TdOWV3JFAGmZ1466aKbg5,Tax Free,36,1108,0,
+989,1TY6oc7uiXgpqiiJEidPD6,YARSKI,40,1107,0,
+990,6buRoOsUCLvDXgUzWZYRY9,DJ Kebs,32,1085,0,
+991,2B1qzhgPVz2eb4M7DxOadz,DKanee,53,1054,0,
+992,2a3CjKMScCbYiM3XTay0zf,Kusha,54,1042,0,
+993,2DR7MOGAwxMZUA7U4N5X6t,Kosa,49,1033,0,
+994,0MYLB6VEVrATlmgPaBoQmt,samunowak,48,1020,0,
+995,1EWSmJHrwXmAaXOxD4uHg7,Phatrax,43,1018,0,
+996,2g1OceHTbNAwOKRv0hjIO4,luokhan,43,1013,0,
+997,3YFGEKxRqRSBCW6sSv2FJH,Kasia Sienkiewicz,37,966,1,country
+998,1ovhUSI1EXp1WnBP9NHw35,Jacek Koman,44,954,0,
+999,1cALcXOUf7ReA4usmKJTev,1olliee,49,930,0,
+1000,65R49H48J1XRh7jJKzsNm1,Poszwixxx,33,916,0,
+1001,4u4T4u2Z9MqnLAptUlCM2w,Krzysztof Urbański,38,890,1,classical music
+1002,755Qcptgh9gvozO8dXZcHN,Hubi,49,874,0,
+1003,5ckVTsRC8YTuU5CF3C9fOQ,CESSIR,32,822,0,
+1004,7h7GI8ug0kdo9ct3vj1Mw5,DJ Ike,37,820,0,
+1005,1H9RTKk2xZyTLJIyydKfjL,Kayomee,32,804,0,
+1006,6XrenSnE2iTrpfUxsXM5bK,Andrzej Konieczny,35,803,0,
+1007,7d16c3NgSNVAKr6ADZVSX6,Faded Dollars,36,799,0,
+1008,3p86UeNosUH4jDvAYp94kF,Megot,34,795,0,
+1009,4fZVzi00xb3DKLG1GSSCUE,Michel Schwalbé,32,773,0,
+1010,5NYewEQTJuj2hY3SamAsom,Emilian Kaminski,36,763,0,
+1011,3f5gO11gbpxXDddvWESMuk,ADZ,39,753,0,
+1012,6KXxSJSRFwAXN29VPO1hZk,wavetearz,33,751,0,
+1013,1CG3qCwsmo5TtUEEEdla4u,Mumin,48,750,0,
+1014,0m9bygb96Rv5mAuRqIboP7,Foux,37,736,0,
+1015,3zakcJ93WEXat4TZI0G67i,Jacek Paciorkowski,31,730,0,
+1016,0QG6AhOd5otKsN1s2jsnzt,2check,39,720,0,
+1017,3EeZpR5eIsMxDCFVv2QzFX,Skibovicz,49,715,0,
+1018,2HqnOWXqkHUlN5JuY7qEWq,APmg,41,693,0,
+1019,4l4laIN7oJbSKMRO1LTi2J,rydawarrior,39,691,0,
+1020,2EGK18Dwe9ylcNRgGr56mX,Jerzy Maksymiuk,35,660,1,classical
+1021,0whBNs0jVwzSnC5hWKRv8Y,Polish Festival Orchestra,40,644,0,
+1022,0iaQyrpwB9pFge9sRokeim,Kudel,41,631,0,
+1023,10SEwguv2WLXHPiGhjTe6g,Zacheyak,36,628,0,
+1024,6qcwTqb6gTXBCQ97Avu4Xt,krvchy,35,614,0,
+1025,7ARlj4UiEdTcnT6txIEWMa,blikkk,34,594,0,
+1026,5vcx5buymoeXYy4A2l1ZZT,PUMPSOUND,38,579,0,
+1027,1YcGiPbTZ1X2wcw4iv8JWa,Zzzipper,50,577,0,
+1028,1Qa7XkZpAw9Nk2nHiQLD6S,EMDI,45,577,1,electronica
+1029,6MmJkO4CmpkZ2nSMjzOD1v,Zbigniew Hołdys,32,560,0,
+1030,43JBMYEGjtG25QfTpngBWM,Krzysztof Meisinger,32,515,0,

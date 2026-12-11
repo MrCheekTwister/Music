@@ -1,0 +1,153 @@
+rank,genre,artist_count,percentage
+1,finnish pop,343,55.2335
+2,iskelmä,219,35.2657
+3,finnish rock,203,32.6892
+4,finnish hip hop,186,29.9517
+5,melodic metal,60,9.6618
+6,melodic death metal,37,5.9581
+7,symphonic metal,34,5.475
+8,gothic metal,32,5.153
+9,death metal,31,4.9919
+10,power metal,30,4.8309
+11,doom metal,25,4.0258
+12,metal,23,3.7037
+13,black metal,23,3.7037
+14,folk metal,21,3.3816
+15,lo-fi,13,2.0934
+16,classical,13,2.0934
+17,lo-fi beats,9,1.4493
+18,sludge metal,9,1.4493
+19,eurodance,9,1.4493
+20,progressive metal,8,1.2882
+21,pirate metal,8,1.2882
+22,speed metal,7,1.1272
+23,progressive house,7,1.1272
+24,symphonic rock,6,0.9662
+25,orchestra,6,0.9662
+26,industrial metal,6,0.9662
+27,glam rock,5,0.8052
+28,melodic house,5,0.8052
+29,breakcore,5,0.8052
+30,grindcore,5,0.8052
+31,trance,5,0.8052
+32,progressive trance,5,0.8052
+33,synthwave,5,0.8052
+34,christmas,4,0.6441
+35,darkwave,4,0.6441
+36,deathrock,4,0.6441
+37,glam metal,4,0.6441
+38,industrial,4,0.6441
+39,metalcore,4,0.6441
+40,retro soul,4,0.6441
+41,jazz beats,4,0.6441
+42,jungle,4,0.6441
+43,children's music,4,0.6441
+44,swedish ballads,4,0.6441
+45,speedcore,4,0.6441
+46,folk,3,0.4831
+47,brazilian phonk,3,0.4831
+48,phonk,3,0.4831
+49,vaporwave,3,0.4831
+50,celtic,3,0.4831
+51,melodic techno,3,0.4831
+52,industrial rock,3,0.4831
+53,groove metal,3,0.4831
+54,album rock,3,0.4831
+55,arena rock,3,0.4831
+56,progressive rock,3,0.4831
+57,avant-garde,3,0.4831
+58,djent,3,0.4831
+59,drone,3,0.4831
+60,experimental,3,0.4831
+61,glitch,3,0.4831
+62,idm,3,0.4831
+63,minimal techno,3,0.4831
+64,cold wave,3,0.4831
+65,post-punk,3,0.4831
+66,tango,3,0.4831
+67,dark ambient,3,0.4831
+68,polka,3,0.4831
+69,medieval metal,2,0.3221
+70,heavy metal,2,0.3221
+71,medieval,2,0.3221
+72,thrash metal,2,0.3221
+73,blues,2,0.3221
+74,modern blues,2,0.3221
+75,dubstep,2,0.3221
+76,stoner rock,2,0.3221
+77,hard rock,2,0.3221
+78,psychedelic rock,2,0.3221
+79,neofolk,2,0.3221
+80,tropical house,2,0.3221
+81,ebm,2,0.3221
+82,dansband,2,0.3221
+83,ambient,2,0.3221
+84,minimalism,2,0.3221
+85,dub techno,2,0.3221
+86,deathcore,2,0.3221
+87,drumstep,2,0.3221
+88,memphis rap,2,0.3221
+89,europop,2,0.3221
+90,stutter house,2,0.3221
+91,schlager,2,0.3221
+92,drum and bass,2,0.3221
+93,nu disco,2,0.3221
+94,neoclassical,2,0.3221
+95,punk,2,0.3221
+96,jazz,2,0.3221
+97,slap house,2,0.3221
+98,hypertechno,2,0.3221
+99,frenchcore,2,0.3221
+100,hardstyle,2,0.3221
+101,tekno,2,0.3221
+102,opera,2,0.3221
+103,brazilian funk,1,0.161
+104,dream pop,1,0.161
+105,shoegaze,1,0.161
+106,deep house,1,0.161
+107,bluegrass,1,0.161
+108,classic blues,1,0.161
+109,country blues,1,0.161
+110,pagode,1,0.161
+111,samba,1,0.161
+112,deathstep,1,0.161
+113,epadunk,1,0.161
+114,dark cabaret,1,0.161
+115,post-hardcore,1,0.161
+116,rockabilly,1,0.161
+117,post-rock,1,0.161
+118,space rock,1,0.161
+119,edm trap,1,0.161
+120,argentine trap,1,0.161
+121,khaleeji,1,0.161
+122,nu jazz,1,0.161
+123,dub,1,0.161
+124,new wave,1,0.161
+125,synthpop,1,0.161
+126,chillwave,1,0.161
+127,neue deutsche welle,1,0.161
+128,schlagerparty,1,0.161
+129,reggae,1,0.161
+130,liquid funk,1,0.161
+131,blues rock,1,0.161
+132,soul blues,1,0.161
+133,cha cha cha,1,0.161
+134,disco,1,0.161
+135,soul,1,0.161
+136,italian trap,1,0.161
+137,rally house,1,0.161
+138,chillstep,1,0.161
+139,disco house,1,0.161
+140,french house,1,0.161
+141,funky house,1,0.161
+142,indie dance,1,0.161
+143,future house,1,0.161
+144,happy hardcore,1,0.161
+145,oyun havasi,1,0.161
+146,classical piano,1,0.161
+147,afro house,1,0.161
+148,latin house,1,0.161
+149,hyperpop,1,0.161
+150,choral,1,0.161
+151,requiem,1,0.161
+152,chamber music,1,0.161

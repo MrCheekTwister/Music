@@ -1,0 +1,93 @@
+rank,genre,follower_count,artist_count,percentage
+1,mizrahi,27026142,285,77.6001
+2,psytrance,4241518,69,12.1787
+3,trance,4206134,64,12.0771
+4,progressive trance,3436182,66,9.8663
+5,dubstep,612685,2,1.7592
+6,riddim,612685,2,1.7592
+7,dub,564203,1,1.62
+8,melodic house,472248,17,1.356
+9,melodic techno,392688,17,1.1275
+10,worship,348578,3,1.0009
+11,chanson,323943,1,0.9301
+12,variété française,323943,1,0.9301
+13,progressive house,310233,11,0.8908
+14,jazz,299984,6,0.8613
+15,jazz fusion,256040,3,0.7352
+16,indie dance,251104,16,0.721
+17,tribal house,241978,9,0.6948
+18,ccm,240218,1,0.6897
+19,christian,240218,1,0.6897
+20,christian rock,240218,1,0.6897
+21,pop worship,240218,1,0.6897
+22,organic house,232315,7,0.667
+23,turkish pop,211959,1,0.6086
+24,bachata,186073,1,0.5343
+25,fado,118312,1,0.3397
+26,tango,118312,1,0.3397
+27,dub techno,116841,2,0.3355
+28,electronica,107675,2,0.3092
+29,french jazz,107394,1,0.3084
+30,french pop,107394,1,0.3084
+31,progressive metal,106227,2,0.305
+32,afro house,86274,7,0.2477
+33,folk metal,85104,1,0.2444
+34,symphonic metal,85104,1,0.2444
+35,big room,81988,4,0.2354
+36,tech house,75814,5,0.2177
+37,phonk,72315,1,0.2076
+38,downtempo,62901,3,0.1806
+39,classical,51090,6,0.1467
+40,metalcore,44205,1,0.1269
+41,ambient,41659,2,0.1196
+42,melodic hardcore,37853,2,0.1087
+43,punk,37853,2,0.1087
+44,skate punk,37853,2,0.1087
+45,melodic bass,36737,2,0.1055
+46,slap house,35036,1,0.1006
+47,children's music,31579,8,0.0907
+48,anatolian rock,30678,2,0.0881
+49,schlager,30438,1,0.0874
+50,schlagerparty,30438,1,0.0874
+51,indie jazz,23214,1,0.0667
+52,groove metal,21961,1,0.0631
+53,thrash metal,21961,1,0.0631
+54,bass house,21530,1,0.0618
+55,g-house,21530,1,0.0618
+56,glitch,21242,1,0.061
+57,qawwali,21212,1,0.0609
+58,djent,21123,1,0.0607
+59,progressive rock,21123,1,0.0607
+60,space music,19228,1,0.0552
+61,hardstyle,18613,1,0.0534
+62,retro soul,17848,1,0.0512
+63,idm,17666,1,0.0507
+64,ska punk,17059,1,0.049
+65,meme rap,16646,1,0.0478
+66,opera,14751,1,0.0424
+67,orchestra,14751,1,0.0424
+68,death metal,13267,1,0.0381
+69,grindcore,13267,1,0.0381
+70,hindi indie,10492,1,0.0301
+71,indian indie,10492,1,0.0301
+72,minimal techno,10105,1,0.029
+73,spoken word,9858,1,0.0283
+74,chamber music,9701,2,0.0279
+75,drift phonk,8592,1,0.0247
+76,electroclash,8592,1,0.0247
+77,witch house,8592,1,0.0247
+78,jazz funk,8586,1,0.0247
+79,nu jazz,8586,1,0.0247
+80,classical piano,8157,2,0.0234
+81,new age,7276,1,0.0209
+82,future bass,6891,1,0.0198
+83,synthwave,6736,2,0.0193
+84,gnawa,6383,1,0.0183
+85,guaracha,5686,1,0.0163
+86,chillstep,4056,1,0.0116
+87,hypertechno,2485,1,0.0071
+88,celtic,1818,1,0.0052
+89,musicals,1339,1,0.0038
+90,soundtrack,1263,1,0.0036
+91,lo-fi,976,1,0.0028
+92,chillwave,539,1,0.0015

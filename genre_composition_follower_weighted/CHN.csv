@@ -1,0 +1,60 @@
+rank,genre,follower_count,artist_count,percentage
+1,c-pop,25763800,272,84.1119
+2,mandopop,22063571,246,72.0317
+3,gufeng,10407240,147,33.9769
+4,chinese r&b,9098683,118,29.7048
+5,taiwanese pop,9043950,44,29.5261
+6,chinese hip hop,6153389,69,20.0892
+7,k-pop,4784530,4,15.6202
+8,cantopop,3477272,8,11.3524
+9,chinese indie,3391380,73,11.0719
+10,chinese rock,3225914,57,10.5317
+11,taiwanese indie,1799369,32,5.8745
+12,soundtrack,898640,3,2.9338
+13,classical,455844,8,1.4882
+14,classical piano,448904,5,1.4656
+15,art rock,192303,1,0.6278
+16,folk metal,147834,3,0.4826
+17,math rock,115929,2,0.3785
+18,post-rock,115929,2,0.3785
+19,shoegaze,108586,5,0.3545
+20,japanese classical,99493,2,0.3248
+21,death metal,77394,2,0.2527
+22,deathcore,77394,2,0.2527
+23,grindcore,77394,2,0.2527
+24,midwest emo,73859,1,0.2411
+25,japanese vgm,68807,1,0.2246
+26,glitch,67552,1,0.2205
+27,hyperpop,67552,1,0.2205
+28,anime,66462,3,0.217
+29,dream pop,65927,3,0.2152
+30,v-pop,61518,1,0.2008
+31,vietnamese hip hop,61518,1,0.2008
+32,ebm,52634,1,0.1718
+33,industrial,52634,1,0.1718
+34,choral,51820,1,0.1692
+35,post-punk,48056,1,0.1569
+36,slowcore,40784,1,0.1331
+37,future bass,34613,1,0.113
+38,j-dance,34613,1,0.113
+39,k-ballad,31677,1,0.1034
+40,vinahouse,31152,2,0.1017
+41,deep house,29386,1,0.0959
+42,future house,29386,1,0.0959
+43,underground hip hop,28566,1,0.0933
+44,bass house,25598,1,0.0836
+45,big room,25598,1,0.0836
+46,chicha,23923,1,0.0781
+47,manele,23724,1,0.0775
+48,eurodance,22054,1,0.072
+49,dark ambient,19340,1,0.0631
+50,drone,19340,1,0.0631
+51,experimental,19340,1,0.0631
+52,vocaloid,17689,1,0.0577
+53,traditional music,17651,3,0.0576
+54,cloud rap,14786,1,0.0483
+55,children's music,11465,2,0.0374
+56,chamber music,6897,1,0.0225
+57,lullaby,5757,1,0.0188
+58,hypertechno,635,1,0.0021
+59,latin house,635,1,0.0021

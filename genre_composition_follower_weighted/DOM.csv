@@ -1,0 +1,50 @@
+rank,genre,follower_count,artist_count,percentage
+1,bachata,29502979,55,42.2839
+2,merengue,24515655,73,35.136
+3,dembow,19241416,64,27.5769
+4,urbano latino,17944326,3,25.7179
+5,reggaeton,16102556,6,23.0783
+6,latin,14810942,3,21.2271
+7,salsa,12270177,24,17.5857
+8,christian,10637512,20,15.2457
+9,worship,5302942,10,7.6002
+10,bachata pop,4888554,16,7.0063
+11,trap latino,4159203,6,5.961
+12,christian hip hop,3618620,15,5.1862
+13,christian pop,2820582,2,4.0425
+14,salsa romantica,2268306,11,3.251
+15,tropical music,1678044,6,2.405
+16,mambo,1457440,13,2.0888
+17,neoperreo,1444248,1,2.0699
+18,son cubano,490551,2,0.7031
+19,spanish-language reggae,475480,1,0.6815
+20,latin hip hop,468395,5,0.6713
+21,popular colombian music,299542,1,0.4293
+22,kizomba,299527,2,0.4293
+23,latin jazz,277563,1,0.3978
+24,shatta,254183,1,0.3643
+25,chilean mambo,236376,1,0.3388
+26,chilean trap,236376,1,0.3388
+27,reggaeton chileno,236376,1,0.3388
+28,cha cha cha,226476,1,0.3246
+29,latin dance,160862,1,0.2305
+30,latin alternative,130791,3,0.1875
+31,latin indie,113487,3,0.1627
+32,bolero,89417,2,0.1282
+33,latin folk,81583,1,0.1169
+34,mexican indie,81583,1,0.1169
+35,drill,35801,1,0.0513
+36,nueva trova,35407,1,0.0507
+37,african gospel,15493,1,0.0222
+38,latin rock,15335,1,0.022
+39,rock en español,15335,1,0.022
+40,indie dance,13917,1,0.0199
+41,melodic house,13917,1,0.0199
+42,melodic techno,13917,1,0.0199
+43,progressive house,13917,1,0.0199
+44,jazz beats,5730,1,0.0082
+45,lo-fi,5730,1,0.0082
+46,lo-fi beats,5730,1,0.0082
+47,brazilian pop,5700,1,0.0082
+48,funk,5700,1,0.0082
+49,funk pop,5700,1,0.0082

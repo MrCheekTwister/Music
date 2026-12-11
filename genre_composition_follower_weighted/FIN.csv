@@ -1,0 +1,153 @@
+rank,genre,follower_count,artist_count,percentage
+1,finnish pop,12231840,343,38.3619
+2,finnish rock,9658166,203,30.2903
+3,melodic metal,9192290,60,28.8292
+4,iskelmä,8967541,219,28.1243
+5,metal,8184210,23,25.6676
+6,symphonic metal,7149792,34,22.4234
+7,power metal,6758079,30,21.1949
+8,finnish hip hop,5836786,186,18.3055
+9,folk metal,5688047,21,17.8391
+10,gothic metal,5376299,32,16.8613
+11,symphonic rock,3992284,6,12.5207
+12,melodic death metal,3590037,37,11.2592
+13,death metal,2947852,31,9.2452
+14,progressive metal,1854359,8,5.8157
+15,pirate metal,1569791,8,4.9232
+16,doom metal,1568515,25,4.9192
+17,speed metal,1502314,7,4.7116
+18,black metal,1173293,23,3.6797
+19,folk,986476,3,3.0938
+20,medieval metal,765502,2,2.4008
+21,heavy metal,735138,2,2.3056
+22,brazilian phonk,606075,3,1.9008
+23,phonk,606075,3,1.9008
+24,lo-fi,596030,13,1.8693
+25,lo-fi beats,541156,9,1.6972
+26,sludge metal,444181,9,1.3931
+27,eurodance,409449,9,1.2841
+28,brazilian funk,390955,1,1.2261
+29,christmas,365303,4,1.1457
+30,classical,312577,13,0.9803
+31,vaporwave,293516,3,0.9205
+32,orchestra,284967,6,0.8937
+33,darkwave,268921,4,0.8434
+34,deathrock,268921,4,0.8434
+35,glam rock,267105,5,0.8377
+36,dream pop,248914,1,0.7807
+37,shoegaze,248914,1,0.7807
+38,progressive house,244424,7,0.7666
+39,glam metal,239448,4,0.751
+40,industrial metal,209517,6,0.6571
+41,melodic house,200751,5,0.6296
+42,celtic,194705,3,0.6106
+43,melodic techno,190424,3,0.5972
+44,deep house,182031,1,0.5709
+45,bluegrass,175660,1,0.5509
+46,medieval,158531,2,0.4972
+47,industrial,157021,4,0.4925
+48,breakcore,151752,5,0.4759
+49,grindcore,149159,5,0.4678
+50,industrial rock,137728,3,0.4319
+51,thrash metal,136494,2,0.4281
+52,trance,128744,5,0.4038
+53,progressive trance,123609,5,0.3877
+54,groove metal,123096,3,0.3861
+55,album rock,120065,3,0.3766
+56,arena rock,120065,3,0.3766
+57,progressive rock,112533,3,0.3529
+58,synthwave,109971,5,0.3449
+59,avant-garde,109788,3,0.3443
+60,djent,93776,3,0.2941
+61,blues,83533,2,0.262
+62,modern blues,83533,2,0.262
+63,metalcore,77174,4,0.242
+64,dubstep,71449,2,0.2241
+65,classic blues,69069,1,0.2166
+66,country blues,69069,1,0.2166
+67,retro soul,67633,4,0.2121
+68,pagode,66653,1,0.209
+69,samba,66653,1,0.209
+70,stoner rock,66506,2,0.2086
+71,drone,66070,3,0.2072
+72,experimental,66070,3,0.2072
+73,glitch,66070,3,0.2072
+74,idm,66070,3,0.2072
+75,minimal techno,66070,3,0.2072
+76,hard rock,65294,2,0.2048
+77,psychedelic rock,60268,2,0.189
+78,cold wave,59249,3,0.1858
+79,post-punk,59249,3,0.1858
+80,neofolk,58604,2,0.1838
+81,tango,53344,3,0.1673
+82,dark ambient,52475,3,0.1646
+83,tropical house,50218,2,0.1575
+84,deathstep,48380,1,0.1517
+85,ebm,46280,2,0.1451
+86,dansband,44470,2,0.1395
+87,ambient,43567,2,0.1366
+88,epadunk,43438,1,0.1362
+89,dark cabaret,40422,1,0.1268
+90,minimalism,39725,2,0.1246
+91,polka,38676,3,0.1213
+92,jazz beats,38297,4,0.1201
+93,post-hardcore,37012,1,0.1161
+94,dub techno,36735,2,0.1152
+95,rockabilly,36259,1,0.1137
+96,jungle,35185,4,0.1103
+97,deathcore,33857,2,0.1062
+98,drumstep,32663,2,0.1024
+99,children's music,32462,4,0.1018
+100,memphis rap,32289,2,0.1013
+101,post-rock,32167,1,0.1009
+102,europop,32096,2,0.1007
+103,space rock,31119,1,0.0976
+104,stutter house,28918,2,0.0907
+105,edm trap,26420,1,0.0829
+106,argentine trap,25894,1,0.0812
+107,swedish ballads,25260,4,0.0792
+108,schlager,25023,2,0.0785
+109,drum and bass,25020,2,0.0785
+110,nu disco,24136,2,0.0757
+111,khaleeji,23689,1,0.0743
+112,nu jazz,23431,1,0.0735
+113,dub,23069,1,0.0723
+114,neoclassical,22649,2,0.071
+115,punk,22240,2,0.0697
+116,speedcore,22127,4,0.0694
+117,jazz,21632,2,0.0678
+118,new wave,17689,1,0.0555
+119,synthpop,17689,1,0.0555
+120,chillwave,17544,1,0.055
+121,slap house,17034,2,0.0534
+122,neue deutsche welle,16812,1,0.0527
+123,schlagerparty,16812,1,0.0527
+124,reggae,15848,1,0.0497
+125,hypertechno,15799,2,0.0495
+126,liquid funk,15426,1,0.0484
+127,blues rock,14464,1,0.0454
+128,soul blues,14464,1,0.0454
+129,cha cha cha,12990,1,0.0407
+130,disco,12856,1,0.0403
+131,frenchcore,8306,2,0.026
+132,hardstyle,8306,2,0.026
+133,tekno,8038,2,0.0252
+134,soul,5839,1,0.0183
+135,italian trap,5706,1,0.0179
+136,rally house,5594,1,0.0175
+137,chillstep,4874,1,0.0153
+138,disco house,4365,1,0.0137
+139,french house,4365,1,0.0137
+140,funky house,4365,1,0.0137
+141,indie dance,4365,1,0.0137
+142,future house,4273,1,0.0134
+143,opera,4154,2,0.013
+144,happy hardcore,3873,1,0.0121
+145,oyun havasi,2926,1,0.0092
+146,classical piano,2800,1,0.0088
+147,afro house,2525,1,0.0079
+148,latin house,2525,1,0.0079
+149,hyperpop,2368,1,0.0074
+150,choral,2288,1,0.0072
+151,requiem,2288,1,0.0072
+152,chamber music,2089,1,0.0066

@@ -1,0 +1,48 @@
+rank,genre,follower_count,artist_count,percentage
+1,brazilian rock,861489,1,37.3725
+2,mpb,861489,1,37.3725
+3,nova mpb,861489,1,37.3725
+4,classical,304372,4,13.2041
+5,minimalism,298422,6,12.9459
+6,edm,234044,1,10.1531
+7,tropical house,234044,1,10.1531
+8,hyperpop,208647,1,9.0514
+9,chillstep,194847,2,8.4527
+10,future bass,186755,1,8.1017
+11,melodic bass,186755,1,8.1017
+12,future house,157565,3,6.8354
+13,finnish hip hop,73454,1,3.1865
+14,electro house,58446,1,2.5355
+15,drift phonk,48204,1,2.0912
+16,phonk,48204,1,2.0912
+17,folk,44495,2,1.9303
+18,dream pop,35931,2,1.5587
+19,folk metal,27472,1,1.1918
+20,pirate metal,27472,1,1.1918
+21,shoegaze,21992,1,0.954
+22,slowcore,21992,1,0.954
+23,progressive trance,21353,2,0.9263
+24,trance,21353,2,0.9263
+25,nightcore,21325,1,0.9251
+26,orchestra,19712,3,0.8551
+27,drum and bass,15103,2,0.6552
+28,liquid funk,15103,2,0.6552
+29,requiem,12611,1,0.5471
+30,cha cha cha,11314,1,0.4908
+31,latin dance,11314,1,0.4908
+32,samba,11314,1,0.4908
+33,tango,11314,1,0.4908
+34,choral,10856,3,0.4709
+35,bass music,7011,1,0.3041
+36,breakbeat,7011,1,0.3041
+37,drumstep,7011,1,0.3041
+38,jungle,7011,1,0.3041
+39,uk garage,7011,1,0.3041
+40,neoclassical,5150,1,0.2234
+41,lo-fi,3739,1,0.1622
+42,lo-fi beats,3739,1,0.1622
+43,electroclash,3358,2,0.1457
+44,witch house,3358,2,0.1457
+45,breakcore,2034,1,0.0882
+46,hardstyle,1202,1,0.0521
+47,chamber music,1148,1,0.0498

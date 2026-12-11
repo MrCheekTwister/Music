@@ -1,0 +1,358 @@
+rank,id,name,popularity,followers_total,genre_count,genres
+1,5dfZ5uSmzR7VQK0udbAVpf,Sơn Tùng M-TP,65,6574507,7,pop | v-pop | male vocalist | vietnamese | pop music | rhythm and blues | electronic dance music
+2,1LEtM3AleYg1xabW6CRkpi,Đen,62,4306275,2,pop rap | v-pop
+3,57g2v7gJZepcwsuwssIfZs,Vũ.,63,2423504,0,
+4,5HZtdKfC4xU0wvhEyYDWiY,HIEUTHUHAI,68,2222059,0,
+5,1CWwyDPjCowRTO4p6A7r6g,Mỹ Tâm,51,1988496,2,singer-songwriter | v-pop
+6,6TITnFVRcl0AcZ4syE7Toe,Low G,63,1626962,0,
+7,6NF9Oa4ThQWCj6mogFSrVD,W/N,58,1577161,0,
+8,2aQnC3DbZB9GbauvhAw7ve,AMEE,59,1533997,1,v-pop
+9,3diftVOq7aEIebXKkC34oR,tlinh,66,1456734,1,v-pop
+10,5FWPIKz9czXWaiNtw45KQs,Đức Phúc,58,1326127,6,ballad | dance-pop | edm | r&b | v-pop | pop music
+11,3FwYnbtGNt8hJfjNuOfpeG,Hà Anh Tuấn,52,1273624,1,rhythm and blues
+12,5fa13NJjmn2uQ3dxZDi2Ge,Bích Phương,49,1226049,2,v-pop | pop music
+13,2nSO7JYDbJrYbJmP39qUzj,Binz,60,1196691,4,hip hop | pop rap | r&b | rap
+14,1zSv9qZANOWB4HRE8sxeTL,RPT MCK,62,1173070,0,
+15,35HU1GT1q797EwZsP8uduO,Mr.Siro,52,1137513,0,
+16,6zUWZmyi5MLOEynQ5wCI5f,Da LAB,62,1133462,6,pop rap | underground hip hop | v-pop | hanoi | vietnam | vietnamese
+17,3rjcQ5VIWCN4q7UFetzdeO,JustaTee,60,1128359,2,pop rap | v-pop
+18,0IdAjS2LRieBR3gzoazdAw,MIN,55,1083042,1,v-pop
+19,0aNyWetkjBvIdZvJY00yEa,Phan Mạnh Quỳnh,52,1050140,2,ballad | v-pop
+20,1L1VfizWn4DkFt602yD80U,ERIK,63,1029964,0,
+21,6CGGvCBHWqQ4HXtn5aLhbh,SOOBIN,64,1019883,0,
+22,1WvNgEoB66jmHodcj15Zi9,B Ray,60,1018381,4,hip hop | pop | v-pop | vietnamese hip hop
+23,1dmaHHd1Xbd85cT1egYb4w,Trúc Nhân,47,979934,3,ballad | pop | v-pop
+24,5jTFNkoZebPnX90CbB3F2A,MONO,54,959094,0,
+25,0ZbgKh0FgPYeFP38nVaEGp,Obito,64,940077,0,
+26,2xvW7dgL1640K8exTcRMS4,Chillies,56,934837,0,
+27,0r63ReVRjxrS4ATbLrdcrL,Hoàng Thùy Linh,54,885580,1,v-pop
+28,0V2DfUrZvBuUReS1LFo5ZI,Ngọt,58,871773,2,indie pop | pop rock
+29,3mibIJiduF0MVLLAvHZAxw,Noo Phước Thịnh,52,834508,1,v-pop
+30,7yquVKfxBuNFJbG9cy2R8A,Vũ Cát Tường,59,795478,8,pop | r&b | v-pop | lgbt | ballad | rhythm and blues | contemporary r&b | blues
+31,2NRcG7E1j2sSi8vnUzCcpi,Quân A.P,55,750437,2,pop | v-pop
+32,2xK6qcvfXuFFbU0NL95aeo,Thịnh Suy,56,741585,0,
+33,0gGd4WhPXBSgDX6fdOHcOw,Rhymastic,55,706757,1,#rapper #love #chill
+34,6OzE2OdvV2tGAxSBsBuZ74,Hoàng Dũng,56,687743,1,v-pop
+35,3nGqUwkJHiLPDECMVrX1Sq,Masew,53,655644,0,
+36,5M3ffmRiOX9Q8Y4jNeR5wu,Wren Evans,57,615230,0,
+37,3ilw3NJXRWd153LIBsme1z,K.O,50,609063,5,afrobeats | amapiano | hip hop | afro soul | afropop
+38,5Kh0ta0UY4uJ4g2CIdq9V9,Phương Ly,52,601353,0,
+39,7Cp2hGcriAaDUAWpXnSEwm,buitruonglinh,64,589551,0,
+40,5Cf9nBDNc99UFkq9Yqap7Q,Trung Quân,49,579496,0,
+41,5lAfakPZgxFKgiJD6xAF1G,Orange,59,567217,4,v-pop | dance-pop | rhythm and blues | contemporary r&b
+42,3KJopZ2uUclqEtLxQg0FNn,Jack - J97,44,549588,0,
+43,0l3YAI1xmZKCZBzduST5ft,Thùy Chi,47,522769,0,
+44,4fCHhderLwLacsIOIKgu3J,Bảo Anh,45,513309,0,
+45,1Jmkhzve9TuXHUUWGmpANw,Wxrdie,65,505511,0,
+46,75Ki5hBCOpDtKGoFyTvLxP,Lou Hoàng,57,503152,0,
+47,4R3mugkUqCALXgkwSptTbg,Đạt G,51,501482,0,
+48,4co1OIKlUOsNNVJFSZzO9N,Trịnh Thăng Bình,45,479614,2,singer-songwriter | v-pop
+49,2Bwp23pD4UVsSkchHDZw4F,Karik,53,475686,0,
+50,63SNH9m8M034lCGELVC1dm,Văn Mai Hương,48,475419,1,v-pop
+51,0KWdVd7ZYhtlm0CLHIFBya,Bằng Kiều,49,456200,2,ballad | pop
+52,24Wn81dwdDeTCuB1BWGoVJ,Hồ Ngọc Hà,43,453793,2,v-pop | pop music
+53,4e5LAUvM35jleGg8gElTsP,Miu Lê,48,445864,0,
+54,6jFvKq4gMkQ50joURHPGXO,Charmy Pham,39,445438,1,pop music
+55,4KPyQxL1zqEiBcTwW6c9HE,Dương Domic,65,440276,0,
+56,3BWBxpXDxofgji3RKZPIz8,Hoà Minzy,54,437218,1,v-pop
+57,30eFAXoU2kTjJPf2cq80B8,WEAN,59,433294,0,
+58,2dlC6p7Q75wnfhudwTEpxW,Hoài Lâm,40,421947,1,vietnamese bolero
+59,23xCr75lKvnFvKi8ImHE7S,Táo,46,405815,0,
+60,4F5jaYapI8RtTpqwaYs4IF,Lệ Quyên,44,404464,0,
+61,5OvCh1Nin8AGw7OkxYinBe,Tiên Tiên,46,392704,0,
+62,0slOzRzTQb1RBBVJbvRITP,Quang Hùng MasterD,61,391499,5,ballad | dance-pop | rhythm and blues | v-pop | contemporary r&b
+63,0tBmmwc8j8zbJxISwdsvjA,Andiez,53,389794,0,
+64,6jRD85dsXJYn5vv73rqSGi,Chi Pu,40,362666,0,
+65,2Gvp79Cmni6PX13CAlSGex,Bùi Anh Tuấn,52,353440,0,
+66,3XOuN4VDN4EL0GjKov5mWL,Hà Nhi,48,346169,0,
+67,1n9JKdEdLxrbgJiqz1WZFJ,Tăng Duy Tân,55,345147,1,v-pop
+68,4POahBr8YCPNKGErIiofyx,Lyly,45,318325,0,
+69,7l7DZWQaVIS13zFgSf7eb4,Tuấn Hưng,50,310674,3,ballad | pop | v-pop
+70,6JTiPLdbZD2e0tDsN15U1s,Đông Nhi,41,303074,1,v-pop
+71,4x1fUORHa2EsxrQ6ZzAoQ0,SUNI,50,300391,0,
+72,2aMo0CYbTieTisS0BlWc59,VSTRA,57,300348,0,
+73,6sJBvMCAi9NuNCxI9RDYDW,Osad,42,295281,0,
+74,0dBcEvEklr1jx4uZuhFX5e,Ronboogz,61,294315,0,
+75,4YkqEuVf1Jf2x2XDqJ2CvC,Tóc Tiên,50,282379,5,v-pop | pop | eurovision asia 2026 | vietnamese | pop music
+76,3Tehj7YghQc7zH0I1faGc6,BigDaddy,53,281861,0,
+77,6xRZoWlE9twEkMC5NW4Z9f,Hoàng Tôn,50,279769,1,v-pop
+78,1OIYKbmhG0RxPXvVPNj3NN,Madihu,52,271865,0,
+79,4en2ObzSYlIYbCGknXjgG9,Pháo,55,266766,3,hip hop | hip-hop | v-pop
+80,7luDDYsfkSivBsoTz3BKMq,Khắc Việt,43,252532,0,
+81,2rVYwIYNEsMxtt8j5yemHb,T.R.I,55,249226,0,
+82,3x6FwiNj93pnxxMDNRA1IR,Hồ Quang Hiếu,43,247736,1,vietnamse artist
+83,3B3UoHY8tKJ6zmyYZhkDSZ,HuyR,41,245835,0,
+84,5xY6E5PMZNtz9jDvxTRiGI,Dangrangto,67,245704,0,
+85,1oD9fKbb7qQ2nhn9JJC24F,Thắng,53,239429,4,nhạc trẻ | rock music | independent music | v-pop
+86,2CLdtsyD2NsTOBBOVr7fi8,MONSTAR,48,236024,2,v-pop | boy band
+87,6ZmHJcmCcc9X2sAyz6cHng,Hiền Hồ,41,233981,0,
+88,74qKyXT7meuJ49jbtCXk7s,Hari Won,23,225585,0,
+89,5TSjLaWHQ69GaALubAM7gR,Tăng Phúc,46,223594,0,
+90,6EybZ5zwPNEtEngfrEMevN,JSOL,58,222121,0,
+91,2j3AXmye1FJXoGOXr6tufj,Cá Hồi Hoang,46,217054,1,indie
+92,5Ib3D8UtLdYZjhVNWzwfoH,Nguyên Hà,44,213472,0,
+93,0hUr8xEtATxbq2OTiJFAP0,24k.Right,53,210185,0,
+94,1Dd0DajYMxzu1Q6kuXLyJ3,Hoàng Yến Chibi,41,206466,0,
+95,2KUMXzsDcJqXZW0CRh07zP,Uyên Linh,39,205805,1,v-pop
+96,7sI2avJ3MyFstC9oKNM7py,Han Sara,43,199559,3,dance-pop | rhythm and blues | v-pop
+97,4bPYvyUn1mWwUwIW57oST2,Emcee L (Da LAB),54,197829,0,
+98,3swW6OR2g7qTY3626sqVW4,Cukak,47,193608,0,
+99,4HyBLptfM7nZhrcss4if7x,Ưng Hoàng Phúc,41,193330,2,dance-pop | v-pop
+100,5UNWQJdUbO8Gbg9Qn3r52M,Touliver,50,192443,10,hip-hop | dubstep | house music | dance-pop | trap music | rhythm and blues | v-pop | jazz | contemporary r&b | electronic dance music
+101,2Fc5cGXai8xzLhGyltp4tT,Suboi,37,192283,8,hip hop | pop rap | trap | hip-hop | rapper | vietnam | dance-pop | v-pop
+102,1RZSSA978w2tUKtXqC6XGZ,Châu Khải Phong,39,190291,0,
+103,1gcRVXmxLnwzd7EJn5dLGD,Quang Dũng,36,189431,4,ballad | pop | vietnamese | lyricism
+104,6tWaQSIL7reD85PKStNk28,Kha,50,180748,0,
+105,7H9jPV9qWyp6V629038aXU,Lynk Lee,48,178688,0,
+106,1y28JlO6rDMUB5rkcA4RAh,52Hz,54,172201,0,
+107,78TTKBLrw5XIRty0KnyftQ,Minh Vương M4U,38,168620,0,
+108,3Wj34lTDJnPp70u4YCl4jz,Lil Wuyn,48,165754,0,
+109,23jUmiOyAG9Dzq6Ayp9LUG,SPACESPEAKERS,28,165641,0,
+110,1nX1HVIUo1Zfs3e2v3lFb9,Changg,49,159778,0,
+111,4DPEUF2kY7kVrbXX4Zgu7S,Bảo Thy,27,157755,1,v-pop
+112,2rKtPYcwYmevNcaqzJOwvf,MANBO,54,155004,0,
+113,1BcjfrXV4Oe3fK0c8dnxFF,Phương Mỹ Chi,47,154754,1,v-pop
+114,3HD3V1nGFPwepBO7064Ij0,PC,53,152335,0,
+115,3Ufoo4BPShhahtCSjgpBLP,Hứa Kim Tuyền,53,152101,9,soul | ballad | dance-pop | rhythm and blues | orchestral pop | v-pop | jazz | contemporary r&b | electronic dance music
+116,2knyDFP4xw9wZEWA98JX6b,TRANG,50,137442,0,
+117,5Hv9MhUFvGlYurce5BDRUh,Gill,53,134450,0,
+118,4ZSYaCMxF2k6maN3KTP17F,JayKii,41,130573,0,
+119,5tPrBvEiBBbSyMFz2u2ZMi,Lam Truong,33,126791,3,ballad | pop | v-pop
+120,0Y9KzsdFByEI4bigKF1htd,Myra Trần,46,119559,0,
+121,2Xlia1jlI7JDki4Xa42uyK,Phạm Nguyên Ngọc,46,115483,0,
+122,1tikl40deDgJWS57GTKiVh,Dick,53,115379,0,
+123,4sOvsEM0ooH149joyEm7Wg,Lê Hiếu,45,113860,0,
+124,0qkGQFUrj8ERPAZcdpa79j,Phuc Du,46,112319,0,
+125,51wGpVg4Z3lv1IjuZAQjXn,Juky San,39,109317,0,
+126,1Qia4CTwh6x0CZbD0079zi,CoolKid,57,109240,0,
+127,5DTQVDm1qjLUoAGC8v85c3,Liu Grace,36,108188,0,
+128,23UOCFmQtFKvx2mFufMoJB,Winno,53,107589,0,
+129,718QENtLy8bL4xVoZPg5PP,YanBi,40,106285,0,
+130,1gjeO7nm4QagscrFBbHiSZ,Nguyễn Đình Vũ,42,104953,0,
+131,3EPkqJFzEGSJWtGsu1Xwqt,Kay Trần,47,101795,0,
+132,37cUqDVdpydDd8VtNlCLuk,Hà Trần,38,101250,1,pop music
+133,6Zx90B1VRgR4TB01S87duQ,Anh Phan,40,100518,0,
+134,5h0cBKxBX54CqPaQU6tJhk,Haisam,36,94811,0,
+135,7BWNm2hXOL9wEuinNnWpxy,7UPPERCUTS,39,94205,2,rock | vietnam
+136,5MibVKlWvof8lLAkOaaDmi,Hồng Nhung,32,93138,1,pop music
+137,6mD6SQbvl9pILx7SAHBzbq,K-ICM,46,92307,2,edm | v-pop
+138,3E6LGptA8lBEXPHAQCE3vr,Kai Đinh,54,89838,0,
+139,0zo8kCJVktn7oPnzpkbC2p,14 Casper,53,86856,0,
+140,3LbBKYlyMaATS8IIe7HJ0d,Hoàng Duyên,47,86722,0,
+141,3rbFpJkaR60h3KtE4YSZWd,Phan Đinh Tùng,45,86067,0,
+142,23Gbd21nBxC1kCtcG2Cd0C,Phùng Khánh Linh,44,85880,0,
+143,1TdtsDVivxc6PpkQdNuXdR,Tùng,51,84705,0,
+144,2O80TFPHgMkNQ3Unwa401Y,Chu Bin,32,82234,0,
+145,3y0Tmt0epaxAHy6L89dGGC,Ngô Lan Hương,49,78861,0,
+146,0F1rSmrNT6sp3LYohgYKsT,Hải Đăng Doo,49,76451,0,
+147,5j5vJBQTJARLJspItqVyvE,Kiên Trịnh,35,72429,4,indie pop | pop | v-pop | vietnamese indie
+148,41o2x1AJ6KzUiz6JxYtCtJ,Hào,45,69555,0,
+149,4jQZaxfgwiUJFQagCyZNV4,Ricky Star,42,69528,0,
+150,7cmcZaAbbTZIKiqIBJ2ycu,Mỹ Linh,41,69522,2,contemporary r&b | v-pop
+151,0iqum9KAHh3LkgDhuqvTxM,Song Luân,53,69310,0,
+152,03nksLUvP0qHDbkyxyRDje,Đình Dũng,43,68020,1,v-pop
+153,2dC1IBU9NOD9xsQJ5RE7j7,Puppy,56,65529,0,
+154,6kkA6laUMR0hzML9YY98CQ,kidsai,47,65422,0,
+155,3hRnvEdu1iPyB6EzMBbuZq,Shiki,63,63145,0,
+156,2DpuPZSraeVoLMKV5QJj7y,Phạm Hồng Phước,34,62858,0,
+157,3OeYidiG0MAcGmiSwTHZf6,Vương Anh Tú,40,62395,0,
+158,5ptgjFDE2abY6Xwo4ytufN,Vũ Thanh Vân,47,60843,0,
+159,6xQUSqDu9uizDib9Ww47yO,Hien Thuc,32,58934,1,pop music
+160,0wJWawRvX8K9joiK9QqkX5,SIVAN,47,58907,0,
+161,5ehbiyqYPwIDaUY4AxrhVq,Mademoiselle,28,56624,0,
+162,0XtC2d9ZVigYA7iMy5YkW0,2pillz,58,55467,12,rock music | hip-hop | uk garage | folktronica | house music | dance-pop | pop rap | trap music | afrobeat | v-pop | contemporary r&b | electronic dance music
+163,6oqtpFuvCTISMPeGv6P2sj,Bùi Công Nam,54,55332,0,
+164,5CGYEvANR5mmYEuQwTYC93,Lân Nhã,41,55131,0,
+165,1yWLf9thhwjqScDt6Az4Z9,Tez,39,55076,0,
+166,2XKlSkrslCs0egLOvSB4Ul,Emily,47,54778,0,
+167,2XtMx7EHHODQSeBzDCBec9,Bùi Lan Hương,47,54735,0,
+168,1L2VD3TPgcbUod5IID06xJ,Hương Giang,32,54590,0,
+169,70ULEgr5A3zBL12foM4bnj,Vũ Phụng Tiên,50,53626,0,
+170,0u5ikKYYDO2XGyYjNGQRGf,The Flob,47,52566,5,alternative rock | indie rock | pop metal | pop rock | v-rock
+171,5MTrg4flzchU1dnhISyKEF,Lil Van,46,51418,0,
+172,4QC9UUJeYEo4wnbTvuOHLo,VAnh,42,49863,0,
+173,44ZNcW1ZSGB9oqX1ALnriH,Xesi,43,49523,0,
+174,033tY0EKEVdDtzoeEMMCJC,Phạm Quỳnh Anh,42,48325,0,
+175,1OnnVNvbz0OsApDXHUX2bM,Phí Phương Anh,39,47920,0,
+176,5yE1xvNIbuEB2kkopCuCVY,PAR SG,44,47919,0,
+177,1fQjpmcx8iNIy1gKRelTD2,The Cassette,41,47261,3,alternative rock | indie pop | indie rock
+178,5kZm4Xqiu4GIhbm912n4fW,Anh Khang,34,45417,0,
+179,38QmAddjWUR2zKkdp3Oe87,Phát Huy T4,40,43752,0,
+180,4Xz2dDcMF1DDfwFcr8Xa5P,Ngắn,47,43622,0,
+181,65IEN7G4gAE2rmrhxKpQET,Thái Hoàng,32,43103,0,
+182,0wATZebE9ZNj7fTjTdwiJB,Kewtiie,52,41848,0,
+183,2xyztcPkhFKucM2ghmSme2,Quốc Thiên,48,41806,0,
+184,7mFCX07lzCFLpHm72R93oB,NÂN,41,41267,0,
+185,53hbIxngriO3apa2SXrS29,Trung Tâm Băng Đĩa Lậu Hải Ngoại,34,40116,0,
+186,3L2ohE2NX2W5hAauL16VuQ,MinhLai,32,39672,0,
+187,6UiKZD9yB7Gxjol62s431k,Seachains,43,38549,0,
+188,3E0b68wCGYihuHBtlasfm9,Lâm Bảo Ngọc,55,38022,0,
+189,0jF7Zlz8P5p74zcH7YwcMU,Anh Quân Idol,46,37959,0,
+190,4mzMFxVZNS2uCVNdsVFoj5,Thu Minh,29,37010,2,v-pop | pop music
+191,4sDsgLXhS6If9HrV2mwuSx,hooligan.,36,36199,0,
+192,5kG9gxVkkdrskVLhfblCjT,Thanh Lam,27,35177,1,pop music
+193,006RBJU7ScwRg9eouP4kJw,NICKY,50,33561,0,
+194,5zT1Ku9mzzl6RW5y4z0hUK,Minh Huy,49,33285,0,
+195,53LVvmM09CnWWAYz79HpCR,The Men,41,33146,0,
+196,39UJlviUwzZGZrA8DiQy31,Mason Nguyen,48,33102,0,
+197,2LV7OpzgkWJ6aK6TTmD1oV,HKT,27,32019,4,dance-pop | house | pop | v-pop
+198,3mzuJkHPhnkcfoMw0Y6oKC,Jack,15,31479,0,
+199,7oOFsgF6y3Z9wI7fgJTbFk,Châu Đăng Khoa,44,30928,0,
+200,6IBIzIFj0W756sS7OITld5,The Sheep,31,30801,0,
+201,4rBvN6UImNzcY5abMKdAuw,Tùng Dương,47,30753,4,art pop | folk pop | pop | v-pop
+202,3QjJx8Yp2mXYoHtiPI7VMI,VCC Left Hand,50,30406,0,
+203,5k5vCzAmH0dcRda22U9Hut,Ái Phương,42,30276,0,
+204,3UjpgK0RqZLxsJqa4akrNn,Những Đứa Trẻ,23,29880,0,
+205,4s1DRFQAYnDvXmKYFBUcYa,Thành Luke,34,29737,0,
+206,5lRuI7jZMno275jJphvRjg,Khải Đăng,38,29696,0,
+207,4WxO9PBJlzYXOmtln97gnT,Lena,34,28874,3,pop | singer-songwriter | v-pop
+208,7JpgJSzLFVxFcMIRUhq7vV,Lương Bích Hữu,34,28412,2,v-pop | pop music
+209,0hy8mfXxfD8kQ6MRQkDVrn,itsnk,54,28159,0,
+210,2gugq8LTugkTfMNQKiO7sK,Trang Hàn,30,28106,0,
+211,6RYfTf1zDRu9rnOzo8QRJD,Thanh Lan,22,27881,2,nhạc vàng | yellow music
+212,0s9oqVCJ2iXTqSUR5fcky5,Mer,39,27847,0,
+213,3oD2yI1g6aT3KawHD8ZYaU,TeuYungBoy,57,27562,0,
+214,5bJcxnt5lkrDyKfPjtSBxP,Jun Phạm,46,27551,0,
+215,0wByIFp6P5D4QnZ6uNPAoT,Quai Vat Ti Hon,21,27498,1,alternative rock
+216,3y6Lfjkrdn5TgkbgDxbpvM,marzuz,55,27372,0,
+217,7uOyzPXtHba1TMMQA6HJhk,Long Cao,45,27109,0,
+218,27RoKwun6jKycKbH2iYUFU,Minh Tốc & Lam,54,25523,0,
+219,2v14NO80QYditUms7sbEIZ,Trung Trần,52,25370,0,
+220,68Vj5ArAHBx2K0osGDXK4K,B-Wine,39,25265,0,
+221,0EOMdQwzUG6CKh9oWvcANr,Lăng LD,45,24942,0,
+222,6LrBtADUmDoLlcTrg448Qt,TIA,38,23331,1,tiahaichau
+223,2BAhRYk5QrGfs5KNo9gHr4,Đá Số Tới,25,23255,0,
+224,3LVqjXvcYbwMZc4vt4wKpM,Bức Tường,29,23165,2,rock | rock music
+225,6hnfLIkvDl6pjlAe1YRGXY,Bon Nghiêm,53,22915,0,
+226,5SrlFeZhl6SkP8gzRcFa0n,Thành Đồng,45,22635,0,
+227,2rlOStil9gdIb581pA8WaS,Ccmk,41,22415,0,
+228,0JggLWdYe1p6oHZoHpyPSD,Blacka,32,22236,0,
+229,0Hxo49G2Y9jzrRGqQeok1m,Vinh Khuat,33,21808,0,
+230,6lKBdKySIpWUb4tA7hYzU7,Pixel Neko,38,21622,2,artist | vietnamse artist
+231,6mBgyEAtTJvNUpliO1Jnba,Ngọc Anh,29,20767,3,ballad | pop | v-pop
+232,3tuxyjTQrEDsF0pV0WbqyR,Hoaprox,42,20410,0,
+233,5M5drdDVT5lgGWhUO9XsfW,Gin Tuấn Kiệt,41,20028,0,
+234,7GqHmgqt4wkWHZr8fcc9P7,Windrunner,26,19687,4,ambient | metal | post-hardcore | progressive metalcore
+235,2xyEAgqFAAy5yqRZ7mHd9c,Khiem,48,19325,0,
+236,0DL9VpY3UsZWQyDOO5Ej2o,Lemese,40,19144,0,
+237,2FzQt1F2hU6M2h0w9AZ6kT,Rum,36,18779,0,
+238,0RGstRAHglCFws2h096TFM,Trần Mạnh Tuấn,26,18642,0,
+239,2Dqd1HqXNuDhsdR7BGT590,Trương Thế Vinh,44,18205,0,
+240,0qAJ604EZMbkbpZ9NN6W6d,WOKEUP,52,18087,6,hip-hop | dance-pop | trap music | v-pop | contemporary r&b | electronic dance music
+241,2OkxNsNz7QXCBwlME0fSsk,TGSN,50,17537,0,
+242,2ipMqlG0XTQbUbu7W0FnBm,Thành Đạt,40,17213,0,
+243,5A81GkfzRSHiNQrge5m9gv,Phương Vy,29,16416,0,
+244,55yAFZYGqQ6Oy5i85txF2u,Lâm Hùng,24,16231,1,pop
+245,2LX2SKJhvZjyH4Z7XMptjd,Quang Đăng Trần,38,15651,0,
+246,0gsqfuR0OFF5SSai7lsPrj,Drum7,50,15457,0,
+247,09TbfG9329V26zqpb7IQT5,Xuân Nghi,39,14819,0,
+248,1CmpPe389rlcewV0pAmxyq,EREN,41,14719,0,
+249,3Myoe574gxIKLU5bKqjkFk,Ân ngờ,39,13828,0,
+250,56vNGG0GJtL6p8ltx7cLvj,Cầm,34,13808,0,
+251,3VkWfwJgAO5qikm4hFccO6,Mr.A,40,13668,0,
+252,1bkEtYsRYvm3mKCzL2X21A,ĐỖ PHÚ QUÍ ,41,13512,0,
+253,1jLM6ulW6ldwRWX9smNYmt,267,44,13284,0,
+254,2gHZhGddcfiD6ASs7pK1iD,Em Ellata,37,12370,0,
+255,3HMWKU43x9GxkGWVP1KjQT,Will,34,12090,0,
+256,5k9DAxaugi6ANyemUgQrgV,CHARLES.,37,11924,0,
+257,6dYm0i4voJXVX9rPx6gb2F,Don Hồ,31,11758,3,ballad | pop | pop music
+258,7oz714xNCkpbvDe2xvwrKk,DICKSON,36,11586,0,
+259,0BmcNvmQjDypolDG5Fo0lg,The Muun Lofi,45,11571,1,lo-fi
+260,1MTANbmLhUqJXlLuqADGE7,NIT,41,11506,0,
+261,2s2AP9Bj9ltYjB9XIbGr0e,Sweet Liquor,42,11137,0,
+262,15qIW0R8ys6DkGKygGnMEN,Kiều Chi,40,10985,0,
+263,36fEidShsCv1NBymBw17OB,Ái Vân,31,10959,0,
+264,0hWPa5etsuzHraxEq4xt6U,Hà Lê,46,10615,0,
+265,53JNigMoziak3PfjdVcNLh,Machiot,47,10562,0,
+266,5Oy8zRNFImMUeoAxjbT7Bj,KAIZ,51,10552,0,
+267,3YwCEaM1uA75y4Iz6FLgRC,S.T Sơn Thạch,44,10259,0,
+268,3gmhn3vGKwE48jxT1w7bHh,Lope Dope,38,10072,0,
+269,4sGeCkzfqINvHaWFfeoQJp,Thanh Duy,47,9960,0,
+270,39NXoiwWy5aJFeC76TzW9v,Giấy Gấp,31,9893,0,
+271,25GQsAhf1lcyEADSbUVv5d,Young H,47,9426,0,
+272,04xz9bIBYTIqEpmRvQkfvu,Tyronee,55,8922,0,
+273,4ZFRJP4p2Ul4kGnKrEn5W2,Hazel,40,8457,0,
+274,1pqC3oSnMeSmehSgahdji5,Lý Bực,33,8349,0,
+275,2BoU3GzyaG397l5ci1twa9,Shartnuss,48,8348,0,
+276,5WtJZwEnoNM2Te1jh6Uftx,Lil Liem,44,8062,0,
+277,676SkTLXPL9gO2Mt8aP9N2,Phạm Khánh Hưng,39,7935,1,v-pop
+278,3YxtjzaXsF9cVq2MlIe6cw,Chin,32,7930,0,
+279,0K7K6pYpNBSlzeDx9vPVMB,Minh Hang,42,7834,0,
+280,1qdb7jDQjPd8WWpayCRh5V,Larria.,38,7834,0,
+281,40sNxijTOeMVc8osrueLNw,CM1X,47,7647,0,
+282,6uPQqRyJMiXn3lHCh0oJIt,Cường Seven,46,7419,0,
+283,4dH6uW4FU977FDuTcCHGUf,RIO,51,7193,0,
+284,3mfeNLyBFo96FwAqdyRhLU,DC Tâm,42,7042,0,
+285,5L9ssI4l4DKU1za4ZwvKvG,DTAP,46,7018,5,folktronica | ballad | dance-pop | v-pop | electronic dance music
+286,7kSmS2G15QIw8rllwGex9r,Fishy,41,6966,0,
+287,7kBsX15IDun9YxuVmKCMYJ,Hngle,40,6710,0,
+288,6sB72O2Urftmd5xbC6AwjO,Cậu Phát,37,6678,0,
+289,4zg9WrDAFl1dGh2eSWLnOG,Dfoxie37,35,6584,0,
+290,7fMznGrNJs6H2kZbiqDPgE,Mạc Mai Sương,41,6581,0,
+291,1LizFsdyfdlEJlah6l88PU,Neko Lê,40,6573,0,
+292,38t6Vs6rCEF4cnICHAGKYL,Đăng Khôi,40,6129,0,
+293,3XevJv2rTKu5WYtD0LW6om,V#,36,6018,0,
+294,55YrB6LSt3ZShzAiBXTEcA,$A Milo,36,5806,0,
+295,6uT7bp7jeZwhkYkRVWfL8H,DucMinh,38,5729,0,
+296,196qGzmjvUJDtjKjO2604d,Du Uyên,40,5368,0,
+297,3tHHuAuhXiCc1HneD1iytJ,Kriss Ngo,40,4886,7,hip-hop | folktronica | dance-pop | trap music | rhythm and blues | v-pop | contemporary r&b
+298,3qUc9jd1knrpqhoO6wJCCR,Hank,39,4822,0,
+299,4jIoCS5bJr2TQ2SIbSPnwR,16 BrT,36,4683,0,
+300,6mpI54w7dPsRHzMAvXPe5W,mididuck,33,4611,0,
+301,55U98QFBJAkjC7bDfpVqtg,Trịnh Nam Sơn,31,4572,0,
+302,0o3J7OHDa35b6AY7Ivj5j7,Muộii,35,4393,0,
+303,5Xn0cJrrcslCWCzPXNTy54,PiaLinh,48,4352,0,
+304,62WhadRyBmRJO56wP9oyPz,Zer Nguyễn,41,4140,0,
+305,1XeMw22FKMPIjQIkyV3yDN,Tuấn Cry,52,4062,0,
+306,5Nilp5UbtfomufnBtJkjpL,Duy Khánh 周周,45,4005,0,
+307,3KCwCM9okdx5d2iDbIxQ9l,Weeza,46,3968,0,
+308,5zifyPCJIZxUBhVq7AydsT,Nâu,43,3596,0,
+309,5knV4qcUt2qmTmJYy7jGem,Ngọc Kayla,33,3475,0,
+310,4R2engiAed6QeIV63PDAz0,Đức Trường,39,3449,0,
+311,1I5CkmtLVWLUygTT3cLr5X,"EM XINH ""SAY HI""",39,3296,0,
+312,0lvzrEjHOi829VtOztVFtd,HHD,34,3177,0,
+313,50swyNRwhADokDcp7v7K5O,Notcool,32,3000,0,
+314,1br1qwFrzbNkxvisBvJBbe,EVY,34,2971,0,
+315,1uXHYAZLyOQY5qaM1crBNK,Nguyen Van Chung,36,2924,0,
+316,2VLOCK5ffcQAuyo30Es0xj,Đinh Tiến Đạt,43,2741,0,
+317,6a2HlEBitf6DvSbGaRyyPU,Đoàn Thúy Trang,33,2636,0,
+318,7zwJ09FAPbh7EJYvwEAqDD,Ân Nhi,36,2589,0,
+319,2mx5AAdmlMxMcrcd7AQh1j,Khắc Hưng,32,2589,0,
+320,3rSAej8VUifF02zpsGjsRZ,DONAL,59,2518,0,
+321,6OxNVd9jJ2IbNrOjHdcpJZ,Giang Pham,39,2389,0,
+322,1vrJLalQTydLmzJwe3Lw10,Liên Bỉnh Phát,42,2305,0,
+323,4QW160ouKwvzYC1JwgIH1R,Zenkey,36,2260,0,
+324,0uJCxg582DDyZL3iq6CkYh,BIG WIND,45,2197,0,
+325,34nom4Ft3keMWBZPAUB3EI,Mew Amazing,32,1954,0,
+326,2maFpa4M8FWKvytGzgLhyl,Thảo Trang,39,1945,0,
+327,2KgvVPpQC2PQR0Vtb1zgT9,Thỏ Trauma,31,1812,0,
+328,26GpU9jkhwkZCyWBw6Prbf,KIMLONG,37,1648,0,
+329,0MNKLsBMKa5KGShgrWgE3B,Cheng,34,1477,0,
+330,4fE079mjJxeepAgkukRmR3,Tự Long,46,1473,0,
+331,6cV92JqHZPWNfa7T4oAvR9,Ari,32,1447,0,
+332,3E3VtUZsU5Ci439SjOdCd0,antransax,33,1424,0,
+333,1uBoOwCIbSlAyZZswoeOT3,KraziNoyze,31,1375,0,
+334,2mrZ4gGfWba9oB1mfm9j90,Lazii,38,1365,0,
+335,37yCp3F1wG0gNrnaLkIdDV,Đậu Tất Đạt,39,1302,0,
+336,33J4sIJ9vp7KgdKpxXm6z6,Minsicko,47,1238,0,
+337,0m4u79BOgeL6y2mnZA9IBf,CHIN,43,1232,0,
+338,1Tdy7LZnrufTyuEbgDi1D8,Muộii (Starry Night),50,1215,0,
+339,2ZN2K5xz3BDmfWYaA5dgce,JustaTee,47,1124,2,pop rap | v-pop
+340,5ZkrehkR7dFjN0S1JPFqir,Hằng BingBoong,33,1101,0,
+341,5mPRDRL2rclNaPJXOg56Jy,The Wind,44,1076,0,
+342,5iggzY0xY68wNNWXhiPrZz,REDT,42,1040,0,
+343,7kIg00UV1mRLC4BgfGlCwH,Triple D,36,1038,0,
+344,0eM9FVpbKx2ZvUOWDHXbUO,BB Trần,45,1008,0,
+345,1i9boYyWPAZZLSrDcIov6U,Gxxfy,36,973,0,
+346,2iYUs3FoNodbZXKf4mkjGM,MAYDAYs,42,939,0,
+347,0TkVD1db28vwnS8e3QpEeX,NxT,36,737,0,
+348,28B3vKmC5FOd2HeYCsTZNC,Đỗ Hoàng Hiệp,42,713,0,
+349,1zWjwwXPteMD3N6CzcJN5B,Kiên Ứng,44,690,0,
+350,14RscV8jZp2WBjJMr3SNK9,Ngọc Linh,42,660,0,
+351,70swmqj7c3SHkkdf2SrSUy,LyHan,33,627,0,
+352,67iEesKynAK85rx8smKhCZ,Tiến Luật,43,621,0,
+353,75wcJQ5meDomIleKGw1T8o,Mr T,33,616,0,
+354,43qZrcVKZleWlmoBVRBPO8,Hoàng Rob,36,598,0,
+355,6ZNAsA4h8V7SOLtiK8Vfav,Phương Anh Đào,44,581,0,
+356,47CxuOSQXSPpW6oAy4UZec,Pháo,33,516,1,hip hop
+357,1b9USL8WQoqdSDSrdMNk8g,1DEE,32,513,0,

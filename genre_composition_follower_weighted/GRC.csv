@@ -1,0 +1,111 @@
+rank,genre,follower_count,artist_count,percentage
+1,laïko,14171379,173,52.3448
+2,entehno,8731749,129,32.2525
+3,trap,6787961,19,25.0727
+4,new age,1254397,3,4.6334
+5,schlager,866555,4,3.2008
+6,metal,644463,4,2.3805
+7,black metal,604861,9,2.2342
+8,mizrahi,471963,1,1.7433
+9,death metal,458481,2,1.6935
+10,classical,406160,4,1.5002
+11,psychedelic rock,386704,4,1.4284
+12,opera,385048,3,1.4223
+13,symphonic metal,379849,4,1.403
+14,space rock,378871,6,1.3994
+15,stoner rock,378871,6,1.3994
+16,gothic metal,356746,3,1.3177
+17,dubstep,327816,2,1.2109
+18,melodic house,300728,5,1.1108
+19,sludge metal,294189,4,1.0866
+20,chanson,291511,1,1.0768
+21,tango,252192,1,0.9315
+22,melodic techno,249782,3,0.9226
+23,techno,239735,2,0.8855
+24,edm trap,220747,2,0.8154
+25,schlagerparty,191199,2,0.7062
+26,melodic metal,190609,3,0.7041
+27,melodic death metal,189240,1,0.699
+28,speed metal,185982,2,0.687
+29,lo-fi beats,174976,8,0.6463
+30,doom metal,152594,2,0.5636
+31,power metal,147021,3,0.5431
+32,nz reggae,140586,1,0.5193
+33,ebm,132679,3,0.4901
+34,trip hop,115572,3,0.4269
+35,art rock,106666,1,0.394
+36,baroque pop,106666,1,0.394
+37,krautrock,106666,1,0.394
+38,progressive rock,106666,1,0.394
+39,heavy metal,105446,1,0.3895
+40,cold wave,99334,2,0.3669
+41,darkwave,99334,2,0.3669
+42,deathrock,99334,2,0.3669
+43,post-punk,99334,2,0.3669
+44,drill,95512,1,0.3528
+45,acid rock,94192,1,0.3479
+46,progressive trance,81949,3,0.3027
+47,psytrance,81949,3,0.3027
+48,trance,81949,3,0.3027
+49,synthpop,80776,3,0.2984
+50,groove metal,80536,1,0.2975
+51,thrash metal,80536,1,0.2975
+52,symphonic rock,70710,1,0.2612
+53,deep house,69338,8,0.2561
+54,synthwave,63707,3,0.2353
+55,organic house,57986,4,0.2142
+56,lo-fi,57544,5,0.2126
+57,tech house,57469,2,0.2123
+58,celtic,52842,1,0.1952
+59,medieval,52842,1,0.1952
+60,neoclassical,52842,1,0.1952
+61,neofolk,52842,1,0.1952
+62,neue deutsche welle,48348,1,0.1786
+63,tribal house,46957,2,0.1734
+64,post-rock,44390,1,0.164
+65,chillwave,44158,2,0.1631
+66,afro house,43539,4,0.1608
+67,nu disco,38072,3,0.1406
+68,zouk,37975,1,0.1403
+69,g-house,37803,1,0.1396
+70,slap house,37803,1,0.1396
+71,electroclash,33345,1,0.1232
+72,indie dance,25866,1,0.0955
+73,art pop,25769,1,0.0952
+74,acid jazz,24658,2,0.0911
+75,jazz funk,24658,2,0.0911
+76,indie folk,24418,1,0.0902
+77,chamber music,22977,2,0.0849
+78,nu jazz,19090,1,0.0705
+79,dub techno,19074,2,0.0705
+80,jazz beats,18542,3,0.0685
+81,dub,15668,1,0.0579
+82,lo-fi house,15668,1,0.0579
+83,minimal techno,15668,1,0.0579
+84,drift phonk,14566,2,0.0538
+85,phonk,14566,2,0.0538
+86,folk metal,14453,1,0.0534
+87,japanese vgm,14453,1,0.0534
+88,breakbeat,12940,1,0.0478
+89,boom bap,12564,1,0.0464
+90,jazz rap,12564,1,0.0464
+91,hypertechno,12223,1,0.0451
+92,europop,10532,1,0.0389
+93,jazz,7346,1,0.0271
+94,requiem,7110,1,0.0263
+95,disco house,6314,1,0.0233
+96,funky house,6314,1,0.0233
+97,jazz house,6314,1,0.0233
+98,gregorian chant,6066,1,0.0224
+99,breakcore,6039,1,0.0223
+100,children's music,4686,1,0.0173
+101,lullaby,4686,1,0.0173
+102,lounge,4234,1,0.0156
+103,progressive house,3406,1,0.0126
+104,chillstep,1952,1,0.0072
+105,brazilian trap,1535,1,0.0057
+106,v-pop,1535,1,0.0057
+107,vietnamese hip hop,1535,1,0.0057
+108,3 step,1413,1,0.0052
+109,tropical house,1396,1,0.0052
+110,brazilian phonk,668,1,0.0025

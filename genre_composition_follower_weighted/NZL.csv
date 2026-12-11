@@ -1,0 +1,105 @@
+rank,genre,follower_count,artist_count,percentage
+1,nz reggae,4488530,65,39.3664
+2,slowcore,1338245,3,11.737
+3,reggae,1332061,12,11.6828
+4,dub,1072945,8,9.4102
+5,hyperpop,468089,1,4.1053
+6,jersey club,468089,1,4.1053
+7,comedy,376284,1,3.3002
+8,phonk,338200,3,2.9662
+9,dark trap,333727,2,2.9269
+10,drift phonk,329379,2,2.8888
+11,dream pop,294926,2,2.5866
+12,chamber pop,275833,2,2.4192
+13,psychedelic pop,259988,1,2.2802
+14,christian,249271,3,2.1862
+15,drum and bass,244757,11,2.1466
+16,bollywood,240916,1,2.1129
+17,hindi pop,240916,1,2.1129
+18,surf rock,218142,5,1.9132
+19,folk metal,217350,2,1.9063
+20,baroque pop,215275,1,1.8881
+21,dubstep,211843,3,1.858
+22,new wave,190068,1,1.667
+23,worship,181789,1,1.5944
+24,groove metal,179014,1,1.57
+25,metal,179014,1,1.57
+26,thrash metal,179014,1,1.57
+27,indie rock,159210,1,1.3963
+28,power pop,159210,1,1.3963
+29,jungle,150949,4,1.3239
+30,shoegaze,146088,1,1.2813
+31,jazz rap,136928,2,1.2009
+32,gothic country,126128,2,1.1062
+33,east coast hip hop,119856,1,1.0512
+34,hardcore hip hop,119856,1,1.0512
+35,drumstep,119785,3,1.0506
+36,death metal,112658,3,0.9881
+37,jangle pop,101834,3,0.8931
+38,celtic,95534,2,0.8379
+39,chillstep,94569,1,0.8294
+40,indie folk,92770,3,0.8136
+41,liquid funk,87617,3,0.7684
+42,black metal,83249,2,0.7301
+43,cedm,67482,2,0.5918
+44,christian hip hop,67482,2,0.5918
+45,christian pop,67482,2,0.5918
+46,pop worship,67482,2,0.5918
+47,edm trap,66924,1,0.587
+48,future bass,66924,1,0.587
+49,avant-garde,61532,1,0.5397
+50,classical,60879,2,0.5339
+51,bass music,60060,2,0.5268
+52,lo-fi,55214,4,0.4843
+53,lo-fi beats,55011,3,0.4825
+54,opera,53129,1,0.466
+55,progressive trance,48470,1,0.4251
+56,psytrance,48470,1,0.4251
+57,hard techno,47933,1,0.4204
+58,techno,47933,1,0.4204
+59,christian alternative rock,46053,1,0.4039
+60,gospel r&b,46053,1,0.4039
+61,speed metal,45847,1,0.4021
+62,melodic bass,44788,1,0.3928
+63,funk rock,43117,1,0.3782
+64,roots rock,41143,1,0.3608
+65,folk pop,38433,2,0.3371
+66,deathcore,38419,2,0.337
+67,garage rock,35784,1,0.3138
+68,bedroom pop,34717,1,0.3045
+69,children's music,34630,5,0.3037
+70,retro soul,34149,2,0.2995
+71,post-rock,32695,2,0.2867
+72,aussie drill,32302,2,0.2833
+73,grindcore,29409,1,0.2579
+74,witch house,24745,1,0.217
+75,ambient,23313,2,0.2045
+76,drone,23302,2,0.2044
+77,christian rock,21429,1,0.1879
+78,metalcore,19266,1,0.169
+79,sea shanties,19095,1,0.1675
+80,glitch,17503,1,0.1535
+81,electro swing,16807,1,0.1474
+82,swing music,16807,1,0.1474
+83,space rock,16342,1,0.1433
+84,downtempo,15608,1,0.1369
+85,choral,12906,1,0.1132
+86,gregorian chant,12906,1,0.1132
+87,jazz house,12776,2,0.1121
+88,acid house,12208,1,0.1071
+89,jazz beats,12049,1,0.1057
+90,nu jazz,11151,1,0.0978
+91,nu disco,10117,1,0.0887
+92,hardcore,9010,1,0.079
+93,horrorcore,8821,1,0.0774
+94,lo-fi house,8099,2,0.071
+95,japanese classical,7750,1,0.068
+96,orchestra,7750,1,0.068
+97,space music,6960,1,0.061
+98,indie dance,6585,1,0.0578
+99,melodic house,6585,1,0.0578
+100,neoclassical,5368,1,0.0471
+101,hard house,4839,1,0.0424
+102,memphis rap,4473,1,0.0392
+103,lullaby,1254,1,0.011
+104,jazz,529,1,0.0046

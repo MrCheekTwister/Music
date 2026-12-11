@@ -1,0 +1,44 @@
+rank,genre,follower_count,artist_count,percentage
+1,folk pop,550210,2,44.383
+2,progressive trance,150300,7,12.124
+3,trance,150300,7,12.124
+4,djent,138621,2,11.1819
+5,progressive metal,138621,2,11.1819
+6,psytrance,135025,6,10.8919
+7,tribal house,90402,3,7.2923
+8,math rock,83409,1,6.7282
+9,progressive rock,83409,1,6.7282
+10,melodic techno,82700,2,6.671
+11,techno,82700,2,6.671
+12,progressive house,79597,2,6.4207
+13,blues,78891,1,6.3638
+14,blues rock,78891,1,6.3638
+15,funk rock,78891,1,6.3638
+16,modern blues,78891,1,6.3638
+17,slap house,77499,1,6.2515
+18,melodic house,71418,2,5.761
+19,afro house,64322,1,5.1886
+20,post-punk,36710,1,2.9612
+21,neue deutsche welle,26409,1,2.1303
+22,schlager,26409,1,2.1303
+23,schlagerparty,26409,1,2.1303
+24,gregorian chant,26063,2,2.1024
+25,organic house,25036,2,2.0195
+26,acid techno,18378,1,1.4825
+27,minimal techno,18378,1,1.4825
+28,synthwave,13715,1,1.1063
+29,vaporwave,13715,1,1.1063
+30,electro swing,8175,1,0.6594
+31,swing music,8175,1,0.6594
+32,latin house,8140,1,0.6566
+33,dark ambient,7974,1,0.6432
+34,tech house,6146,1,0.4958
+35,bounce,4756,1,0.3836
+36,deep house,4756,1,0.3836
+37,melbourne bounce,4756,1,0.3836
+38,disco house,4521,2,0.3647
+39,funky house,4521,2,0.3647
+40,nu disco,4521,2,0.3647
+41,jazz house,2677,1,0.2159
+42,dark trap,1795,1,0.1448
+43,phonk,1795,1,0.1448

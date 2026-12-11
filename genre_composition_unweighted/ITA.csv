@@ -1,0 +1,251 @@
+rank,genre,artist_count,percentage
+1,italian trap,251,19.8891
+2,italian singer-songwriter,181,14.3423
+3,italo dance,128,10.1426
+4,canzone napoletana,97,7.6862
+5,classical,79,6.2599
+6,neomelodico,72,5.7052
+7,opera,71,5.626
+8,singer-songwriter,61,4.8336
+9,italo disco,42,3.3281
+10,techno,37,2.9319
+11,hardstyle,35,2.7734
+12,eurodance,33,2.6149
+13,frenchcore,31,2.4564
+14,hardcore,28,2.2187
+15,latin house,28,2.2187
+16,hi-nrg,27,2.1395
+17,melodic metal,25,1.981
+18,indie,24,1.9017
+19,symphonic metal,24,1.9017
+20,neoclassical,23,1.8225
+21,melodic techno,23,1.8225
+22,melodic house,23,1.8225
+23,tech house,23,1.8225
+24,lo-fi,23,1.8225
+25,acid jazz,21,1.664
+26,power metal,20,1.5848
+27,hardcore techno,19,1.5055
+28,classical piano,19,1.5055
+29,gabber,18,1.4263
+30,gothic metal,18,1.4263
+31,afro house,18,1.4263
+32,speedcore,17,1.3471
+33,nu jazz,17,1.3471
+34,lounge,17,1.3471
+35,lo-fi beats,17,1.3471
+36,slap house,16,1.2678
+37,tribal house,16,1.2678
+38,funky house,16,1.2678
+39,minimal techno,15,1.1886
+40,tekno,15,1.1886
+41,acid techno,14,1.1094
+42,hard techno,14,1.1094
+43,jazz,14,1.1094
+44,symphonic rock,13,1.0301
+45,chamber music,13,1.0301
+46,requiem,13,1.0301
+47,hypertechno,13,1.0301
+48,medieval,13,1.0301
+49,death metal,12,0.9509
+50,progressive rock,12,0.9509
+51,bossa nova,12,0.9509
+52,disco house,12,0.9509
+53,folk metal,11,0.8716
+54,trance,11,0.8716
+55,big room,10,0.7924
+56,ska punk,10,0.7924
+57,doom metal,10,0.7924
+58,jazz house,10,0.7924
+59,nu disco,10,0.7924
+60,metal,9,0.7132
+61,speed metal,9,0.7132
+62,melbourne bounce,9,0.7132
+63,ska,9,0.7132
+64,darkwave,9,0.7132
+65,orchestra,9,0.7132
+66,choral,9,0.7132
+67,jazz beats,9,0.7132
+68,trap,8,0.6339
+69,drill,8,0.6339
+70,deathcore,8,0.6339
+71,cold wave,8,0.6339
+72,schlager,8,0.6339
+73,progressive metal,8,0.6339
+74,black metal,8,0.6339
+75,electro swing,8,0.6339
+76,ambient,8,0.6339
+77,synthwave,8,0.6339
+78,progressive house,8,0.6339
+79,deep house,8,0.6339
+80,ragga,7,0.5547
+81,melodic death metal,7,0.5547
+82,ebm,7,0.5547
+83,celtic,7,0.5547
+84,jazz funk,7,0.5547
+85,gregorian chant,7,0.5547
+86,reggae,6,0.4754
+87,pirate metal,6,0.4754
+88,deathrock,6,0.4754
+89,post-punk,6,0.4754
+90,grindcore,6,0.4754
+91,industrial,6,0.4754
+92,stutter house,6,0.4754
+93,schlagerparty,6,0.4754
+94,future house,6,0.4754
+95,indie dance,6,0.4754
+96,roots reggae,5,0.3962
+97,electro house,5,0.3962
+98,medieval metal,5,0.3962
+99,disco,5,0.3962
+100,brazilian phonk,5,0.3962
+101,phonk,5,0.3962
+102,tropical house,5,0.3962
+103,sludge metal,5,0.3962
+104,stoner rock,5,0.3962
+105,progressive trance,5,0.3962
+106,children's music,5,0.3962
+107,dub,4,0.317
+108,art rock,4,0.317
+109,space rock,4,0.317
+110,drone,4,0.317
+111,punk,4,0.317
+112,djent,4,0.317
+113,downtempo,4,0.317
+114,neofolk,4,0.317
+115,hardcore hip hop,4,0.317
+116,happy hardcore,4,0.317
+117,chillstep,4,0.317
+118,cha cha cha,4,0.317
+119,latin pop,3,0.2377
+120,soundtrack,3,0.2377
+121,mambo,3,0.2377
+122,anime,3,0.2377
+123,krautrock,3,0.2377
+124,hard house,3,0.2377
+125,funk melody,3,0.2377
+126,polka,3,0.2377
+127,cool jazz,3,0.2377
+128,breakcore,3,0.2377
+129,swing music,3,0.2377
+130,dark ambient,3,0.2377
+131,vocal jazz,3,0.2377
+132,lullaby,3,0.2377
+133,acid house,3,0.2377
+134,metalcore,3,0.2377
+135,idm,3,0.2377
+136,chicago house,3,0.2377
+137,hip house,3,0.2377
+138,latin jazz,3,0.2377
+139,bass house,3,0.2377
+140,hyperpop,3,0.2377
+141,minimalism,3,0.2377
+142,organic house,3,0.2377
+143,uk drill,2,0.1585
+144,rock en español,2,0.1585
+145,moroccan rap,2,0.1585
+146,bolero,2,0.1585
+147,europop,2,0.1585
+148,rocksteady,2,0.1585
+149,easy listening,2,0.1585
+150,post-disco,2,0.1585
+151,riddim,2,0.1585
+152,industrial metal,2,0.1585
+153,celtic rock,2,0.1585
+154,experimental,2,0.1585
+155,trip hop,2,0.1585
+156,dub techno,2,0.1585
+157,psychedelic rock,2,0.1585
+158,post-rock,2,0.1585
+159,jazz fusion,2,0.1585
+160,psytrance,2,0.1585
+161,dream pop,2,0.1585
+162,house,2,0.1585
+163,electronic rock,2,0.1585
+164,electronica,2,0.1585
+165,sea shanties,2,0.1585
+166,jazz rap,2,0.1585
+167,shoegaze,2,0.1585
+168,synthpop,2,0.1585
+169,dubstep,2,0.1585
+170,jungle,2,0.1585
+171,traditional music,2,0.1585
+172,salsa,2,0.1585
+173,timba,2,0.1585
+174,moombahton,2,0.1585
+175,space music,2,0.1585
+176,brazilian jazz,2,0.1585
+177,tango,2,0.1585
+178,arabic rap,1,0.0792
+179,moroccan pop,1,0.0792
+180,raï,1,0.0792
+181,nueva trova,1,0.0792
+182,trova,1,0.0792
+183,brazilian pop,1,0.0792
+184,pagode,1,0.0792
+185,indonesian indie,1,0.0792
+186,indonesian pop,1,0.0792
+187,brazilian funk,1,0.0792
+188,drift phonk,1,0.0792
+189,christmas,1,0.0792
+190,dancehall,1,0.0792
+191,lovers rock,1,0.0792
+192,exotica,1,0.0792
+193,christian,1,0.0792
+194,christian alternative rock,1,0.0792
+195,christian pop,1,0.0792
+196,pop worship,1,0.0792
+197,nu metal,1,0.0792
+198,rap metal,1,0.0792
+199,argentine trap,1,0.0792
+200,new wave,1,0.0792
+201,german hip hop,1,0.0792
+202,folk,1,0.0792
+203,industrial rock,1,0.0792
+204,chillwave,1,0.0792
+205,grime,1,0.0792
+206,free jazz,1,0.0792
+207,glitch,1,0.0792
+208,thrash metal,1,0.0792
+209,freestyle,1,0.0792
+210,miami bass,1,0.0792
+211,bass music,1,0.0792
+212,deathstep,1,0.0792
+213,math rock,1,0.0792
+214,drumstep,1,0.0792
+215,future bass,1,0.0792
+216,melodic bass,1,0.0792
+217,avant-garde,1,0.0792
+218,dark cabaret,1,0.0792
+219,gothic country,1,0.0792
+220,city pop,1,0.0792
+221,electroclash,1,0.0792
+222,heavy metal,1,0.0792
+223,dembow,1,0.0792
+224,hardcore punk,1,0.0792
+225,japanese vgm,1,0.0792
+226,folk punk,1,0.0792
+227,reggae rock,1,0.0792
+228,bebop,1,0.0792
+229,french jazz,1,0.0792
+230,horrorcore,1,0.0792
+231,jazz blues,1,0.0792
+232,edm trap,1,0.0792
+233,latin folk,1,0.0792
+234,smooth jazz,1,0.0792
+235,g-house,1,0.0792
+236,rally house,1,0.0792
+237,chicha,1,0.0792
+238,cumbia,1,0.0792
+239,brazilian trap,1,0.0792
+240,bachata,1,0.0792
+241,bachata pop,1,0.0792
+242,son cubano,1,0.0792
+243,drum and bass,1,0.0792
+244,liquid funk,1,0.0792
+245,uk garage,1,0.0792
+246,thai hip hop,1,0.0792
+247,thai trap,1,0.0792
+248,ragtime,1,0.0792
+249,japanese classical,1,0.0792
+250,budots,1,0.0792

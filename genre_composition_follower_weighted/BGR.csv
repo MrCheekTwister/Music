@@ -1,0 +1,48 @@
+rank,genre,follower_count,artist_count,percentage
+1,folk pop,3924092,55,80.1064
+2,brazilian evangelical music,404067,1,8.2486
+3,christian rock,404067,1,8.2486
+4,gospel,404067,1,8.2486
+5,oyun havasi,134110,1,2.7377
+6,latin indie,94816,1,1.9356
+7,manele,90900,1,1.8556
+8,medieval,80178,3,1.6368
+9,smooth jazz,71881,1,1.4674
+10,acid house,70481,2,1.4388
+11,minimal techno,58901,3,1.2024
+12,techno,58901,3,1.2024
+13,deep house,56128,2,1.1458
+14,downtempo,43409,2,0.8862
+15,acid techno,42071,2,0.8588
+16,neoclassical,32338,2,0.6601
+17,tech house,32026,1,0.6538
+18,drill,31984,2,0.6529
+19,classical,28456,7,0.5809
+20,neofolk,28135,1,0.5743
+21,orchestra,22470,3,0.4587
+22,dark trap,21049,1,0.4297
+23,horrorcore,21049,1,0.4297
+24,indie dance,16830,1,0.3436
+25,melodic house,16830,1,0.3436
+26,melodic techno,16830,1,0.3436
+27,psytrance,16221,1,0.3311
+28,gothic metal,15170,1,0.3097
+29,melodic metal,15170,1,0.3097
+30,power metal,15170,1,0.3097
+31,symphonic metal,15170,1,0.3097
+32,symphonic rock,15170,1,0.3097
+33,bongo flava,15013,1,0.3065
+34,afro house,13683,2,0.2793
+35,classical piano,12248,2,0.25
+36,brega,12069,1,0.2464
+37,seresta,12069,1,0.2464
+38,brazilian phonk,9049,1,0.1847
+39,g-house,9049,1,0.1847
+40,opera,8203,3,0.1675
+41,latin house,7759,1,0.1584
+42,organic house,7759,1,0.1584
+43,tribal house,7759,1,0.1584
+44,requiem,5887,3,0.1202
+45,space music,4203,1,0.0858
+46,jazz rap,2314,1,0.0472
+47,soca,1388,1,0.0283

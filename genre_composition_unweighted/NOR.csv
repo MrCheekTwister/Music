@@ -1,0 +1,172 @@
+rank,genre,artist_count,percentage
+1,norwegian pop,261,46.6905
+2,norwegian hip hop,90,16.1002
+3,black metal,60,10.7335
+4,russelåter,43,7.6923
+5,dansband,29,5.1878
+6,epadunk,23,4.1145
+7,progressive metal,21,3.7567
+8,christmas,18,3.22
+9,symphonic metal,16,2.8623
+10,folk metal,15,2.6834
+11,gothic metal,14,2.5045
+12,progressive rock,14,2.5045
+13,metal,13,2.3256
+14,melodic metal,13,2.3256
+15,death metal,11,1.9678
+16,neofolk,10,1.7889
+17,symphonic rock,10,1.7889
+18,classical,10,1.7889
+19,avant-garde,10,1.7889
+20,jazz,10,1.7889
+21,doom metal,9,1.61
+22,power metal,9,1.61
+23,industrial,8,1.4311
+24,ebm,8,1.4311
+25,darkwave,8,1.4311
+26,celtic,7,1.2522
+27,medieval,7,1.2522
+28,industrial metal,7,1.2522
+29,nu jazz,7,1.2522
+30,dark ambient,6,1.0733
+31,nu disco,6,1.0733
+32,lo-fi,6,1.0733
+33,lo-fi beats,6,1.0733
+34,synthpop,5,0.8945
+35,hardstyle,5,0.8945
+36,industrial rock,5,0.8945
+37,jazz fusion,5,0.8945
+38,art rock,5,0.8945
+39,album rock,5,0.8945
+40,deep house,5,0.8945
+41,hypertechno,5,0.8945
+42,tropical house,4,0.7156
+43,art pop,4,0.7156
+44,trip hop,4,0.7156
+45,orchestra,4,0.7156
+46,frenchcore,4,0.7156
+47,new age,4,0.7156
+48,progressive trance,4,0.7156
+49,trance,4,0.7156
+50,big room,4,0.7156
+51,chillstep,4,0.7156
+52,stoner rock,4,0.7156
+53,acid jazz,4,0.7156
+54,arena rock,4,0.7156
+55,vocal jazz,4,0.7156
+56,indie folk,4,0.7156
+57,neoclassical,4,0.7156
+58,chamber music,4,0.7156
+59,classical piano,4,0.7156
+60,bedroom pop,3,0.5367
+61,downtempo,3,0.5367
+62,folk,3,0.5367
+63,djent,3,0.5367
+64,dark cabaret,3,0.5367
+65,drumstep,3,0.5367
+66,sludge metal,3,0.5367
+67,melodic death metal,3,0.5367
+68,hard rock,3,0.5367
+69,electro swing,3,0.5367
+70,future house,3,0.5367
+71,grindcore,3,0.5367
+72,j-dance,3,0.5367
+73,space rock,3,0.5367
+74,glam metal,3,0.5367
+75,choral,3,0.5367
+76,techno,3,0.5367
+77,swedish ballads,3,0.5367
+78,progressive house,3,0.5367
+79,new wave,2,0.3578
+80,electronica,2,0.3578
+81,punk,2,0.3578
+82,anime,2,0.3578
+83,dubstep,2,0.3578
+84,glitch,2,0.3578
+85,post-rock,2,0.3578
+86,psychedelic rock,2,0.3578
+87,europop,2,0.3578
+88,electropop,2,0.3578
+89,electronic rock,2,0.3578
+90,bass house,2,0.3578
+91,pirate metal,2,0.3578
+92,glam rock,2,0.3578
+93,jazz rap,2,0.3578
+94,lounge,2,0.3578
+95,speed metal,2,0.3578
+96,slap house,2,0.3578
+97,free jazz,2,0.3578
+98,dream pop,2,0.3578
+99,jazz beats,2,0.3578
+100,ambient,2,0.3578
+101,drum and bass,2,0.3578
+102,jazz house,2,0.3578
+103,swing music,2,0.3578
+104,nightcore,1,0.1789
+105,happy hardcore,1,0.1789
+106,hardcore,1,0.1789
+107,ragga,1,0.1789
+108,brazilian phonk,1,0.1789
+109,phonk,1,0.1789
+110,skate punk,1,0.1789
+111,heavy metal,1,0.1789
+112,electroclash,1,0.1789
+113,mexican rock,1,0.1789
+114,rock en español,1,0.1789
+115,stutter house,1,0.1789
+116,gospel,1,0.1789
+117,deathcore,1,0.1789
+118,funky house,1,0.1789
+119,math rock,1,0.1789
+120,folk rock,1,0.1789
+121,thrash metal,1,0.1789
+122,alternative dance,1,0.1789
+123,new rave,1,0.1789
+124,eurodance,1,0.1789
+125,sea shanties,1,0.1789
+126,acid techno,1,0.1789
+127,hard house,1,0.1789
+128,hard techno,1,0.1789
+129,neue deutsche welle,1,0.1789
+130,schlager,1,0.1789
+131,schlagerparty,1,0.1789
+132,children's music,1,0.1789
+133,idm,1,0.1789
+134,christian rock,1,0.1789
+135,brazilian trap,1,0.1789
+136,psychedelic pop,1,0.1789
+137,jungle,1,0.1789
+138,liquid funk,1,0.1789
+139,dansktop,1,0.1789
+140,gothic country,1,0.1789
+141,roots rock,1,0.1789
+142,minimalism,1,0.1789
+143,smooth jazz,1,0.1789
+144,hardcore punk,1,0.1789
+145,3 step,1,0.1789
+146,afro house,1,0.1789
+147,latin house,1,0.1789
+148,organic house,1,0.1789
+149,tribal house,1,0.1789
+150,big beat,1,0.1789
+151,psychobilly,1,0.1789
+152,rockabilly,1,0.1789
+153,soul jazz,1,0.1789
+154,garage rock,1,0.1789
+155,power pop,1,0.1789
+156,drone,1,0.1789
+157,space music,1,0.1789
+158,cold wave,1,0.1789
+159,deathrock,1,0.1789
+160,post-punk,1,0.1789
+161,americana,1,0.1789
+162,retro soul,1,0.1789
+163,shoegaze,1,0.1789
+164,cedm,1,0.1789
+165,lo-fi house,1,0.1789
+166,musicals,1,0.1789
+167,latin indie,1,0.1789
+168,ragtime,1,0.1789
+169,rally house,1,0.1789
+170,melodic house,1,0.1789
+171,tekno,1,0.1789

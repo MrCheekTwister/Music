@@ -1,0 +1,178 @@
+rank,genre,follower_count,artist_count,percentage
+1,argentine trap,154095215,115,42.3022
+2,argentine rock,91223137,195,25.0426
+3,trap latino,76444560,7,20.9856
+4,latin rock,58020464,65,15.9278
+5,cuarteto,57022660,108,15.6539
+6,cumbia,54222042,120,14.885
+7,rock en español,53706810,41,14.7436
+8,trap,51592270,42,14.1631
+9,latin alternative,31786513,32,8.726
+10,turreo,30247967,57,8.3037
+11,urbano latino,29429188,3,8.0789
+12,reggaeton,25181565,1,6.9128
+13,rkt,23134033,55,6.3508
+14,folklore argentino,14763794,80,4.053
+15,latin pop,13704072,7,3.762
+16,ska,10382702,16,2.8503
+17,spanish-language reggae,8052929,21,2.2107
+18,reggae,7752590,17,2.1282
+19,bolero,7310772,13,2.007
+20,trova,6809857,17,1.8694
+21,mexican rock,6217472,3,1.7068
+22,latin folk,5449809,33,1.4961
+23,latin indie,5111539,73,1.4032
+24,mexican ska,4872189,8,1.3375
+25,ranchera,3979462,2,1.0924
+26,mariachi,3831532,1,1.0518
+27,guaracha,3696631,20,1.0148
+28,nueva trova,3524320,10,0.9675
+29,roots reggae,3111433,10,0.8542
+30,colombian pop,2313340,3,0.6351
+31,rock,2189424,1,0.601
+32,tango,2059217,29,0.5653
+33,singer-songwriter,1915885,3,0.5259
+34,boom bap,1540470,20,0.4229
+35,rock urbano,1419276,1,0.3896
+36,latin hip hop,1327001,13,0.3643
+37,children's music,1272898,10,0.3494
+38,lullaby,1272898,10,0.3494
+39,cumbia norteña,1234914,7,0.339
+40,christian,1177939,6,0.3234
+41,chicha,1155904,5,0.3173
+42,punk,989422,20,0.2716
+43,mexican indie,836971,7,0.2298
+44,ska punk,714988,6,0.1963
+45,worship,641523,12,0.1761
+46,reggae rock,637389,2,0.175
+47,bachata,605281,2,0.1662
+48,folk,604830,6,0.166
+49,brazilian phonk,579678,4,0.1591
+50,chilean trap,501286,1,0.1376
+51,progressive rock,482609,5,0.1325
+52,neoperreo,461849,13,0.1268
+53,bossa nova,441934,13,0.1213
+54,mexican hip hop,418719,1,0.1149
+55,christian rock,401740,7,0.1103
+56,lounge,372455,11,0.1022
+57,soundtrack,369131,1,0.1013
+58,heavy metal,362356,4,0.0995
+59,organic house,352825,8,0.0969
+60,progressive house,341188,8,0.0937
+61,classical,339419,4,0.0932
+62,melodic techno,331189,6,0.0909
+63,classical piano,311868,3,0.0856
+64,chamber music,308954,2,0.0848
+65,jazz,306928,3,0.0843
+66,christian pop,303165,2,0.0832
+67,melodic house,302328,6,0.083
+68,hyperpop,297435,2,0.0817
+69,latin r&b,281849,6,0.0774
+70,melodic hardcore,281054,6,0.0772
+71,rocksteady,274169,4,0.0753
+72,phonk,272869,4,0.0749
+73,electronica,261700,2,0.0718
+74,hardcore punk,259401,5,0.0712
+75,cumbia sonidera,253009,3,0.0695
+76,son cubano,236152,3,0.0648
+77,bachata pop,213772,1,0.0587
+78,vocal jazz,212831,2,0.0584
+79,drift phonk,189732,1,0.0521
+80,art pop,186461,1,0.0512
+81,latin jazz,175515,5,0.0482
+82,power metal,161445,5,0.0443
+83,popular colombian music,147930,1,0.0406
+84,opera,144889,2,0.0398
+85,folk metal,124680,3,0.0342
+86,groove metal,122951,3,0.0338
+87,folk pop,121281,1,0.0333
+88,manele,121281,1,0.0333
+89,blues,113799,2,0.0312
+90,jazz funk,113697,3,0.0312
+91,comedy,108202,2,0.0297
+92,schlager,102416,1,0.0281
+93,schlagerparty,102416,1,0.0281
+94,electronic rock,90441,1,0.0248
+95,nu metal,79884,1,0.0219
+96,rap metal,79884,1,0.0219
+97,metalcore,77653,3,0.0213
+98,post-hardcore,77653,3,0.0213
+99,progressive trance,72991,2,0.02
+100,trance,72991,2,0.02
+101,downtempo,72546,3,0.0199
+102,lo-fi,71419,6,0.0196
+103,hardcore,70981,2,0.0195
+104,merengue,67116,2,0.0184
+105,electropop,63010,3,0.0173
+106,brazilian jazz,61558,2,0.0169
+107,smooth jazz,55456,2,0.0152
+108,exotica,54742,1,0.015
+109,latin afrobeat,52353,2,0.0144
+110,dark ambient,48521,2,0.0133
+111,celtic,48013,2,0.0132
+112,celtic rock,48013,2,0.0132
+113,medieval metal,48013,2,0.0132
+114,melodic metal,48013,2,0.0132
+115,free jazz,46966,1,0.0129
+116,mambo,39623,2,0.0109
+117,tribal house,36653,2,0.0101
+118,trip hop,36598,1,0.01
+119,jazz rap,35639,2,0.0098
+120,reggaeton mexa,31699,1,0.0087
+121,tech house,31565,4,0.0087
+122,jazz fusion,30482,1,0.0084
+123,shoegaze,29332,1,0.0081
+124,pirate metal,29286,1,0.008
+125,sludge metal,28981,1,0.008
+126,space rock,28981,1,0.008
+127,stoner rock,28981,1,0.008
+128,latin house,26963,4,0.0074
+129,post-punk,26668,2,0.0073
+130,dub techno,25578,2,0.007
+131,techno,24070,4,0.0066
+132,indie dance,23155,2,0.0064
+133,freestyle,21471,2,0.0059
+134,deep house,18892,1,0.0052
+135,medieval,18727,1,0.0051
+136,synthwave,16430,2,0.0045
+137,breakbeat,16332,1,0.0045
+138,footwork,16332,1,0.0045
+139,g-house,16332,1,0.0045
+140,miami bass,16332,1,0.0045
+141,bassline,15972,1,0.0044
+142,uk funky,15972,1,0.0044
+143,uk garage,15972,1,0.0044
+144,dembow,15593,1,0.0043
+145,electroclash,14749,2,0.004
+146,orchestra,14277,1,0.0039
+147,minimal techno,12076,2,0.0033
+148,afro house,11922,2,0.0033
+149,symphonic rock,11154,1,0.0031
+150,cha cha cha,11103,1,0.003
+151,salsa,11103,1,0.003
+152,timba,11103,1,0.003
+153,jazz beats,10932,3,0.003
+154,anime,10201,1,0.0028
+155,lo-fi beats,9865,2,0.0027
+156,darkwave,9770,1,0.0027
+157,experimental,8168,1,0.0022
+158,hard techno,6862,2,0.0019
+159,brega,6793,1,0.0019
+160,brega funk,6793,1,0.0019
+161,vaporwave,6660,1,0.0018
+162,ambient,5348,1,0.0015
+163,breakcore,4649,1,0.0013
+164,chillstep,4597,1,0.0013
+165,hard house,4460,1,0.0012
+166,stutter house,4331,1,0.0012
+167,acid jazz,3229,1,0.0009
+168,huayno,3096,1,0.0008
+169,tropical house,2711,1,0.0007
+170,nu disco,2458,1,0.0007
+171,epadunk,2437,1,0.0007
+172,russelåter,2437,1,0.0007
+173,hardcore techno,2402,1,0.0007
+174,industrial,2402,1,0.0007
+175,tekno,2402,1,0.0007
+176,reggaeton chileno,1856,1,0.0005
+177,acid techno,1809,1,0.0005

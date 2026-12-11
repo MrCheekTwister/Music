@@ -1,0 +1,64 @@
+rank,genre,follower_count,artist_count,percentage
+1,latin pop,21779940,7,33.4851
+2,latin hip hop,18508938,16,28.4562
+3,reggaeton,15675238,4,24.0996
+4,rap,14660184,1,22.539
+5,merengue,9251641,28,14.2237
+6,latin,8780348,4,13.4992
+7,salsa,4340232,18,6.6728
+8,salsa romantica,4062953,13,6.2465
+9,trap latino,3068057,4,4.7169
+10,bolero,2733562,4,4.2027
+11,grupera,1298818,1,1.9968
+12,latin rock,1284380,5,1.9746
+13,latin alternative,1179665,8,1.8137
+14,rock en español,1179348,4,1.8132
+15,urbano latino,1167520,2,1.795
+16,spanish-language reggae,967696,2,1.4878
+17,colombian pop,954688,7,1.4678
+18,reggae,936100,1,1.4392
+19,latin r&b,858900,4,1.3205
+20,tropical music,747300,10,1.1489
+21,worship,598610,2,0.9203
+22,latin indie,543362,6,0.8354
+23,christian,543092,1,0.835
+24,latin folk,278163,3,0.4277
+25,guaracha,278033,3,0.4275
+26,mexican indie,249921,1,0.3842
+27,timba,234584,3,0.3607
+28,cumbia,182881,4,0.2812
+29,mexican ska,152542,1,0.2345
+30,ska,152542,1,0.2345
+31,traditional music,148448,4,0.2282
+32,son cubano,114452,2,0.176
+33,classical,90071,3,0.1385
+34,deathstep,78853,1,0.1212
+35,drum and bass,78853,1,0.1212
+36,electronic rock,78853,1,0.1212
+37,industrial,78853,1,0.1212
+38,industrial metal,78853,1,0.1212
+39,orchestra,76992,1,0.1184
+40,latin house,50207,5,0.0772
+41,tribal house,50207,5,0.0772
+42,calypso,49079,1,0.0755
+43,afro house,46080,4,0.0708
+44,tech house,43529,3,0.0669
+45,vallenato,31009,2,0.0477
+46,dembow,30610,1,0.0471
+47,cumbia sonidera,20212,2,0.0311
+48,edm trap,19383,1,0.0298
+49,math rock,19141,1,0.0294
+50,melodic hardcore,19141,1,0.0294
+51,post-hardcore,19141,1,0.0294
+52,screamo,19141,1,0.0294
+53,nueva trova,18620,1,0.0286
+54,corrido,16584,1,0.0255
+55,duranguense,16584,1,0.0255
+56,latin jazz,15251,1,0.0234
+57,classical piano,12235,1,0.0188
+58,neoperreo,7272,1,0.0112
+59,uk funky,7272,1,0.0112
+60,chillwave,4760,1,0.0073
+61,synthwave,4760,1,0.0073
+62,vaporwave,4760,1,0.0073
+63,chillstep,2281,1,0.0035
